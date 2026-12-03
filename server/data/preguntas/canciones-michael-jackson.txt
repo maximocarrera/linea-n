@@ -1,5 +1,6 @@
 # Canciones de Michael Jackson como solista y con los Jackson 5 / The Jacksons.
 # Sin "We Are the World" (es de USA for Africa). Se dejan afuera títulos de una palabra común (Jam, Cry).
+# Tampoco van remixes, demos, medleys ni versiones en vivo (cuentan como la canción original).
 
 categoria: Música
 consigna: Nombrá una canción de Michael Jackson (solista o con los Jackson 5)
@@ -64,10 +65,249 @@ HIStory | History
 Can You Feel It
 Blame It on the Boogie
 
-[100]
+[67]
 Workin' Day and Night | Working Day and Night
 Speed Demon
 Tabloid Junkie
 Morphine
 Xscape
 Shake Your Body (Down to the Ground) | Shake Your Body
+2 Bad | Two Bad
+2000 Watts
+2300 Jackson Street
+25 Miles
+A Brand New Day
+A Fool For You
+A Place With No Name
+Ain't No Sunshine | Aint No Sunshine
+Al Capone
+All I Do Is Think Of You
+All I Need
+All In Your Name
+All Night Dancin' | All Night Dancin | All Night Dancing
+All The Things You Are
+Alright Now
+An Angel Came To Me
+Another Day | (I Can't Make It) Another Day | I Can't Make It Another Day | I Cant Make It Another Day
+Baby Be Mine
+Be a Lion
+Be Not Always
+
+[93]
+Beautiful Girl
+Behind The Mask
+Best Of Joy
+Bigger Man
+Black Widow
+Bless His Soul
+Blue Gangsta
+Blues Away
+Break Of Dawn
+Breaking News
+Burn This Disco Out
+Burn Tonight
+Call On Me
+
+[98]
+Can I Go On? | Can I Go On
+Can't B Good | Cant B Good | Can't Be Good | Cant Be Good
+Can't Get Outta The Rain | Cant Get Outta The Rain
+Can't Let Her Get Away | Cant Let Her Get Away
+Chicago 
+Cinderella Stay Awhile
+Come Together
+D.S. | DS
+Dancing Machine
+Dapper Dan
+Darling Dear
+Days In Gloucestershire
+Dear Michael
+Diamonds Are Invincible
+Didn't Mean To Hurt You | Didnt Mean To Hurt You
+Do The Bartman
+Do You Know Where Your Children Are
+Doctor My Eyes
+Doggin' Around | Doggin Around | Dogging Around
+Don't Be Messin' Around | Dont Be Messin Around | Don't Be Messing Around
+Don't Know Why I Love You | Dont Know Why I Love You
+Don't Let It Get You Down | Dont Let It Get You Down
+Don't Say Goodbye Again | Dont Say Goodbye Again
+Don't Walk Away | Dont Walk Away
+Dream Away
+Ease On Down The Road
+Eaten Alive
+Elizabeth, I Love You | Elizabeth I Love You
+Enjoy Yourself
+Even Though You're Gone | Even Though Youre Gone
+Everybody's Somebody's Fool | Everybodys Somebodys Fool
+Everything for Appearance
+Fall Again
+Fall In Love
+Family Thing
+Farewell My Summer Love
+Fly Away
+For All Time
+Forever Came Today
+Get It Together
+Get On The Floor
+Get Out Of My Mind
+Get Your Weight Off Of Me
+Girl You're So Together | Girl Youre So Together
+Girl, Don't Take Your Love From Me | Girl Dont Take Your Love From Me
+Give Me Half A Chance
+Give Thanks To Allah
+Goin' Back To Indiana | Goin Back To Indiana | Going Back To Indiana
+Goin' Places | Goin Places | Going Places
+Got The Hots
+Got To Be There
+Greatest Show On Earth
+Groove Of Midnight
+Hallelujah Day
+Happy Birthday Lisa
+He's The Wizard | Hes The Wizard
+Heaven Can Wait
+Here I Am (Come And Take Me) | Here I Am
+Hold My Hand
+Hot Street
+I Am a Loser
+I Can't Help It | I Cant Help It
+I Have This Dream
+I Hear A Symphony
+I Just Can't Stop Loving You | I Just Cant Stop Loving You | Todo Mi Amor Eres Tú | Je Ne Veux Pas La Fin De Nous
+I Need You
+I Never Heard
+I Wanna Be Where You Are
+I Was Made To Love Her
+I'll Be Right Here Waiting For You | Ill Be Right Here Waiting For You
+I'll Come Home To You | Ill Come Home To You
+I'm In Love Again | Im In Love Again
+I'm So Blue | Im So Blue
+I've Gotta Be Me | Ive Gotta Be Me
+
+[100]
+If I Don't Love You This Way | If I Dont Love You This Way
+If You Don't Love Me | If You Dont Love Me
+If You'd Only Believe | If Youd Only Believe
+If'N I Was God | IfN I Was God | If I Was God
+In Our Small Way
+In The Back
+Incredible
+Innocent Man
+Is It Scary
+It's The Falling In Love | Its The Falling In Love
+It's Too Late To Change The Time | Its Too Late To Change The Time
+Jane Is a Groupie
+Johnny Raven
+Just A Little Bit Of You
+Just Good Friends
+Keep The Faith
+Keep Your Head Up
+Little Christmas Tree
+Little Susie
+Lonely Teardrops
+Looking Through The Windows
+Love Is Here And Now You're Gone | Love Is Here And Now Youre Gone
+Love's Gone Bad | Loves Gone Bad
+Lovely One
+Loving You
+Make Tonight All Mine
+Man In Black
+Maria (You Were The Only One) | Maria
+Mind Is The Magic
+Monkey Business
+Monster
+Morning Glow
+Much Too Soon
+Music and Me
+My Girl
+Nite Line | Night Line
+No Friend Of Mine
+On The Line
+One Day In Your Life
+One More Chance
+People Make The World Go Round
+People Of The World
+Planet Earth
+PoorLife | Poor Life
+Price Of Fame
+Push Me Away
+Ready 2 Win | Ready To Win
+Remember What I Told You
+Rockin' Robin | Rockin Robin | Rocking Robin
+Save Me
+Scared Of The Moon
+Serious Effect
+She Drives Me Wild
+She Got It
+She Was Lovin' Me | She Was Lovin Me | She Was Loving Me
+She's Trouble | Shes Trouble
+Shoo-Be-Doo-Be-Doo-Da-Day | Shoo Be Doo Be Doo Da Day
+Skywriter
+Slave To The Rhythm
+Soldier Boy
+Somebody's Watching Me | Somebodys Watching Me
+Someone In The Dark
+Someone Put Your Hand Out
+Song Groove | Abortion Papers
+Soon As I Get Home
+Space Dance
+State Of Shock
+Stay (Carry On)
+Streetwalker
+Sunset Driver
+Superfly Sister
+Take Me Away
+Take Me Back
+Tease Me
+Tell Me I'm Not Dreamin' | Tell Me Im Not Dreamin | Tell Me I'm Not Dreaming
+That's What Love Is Made Of | Thats What Love Is Made Of
+The Filling That We Have
+The Lady In My Life | Lady In My Life
+The Lost Children
+The Love You Save
+The Toy
+The Way You Love Me
+There Must Be More To Life Than This
+Things I Do For You
+This Place Hotel | Heartbreak Hotel
+This Time Around
+Threatened
+Throwing Your Life Away
+To Make My Father Proud
+Too Young
+Touch The One You Love
+Turnin' Me Off | Turnin Me Off | Turning Me Off
+Up Again
+We Are Here To Change The World
+We Be Ballin' | We Be Ballin | We Be Balling
+We're Almost There | Were Almost There
+We've Got A Good Thing Going | Weve Got A Good Thing Going
+We've Got Forever | Weve Got Forever
+We've Had Enough | Weve Had Enough
+What a Lovely Way To Go
+What Goes Around Comes Around
+What More Can I Give | Todo Para Ti
+What Will It Take
+Whatever Happens
+Whatzupwitu
+When I Come Of Age
+When We Grow Up
+Who Do You Know
+Who's Lookin' For A Lover | Whos Lookin For A Lover | Who's Looking For A Lover
+Why You Wanna Trip On Me
+Willing & Waiting | Willing and Waiting
+Wings Of My Love
+With a Child's Heart | With a Childs Heart
+Work That Body
+You Are My Life
+You Are There
+You Can Cry On My Shoulder
+You Can't Win | You Cant Win
+You Don't Stand Another Chance | You Dont Stand Another Chance
+You Really Got A Hold On Me
+You Were There
+You're Good For Me | Youre Good For Me
+You're The One | Youre The One
+You've Got A Friend | Youve Got A Friend
+Your Ways
+Zip-A-Dee-Doo-Dah | Zip A Dee Doo Dah

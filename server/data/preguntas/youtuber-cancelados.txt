@@ -6,7 +6,7 @@ categoria: Foto
 consigna: Nombrá un youtuber de esta foto
 activa: si
 apellidos: si
-imagen: youtubers-foto.jpeg
+imagen: foto-youtubers.jpeg
 
 [10]
 Alejo Igoa

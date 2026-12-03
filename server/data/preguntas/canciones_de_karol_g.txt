@@ -1,67 +1,168 @@
 # Línea N · una pregunta por archivo. Después de editar: npm run db:import
 # Un nombre por renglón. Variantes con |
-# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Canciones de Karol G.
 
-categoria: Musica 
+categoria: Música
 consigna: Nombrá una canción de Karol G
 activa: si
 apellidos: no
 
 [10]
-Tusa | Tusa (part. Nicki Minaj)
+Tusa
 PROVENZA
-TQG | TQG (part. Shakira)
+TQG | Te Quedó Grande
 Bichota
-MAMIII | MAMIII (part. Becky G)
-QLONA | QLONA (part. Peso Pluma)
+MAMIII | Mami
+QLONA | Culona
 Si Antes Te Hubiera Conocido
 AMARGURA
 MI EX TENÍA RAZÓN
-GATÚBELA | GATÚBELA (part. Maldy)
+GATÚBELA
 
 [30]
-SEJODIOTO
-CAIRO | CAIRO (part. Ovy On The Drums)
-EL MAKINON | EL MAKINON (part. Mariah Angeliq)
+SEJODIOTO | Se Jodió Todo
+CAIRO
+EL MAKINON
 TUS GAFITAS
-OKI DOKI
+OKI DOKI | Okidoki
 GUCCI LOS PAÑOS
-X SI VOLVEMOS | X SI VOLVEMOS (part. Romeo Santos)
-CONTIGO | CONTIGO (part. Tiësto)
-OCEAN
+X SI VOLVEMOS | Por Si Volvemos
+CONTIGO
+Ocean
 EL BARCO
 
 [60]
-Ay, DiOs Mío!
-SECRETO | Secreto (part. Anuel AA)
-CHINA | China (part. Anuel AA, Daddy Yankee, Ozuna y J Balvin)
-LOCATION | LOCATION (part. Anuel AA y J Balvin)
-BARCO
+Ay, DiOs Mío! | Ay Dios Mío
+Secreto
+China
+LOCATION
 CAROLINA
-DISPO | DISPO (part. Young Miko)
-VERANO ROSA | Verano Rosa (part. Feid)
-FRIKI | FRIKI (part. Feid)
-MAÑANA SERÁ BONITO | MAÑANA SERÁ BONITO (part. Carla Morrison)
+DISPO
+Verano Rosa
+FRIKI
+MAÑANA SERÁ BONITO
+A Su Boca La Amo
+Alguien que te amaba
+Amor No Hay
+Bajo Control
+Bandida Entrenada
+BICHOTAG
+Con quién andará? | Con quién andará
+Cuando Me Muera Te Olvido
+DÉJALOS QUE MIREN
+Después de ti
+Dicen
+Dile Luna
+DVD
+Eclipse
+El Pecado
+Enjoy Yourself
+Eres Mi Todo
+Ese Hombre Es Malo
+Final feliz
+For u My lova | For You My Lova
+Go Karo
+Gracias a Ti
+
+[67]
+LEYENDAS
 
 [100]
-200 COPAS
-MANANA SERA BONITO
-BBE Y WOW | BbY WOW (part. Judeline y rusowsky)
-BEAUTIFUL BOY | BEAUTIFUL BOY (feat. Ludacris & Emilee)
-PASTAS Y GUSTOS
-PUNTOS G
-A SOLAS
-AHORA ME LLAMA | Ahora Me Llama (part. Bad Bunny)
-HIJOEPUTA | Hijoepu*# (part. Gloria Trevi)
-KÁRMIKA | KÁRMIKA (part. Bad Gyal y Sean Paul)
-LABIOS MORDIDOS | Labios Mordidos (part. Kali Uchis)
-MI CAMA | Mi Cama
-MI MALA | Mi Mala (part. Mau y Ricky)
-ODISEA | ODISEA (part. Ozuna)
-OJOS FERRARI | OJOS FERRARI (part. Justin Quiles y Angel Dior)
-PERO TÚ | PERO TÚ (part. Quevedo)
-S91
-UN VIAJE | Un Viaje (part. Jotaerre, Alejo y Moffa)
-UNA NOCHE EN MEDELLIN REMIX | UNA NOCHE EN MEDELLÍN (remix) (part. Cris Mj y Ryan Castro)
-WATATI | WATATI (part. Aldo Ranks)
+Ivonny Bonita
+La Reina Presenta
+La Vida Continuó
+Lloro Por Ti
+Lo Sabe Dios
+Love With a Quality
+Maybe
+MERCURIO
+Milagros
+Muñeco de Lego
+My Family
+No Me Cansaré
+Pineapple
+QUÉ CHIMBA DE VIDA
+Ricos Besos
+Si lo ven
+Sin Corazón
+Tá OK | Ta OK
+Te llevas To | Te Llevas Todo
+Te Sigo Esperando
+Tu Perfume
+Yo Aprendí
+Como Tú Ninguna
++57 | Más 57
+200 COPAS | Doscientas Copas
+301
+A Ella
+A Solas
+Ahí
+Ahora Me Llama
+Amiga Mía
+Amor de Dos
+ARRANCA PAL CARAJO
+Baby
+BbY WOW | Baby Wow
+BEAUTIFUL BOY
+Bebesita
+Bebiendo Lágrimas
+BESTIES
+Caballero
+Caramelo
+Casi Nada
+Coleccionando Heridas
+CONTIGO VOY A MUERTE
+Créeme
+Culpables
+DAÑAMOS LA AMISTAD
+Dices Que Te Vas
+Dime
+Dime Que Sí
+Don't Be Shy | Dont Be Shy
+En La Cara
+En La Playa
+FKN Movie | Fucking Movie
+Follow
+Ganas de Ti
+GATITA GANGSTER
+GATO MALO
+Hello
+Hijoepu*# | Hijoepu | Hijueputa
+KÁRMIKA
+La Dama
+La Ocasión Perfecta
+LA VIDA ES UNA
+Labios Mordidos
+LATINA FOREVA
+Lo Que Siento Por Ti
+MATADORA
+ME TENGO QUE IR
+Mi Cama
+Mi Mala
+MIENTRAS ME CURO DEL CORA | Mientras Me Curo Del Corazón
+No Fue Suficiente
+No Puedo Vivir Sin Él
+ODISEA
+OJOS FERRARI
+Papasito
+PERO TÚ
+Poblado
+Princesa
+Punto G
+S91 | Salmo 91
+Se Puso Linda
+Si Te Confieso
+SOLA ES MEJOR
+Still
+Te Lo Quiero Hacer
+Tropicoqueta
+Tu Pum Pum
+Un Gatito Me Llamó
+Un Viaje
+UNA NOCHE EN MEDELLÍN
+ÚNICA
+Viajando Por El Mundo
+Vibra Continente
+Vivo Por Ella
+WATATI
+Ya No Te Creo

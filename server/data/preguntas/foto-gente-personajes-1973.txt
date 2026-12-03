@@ -1,0 +1,43 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Foto de tapa "Personajes del año 1973" de la revista Gente. Categoría Foto: la foto es la pregunta.
+
+categoria: Foto
+consigna: Nombrá un personaje de los Personajes del Año 1973 según la revista Gente
+activa: si
+apellidos: si
+imagen: gente-personajes-del-ano-1973.jpg
+credito: Revista Gente · Personajes del año 1973
+
+[10]
+Mirtha Legrand
+Carlos Monzón
+Fernando de la Rúa
+Jorge Porcel
+
+[20]
+Andrea Del Boca
+Soledad Silveyra
+Roberto Fontanarrosa
+Adolfo Bioy Casares
+Teté Coustarot
+
+[40]
+Julio Lagos
+Marcelo Trobbiani
+Gachi Ferrari
+
+[60]
+Ginamaría Hidalgo
+María de los Ángeles Medrano
+Juan Marcelo
+
+[80]
+Raquel Giscafré
+Yolanda Ortiz
+
+[100]
+Hugo Casares
+Pedro Márquez
+Héctor Merlos
+Carlos Jarque
