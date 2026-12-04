@@ -1,0 +1,62 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Foto grupal del Bailando por un sueño 2023 (participantes y jurado). Categoría Foto: la foto es la pregunta.
+
+categoria: Foto
+consigna: Nombrá un personaje del Bailando por un sueño 2023
+activa: si
+apellidos: si
+imagen: foto-bailando-2023.webp
+credito: Revista Gente · Bailando por un sueño 2023
+
+[10]
+Moria Casán
+Pampita
+Marcelo Tinelli 
+
+[20]
+Ángel de Brito
+Marcelo Polino
+Flor Vigna
+Charlotte Caniggia
+
+[30]
+Coty Romero
+Camila Homs
+Lourdes Sánchez
+El Tirri | Tirri
+Noelia Pompa
+Mónica Farro
+Romina Uhrig
+Coki Ramírez
+Stéfano de Gregorio
+Tomás Holder
+
+[40]
+Romina Malaspina
+Brian Sarmiento
+Lola Latorre
+Alexis Quiroga | El Conejo | Conejo
+Milett Figueroa
+Juliana Díaz
+Kennys Palacios
+Guido Záffora
+Martín Salwe
+
+[50]
+Noel Barrionuevo
+Eva Bargiela
+Maximiliano de la Cruz
+Lali González
+
+[60]
+Julieta Castro
+Anabel Sánchez
+
+[80]
+Fernanda Sosa
+
+[90]
+Nélida Camjalli
+Ian Hachmann
+Arna Karls

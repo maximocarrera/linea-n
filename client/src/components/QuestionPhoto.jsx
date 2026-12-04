@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { Maximize2, X, ZoomIn, ZoomOut } from 'lucide-react';
 
 /**
@@ -274,7 +275,10 @@ function PhotoZoom({ image, alt, onClose, pan = false }) {
     };
   }, []);
 
-  return (
+  // Portal al <body>: la pregunta está adentro de bloques animados con transform, y un
+  // position:fixed adentro de un transform queda atado a ese bloque (no a la pantalla):
+  // en la compu la foto se abría corrida a la derecha en vez de centrada.
+  return createPortal(
     <div
       role="dialog"
       aria-modal="true"
@@ -302,6 +306,7 @@ function PhotoZoom({ image, alt, onClose, pan = false }) {
           <X className="size-6" aria-hidden />
         </button>
       </figure>
-    </div>
+    </div>,
+    document.body,
   );
 }
