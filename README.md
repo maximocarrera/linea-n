@@ -91,6 +91,8 @@ La base `linean.db` no se versiona: las preguntas se regeneran en cada arranque 
 
 Para leer las sugerencias en producción: `railway ssh` (CLI de Railway, dentro del servicio) y `npm run db:sugerencias`.
 
+**Panel de estadísticas** (`/admin/estadisticas`): visitantes, usuarios nuevos y partidas por día. Se activa con la variable `ADMIN_PASSWORD` (sin ella, la página no existe). El navegador pide usuario y contraseña: el usuario puede ser cualquiera. Los números viven en la misma base, así que también necesitan el volumen de arriba.
+
 ### Publicidad (AdSense)
 
 - El script de AdSense está siempre en `client/index.html` (Google lo necesita para revisar el sitio) y `client/public/ads.txt` declara el editor.

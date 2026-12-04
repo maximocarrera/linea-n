@@ -13,6 +13,8 @@ import { IMAGES_WEB_DIR } from '../db/images.js';
 import { parseIds } from './ids.js';
 import { Catalog, acercaPage, categoriaPage, comoJugarPage, preguntasPage, privacidadPage, robotsTxt, sitemapXml } from './pages.js';
 import { RoomManager } from './rooms.js';
+import { Metrics } from './metrics.js';
+import { adminAuth, statsPage } from './admin.js';
 import { registerSocketHandlers } from './handlers.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -39,7 +41,8 @@ const playable = store.countPlayable();
 if (playable === 0) console.warn(`⚠ La base ${DB_PATH} no tiene preguntas activas. Corré: npm run db:seed`);
 else console.log(`📚 ${playable} preguntas activas en ${DB_PATH}`);
 
-const rooms = new RoomManager(io, store);
+const metrics = new Metrics(store.db);
+const rooms = new RoomManager(io, store, metrics);
 registerSocketHandlers(io, rooms);
 
 app.use(compression());
@@ -52,6 +55,7 @@ const limits = {
   soloResults: rateLimiter({ max: 30, windowMs: 10 * 60_000 }),
   suggestion: rateLimiter({ max: 6, windowMs: 10 * 60_000 }),
   suggestionGlobal: rateLimiter({ max: 300, windowMs: 60 * 60_000 }), // tope total por hora
+  visit: rateLimiter({ max: 60, windowMs: 10 * 60_000 }),
 };
 const tooMany = (res) => res.status(429).json({ error: 'Muchos pedidos seguidos. Probá de nuevo en unos minutos.' });
 const tickets = new SoloTickets();
@@ -66,6 +70,7 @@ app.get('/api/solo-game', (req, res) => {
     const questions = store.pickGame(QUESTIONS_PER_GAME, parseIds(req.query.exclude));
     if (!questions.length) return res.status(503).json({ error: 'No hay preguntas cargadas todavía.' });
     const gameId = tickets.open(questions.map((q) => q.id));
+    metrics.game('solo', 'inicio', [req.query.pid]);
     res.set('Cache-Control', 'no-store').json({ gameId, questions: questions.map(toWire) });
   } catch (err) {
     console.error('solo-game:', err);
@@ -95,6 +100,7 @@ app.post('/api/solo-game/:gameId/results', json, (req, res) => {
     ticket.summary = store
       .crowd(questions.map((q) => ({ id: q.id, category: q.category, prompt: q.prompt, chosen: [mine.get(q.id)] })))
       .map((r) => ({ ...r, mine: mine.get(r.id) ?? null }));
+    metrics.game('solo', 'fin');
     res.set('Cache-Control', 'no-store').json({ rounds: ticket.summary });
   } catch (err) {
     console.error('solo-results:', err);
@@ -117,6 +123,12 @@ app.post('/api/suggestions', json, (req, res) => {
     console.error('suggestions:', err);
     res.status(500).json({ error: 'No se pudo guardar la sugerencia.' });
   }
+});
+
+// Alguien abrió el juego (para el panel de estadísticas). Solo un id al azar del navegador.
+app.post('/api/visit', json, (req, res) => {
+  if (limits.visit(req.ip)) metrics.visit(req.body?.pid);
+  res.status(204).end();
 });
 
 // Portada: categorías y totales de la base (sin preguntas ni respuestas completas).
@@ -158,6 +170,13 @@ app.get('/preguntas/:slug', (req, res, next) => {
 });
 app.get('/acerca', (_req, res) => html(res, acercaPage(catalog.get())));
 app.get('/privacidad', (_req, res) => html(res, privacidadPage()));
+// Panel privado de estadísticas (contraseña en la variable ADMIN_PASSWORD).
+app.get('/admin/estadisticas', adminAuth(process.env.ADMIN_PASSWORD), (_req, res) => {
+  res
+    .set('Cache-Control', 'no-store')
+    .type('html')
+    .send(statsPage(metrics.report(30), { persistent: !IS_PROD || Boolean(process.env.LINEAN_DB) }));
+});
 app.get('/robots.txt', (_req, res) => res.type('text/plain').send(robotsTxt()));
 app.get('/sitemap.xml', (_req, res) => res.type('application/xml').send(sitemapXml(catalog.get())));
 

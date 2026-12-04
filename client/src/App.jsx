@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { GameAdRail } from './components/AdSlot';
 import { track } from './lib/analytics';
+import { sendVisit } from './lib/api';
 import Station from './components/Station';
 import { local, session } from './lib/storage';
 import { useRoom } from './lib/useRoom';
@@ -23,6 +24,8 @@ export default function App() {
     setNameState(v);
     local.set('linean:name', v);
   };
+
+  useEffect(sendVisit, []); // estadísticas propias (panel /admin/estadisticas)
 
   // Una vez dentro de la sala, sacamos ?sala= de la URL
   useEffect(() => {

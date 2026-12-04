@@ -41,10 +41,11 @@ const pushRecent = (list, id) => [...list.filter((x) => x !== id), id].slice(-RE
  * lobby → question → reveal → question → ... → finished → (restart) → lobby
  */
 export class Room {
-  constructor(io, code, store) {
+  constructor(io, code, store, metrics = null) {
     this.io = io;
     this.code = code;
     this.store = store;
+    this.metrics = metrics; // estadísticas del panel /admin (opcional)
     this.players = new Map(); // playerId -> { id, name, color, score, connected, socketId }
     this.hostId = null;
     this.state = 'lobby';
@@ -207,6 +208,7 @@ export class Room {
     this.played = [];
     this.gameOver = null;
     this.roundIndex = -1;
+    this.metrics?.game('amigos', 'inicio', this.connectedPlayers().map((p) => p.id));
     this.nextRound();
     return { ok: true };
   }
@@ -329,6 +331,7 @@ export class Room {
   finish() {
     clearTimeout(this.timer);
     this.state = 'finished';
+    this.metrics?.game('amigos', 'fin');
     this.gameOver = { ranking: this.scoreboard(), rounds: this.crowdSummary() };
     this.io.to(this.channel).emit('game:over', this.gameOver);
     this.broadcast();
@@ -391,9 +394,10 @@ export class Room {
 }
 
 export class RoomManager {
-  constructor(io, store) {
+  constructor(io, store, metrics = null) {
     this.io = io;
     this.store = store;
+    this.metrics = metrics;
     this.rooms = new Map();
     // Limpieza periódica de salas vacías
     setInterval(() => this.sweep(), 30_000).unref();
@@ -408,7 +412,7 @@ export class RoomManager {
     do {
       code = Array.from({ length: 4 }, () => CODE_ALPHABET[Math.floor(Math.random() * CODE_ALPHABET.length)]).join('');
     } while (this.rooms.has(code));
-    const room = new Room(this.io, code, this.store);
+    const room = new Room(this.io, code, this.store, this.metrics);
     this.rooms.set(code, room);
     return room;
   }

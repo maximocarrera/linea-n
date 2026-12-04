@@ -286,6 +286,7 @@ export function privacidadPage() {
 
 <h2>Estadísticas de uso</h2>
 <p>Usamos Google Analytics para saber cuánta gente visita el sitio y juega (por ejemplo, cuántas partidas se empiezan y se terminan, desde qué país y con qué tipo de dispositivo). Google Analytics usa cookies y no recibe tu nombre ni tus respuestas. Podés bloquearlo con el <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">complemento de inhabilitación de Google Analytics</a> o desde la configuración de tu navegador.</p>
+<p>Además, el juego guarda en tu navegador un identificador al azar (no tiene tu nombre ni ningún dato tuyo) que sirve para las salas y para que nosotros contemos cuántas personas distintas entran y juegan cada día. Si borrás los datos del sitio en tu navegador, se genera uno nuevo.</p>
 
 <h2>Registros técnicos</h2>
 <p>Como cualquier servidor web, el nuestro procesa la dirección IP de cada pedido. La usamos solo en memoria para limitar el spam (por ejemplo, cuántas sugerencias se mandan por minuto) y no la guardamos asociada a tus respuestas.</p>
@@ -297,7 +298,7 @@ export function privacidadPage() {
 }
 
 export function robotsTxt() {
-  return `User-agent: *\nAllow: /\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`;
+  return `User-agent: *\nAllow: /\nDisallow: /api/\nDisallow: /admin/\n\nSitemap: ${SITE}/sitemap.xml\n`;
 }
 
 export function sitemapXml(catalog) {

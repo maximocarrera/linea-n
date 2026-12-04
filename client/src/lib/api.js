@@ -1,4 +1,5 @@
 import { buildQuestion } from '@linean/shared';
+import { getPlayerId } from './storage';
 
 const BASE = import.meta.env.VITE_SERVER_URL || '';
 
@@ -13,6 +14,7 @@ export async function fetchStats({ signal } = {}) {
 export async function fetchSoloGame(recent = [], { signal } = {}) {
   const params = new URLSearchParams();
   if (recent.length) params.set('exclude', recent.join(','));
+  params.set('pid', getPlayerId()); // id al azar del navegador, para contar personas en las estadísticas
   const res = await fetch(`${BASE}/api/solo-game?${params}`, { cache: 'no-store', signal });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.error || 'No se pudo conectar con el servidor.');
@@ -41,6 +43,19 @@ export function sendSoloResults(gameId, plays) {
     soloResults.set(gameId, p);
   }
   return soloResults.get(gameId);
+}
+
+/** Aviso de visita para el panel de estadísticas (una vez por carga de página; si falla, nada). */
+let visited = false;
+export function sendVisit() {
+  if (visited) return;
+  visited = true;
+  fetch(`${BASE}/api/visit`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ pid: getPlayerId() }),
+    keepalive: true,
+  }).catch(() => {});
 }
 
 /** Buzón: { text, questionId?, website (campo trampa) }. */
