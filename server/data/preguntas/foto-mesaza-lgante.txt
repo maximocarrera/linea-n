@@ -1,0 +1,23 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Foto de una mesa de Mirtha Legrand con L-Gante (sin crédito). Categoría Foto: la foto es la pregunta.
+
+categoria: Foto
+consigna: Nombrá un personaje de esta Mesaza
+activa: si
+apellidos: si
+imagen: foto-mesaza-lgante.jpg
+
+[10]
+Mirtha Legrand
+L-Gante | Lgante
+
+[30]
+Marina Calabro
+
+[60]
+Luciana Salazar
+
+[100]
+Roberto Garcia Moritan | Marido de Pampita
+Ceferino Reato 

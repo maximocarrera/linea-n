@@ -1,0 +1,118 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Foto de tapa "Personajes del año 2022" de la revista Gente. Categoría Foto: la foto es la pregunta.
+
+categoria: Foto
+consigna: Nombrá un personaje de los Personajes del Año 2022 según la revista Gente
+activa: si
+apellidos: si
+imagen: gente-personajes-del-ano-2022.webp
+credito: Revista Gente · Personajes del año 2022
+
+[10]
+Mirtha Legrand
+Susana Giménez
+Marcelo Tinelli
+Moria Casán
+Pampita
+Natalia Oreiro
+Patricia Bullrich
+Florencia Peña
+Valeria Mazza
+
+[20]
+Darío Barassi
+Lizy Tagliani
+Nicole Neumann
+Vero Lozano
+Andy Kusnetzoff
+Benjamín Vicuña
+Flor de la V
+Ángel de Brito
+Cristina Pérez
+Rodolfo Barili
+Jésica Cirio
+Laurita Fernández
+Santi Maratea
+Yanina Latorre
+Jey Mammón
+Esteban Bullrich
+Fabiola Yánez
+Flor Vigna
+Nicolás Occhiato
+
+[30]
+Leo Ponzio
+Darío Lopilato
+Karina Mazzocco
+Alex Caniggia
+Luciana Salazar
+Cande Tinelli
+Jairo
+Dolli Irigoyen
+Luis Novaresio
+Diego Leuco
+Sebastián Wainraich
+Adrián Pallares
+Rodrigo Lussich
+Nati Jota
+Callejero Fino
+Camila Homs
+Matías Lammens
+Pablo Vilouta
+Benito Fernández
+
+[40]
+Luciana Geuna
+Fer Dente
+Elena Roger
+Grego Rossello
+Cande Ruggeri
+Cande Molfese
+Tuli Acosta
+Flor Jazmín Peña
+Gino Bogani
+María Belén Ludueña
+Luli Fernández
+Juariu
+Diego Poggi
+Nacho Elizalde
+Zoe Gotusso
+Agus Casanova
+Carlos Páez Rodríguez (Carlitos Páez)
+
+[50]
+Claudia Piñeiro
+Alejandro Bercovich
+Dan Breitman
+Ariel Winograd
+Agustina Gorzelany
+Gabriel Lage
+Claudio Cerini
+Diana Zurco
+Matilda Salazar
+
+[60]
+Oscar Herrera Ahuad
+Marina Charpentier
+Flor Freijo
+Inés de los Santos
+Alejandro Paker
+Jorge Rey
+Alejandro Roemmers
+
+[70]
+Martín Ron
+Ángela Navarro
+Darío Turovelzky
+
+[80]
+Carla Calabrese
+Panni Margot
+
+[100]
+Jorge Zanella
+Florencia Cayrol
+Agustín Barletta
+Federico Pastori
+Zhanna Chuchman

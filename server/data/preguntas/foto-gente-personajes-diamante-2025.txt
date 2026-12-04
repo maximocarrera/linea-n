@@ -6,7 +6,7 @@ categoria: Foto
 consigna: Nombrá un personaje de los Personajes Diamante 2026 según la revista Gente
 activa: si
 apellidos: si
-imagen: gente-personajes-diamante-del-ano-2026.jpg
+imagen: gente-personajes-diamante-del-ano-2026.webp
 credito: Revista Gente · Personajes del año 2026
 
 [10]

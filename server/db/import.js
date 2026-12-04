@@ -85,7 +85,7 @@ for (const [file, parsed] of parsedFiles) {
 
   // Foto opcional: se achica y se guarda en server/data/imagenes/web/.
   // Categoría Foto: la foto ES la pregunta ("Nombrá una persona de esta foto"), así que es
-  // obligatoria, va en alta (se mira con zoom) y la consigna se puede repetir entre preguntas.
+  // obligatoria y va en alta (se mira con zoom). La consigna, como en todas, no se puede repetir.
   const isPhoto = meta.category === PHOTO_CATEGORY;
   if (isPhoto && !meta.image) errors.push(`las preguntas de la categoría ${PHOTO_CATEGORY} necesitan "imagen:"`);
   let imageName = null;
@@ -102,7 +102,7 @@ for (const [file, parsed] of parsedFiles) {
     // En Foto muchas imágenes son de redes sin autor conocido: ahí el crédito es opcional.
     if (imageName && !meta.imageCredit && !isPhoto) warnings.unshift('tiene foto pero no "credito:" (autor y licencia de la foto)');
   }
-  if (drafts && meta.prompt && !isPhoto) {
+  if (drafts && meta.prompt) {
     const existing = byPrompt.get(meta.prompt);
     if (existing) errors.push(`ya hay una pregunta con esta consigna en el juego (${existing.source ?? `#${existing.id}`})`);
   }
@@ -121,9 +121,14 @@ for (const [file, parsed] of parsedFiles) {
     try {
       db.exec('BEGIN');
       let id = bySource.get(file)?.id;
-      if (!id && !isPhoto) {
+      if (!id) {
+        // Misma consigna en la base: si su archivo ya no existe es un archivo renombrado y se
+        // reusa la pregunta (conserva sus estadísticas). Si existe, la consigna está repetida.
         const adopt = byPrompt.get(meta.prompt);
-        if (adopt?.source && adopt.source !== file) throw new Error(`la consigna ya está en uso por ${adopt.source}`);
+        const renamed = adopt?.source && !existsSync(path.join(QUESTIONS_DIR, adopt.source));
+        if (adopt?.source && adopt.source !== file && !renamed) {
+          throw new Error(`la consigna ya está en uso por ${adopt.source} (las consignas no se pueden repetir)`);
+        }
         id = adopt?.id;
       }
       if (id) {

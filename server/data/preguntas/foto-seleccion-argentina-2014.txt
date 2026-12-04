@@ -1,0 +1,28 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Foto de la Selección Argentina en el Mundial 2014 (sin crédito). Categoría Foto: la foto es la pregunta.
+
+categoria: Foto
+consigna: Nombrá un jugador de esta foto (Selección Argentina 2014)
+activa: si
+apellidos: si
+imagen: seleccion-2014.jpg
+
+[10]
+Lionel Messi 
+Sergio 'Chiquito' Romero | Sergio Romero | Chiquito
+Gonzalo 'Pipita' Higuain | Gonzalo Higuain | Pipita
+
+[30]
+Martin Demichelis
+Javier Mascherano
+Marcos Rojo
+
+[60]
+Enzo Perez
+Lucas Biglia
+
+[100]
+Ezequiel 'Pocho' Lavezzi | Ezequiel Lavezzi | Pocho
+Ezequiel Garay
+Pablo Zabaleta
