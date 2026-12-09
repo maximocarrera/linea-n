@@ -1,0 +1,72 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Electrodomésticos de uso hogareño (incluye nombres habituales y coloquiales usados en Argentina).
+
+categoria: General 
+consigna: Nombrá un electrodoméstico
+activa: si
+apellidos: no
+
+[10]
+Heladera | Refrigerador | Nevera
+Microondas | Horno microondas
+Lavarropas | Lavadora
+Televisor | Tele | TV | Smart TV
+Licuadora
+Tostadora
+Pava eléctrica | Pava
+Plancha
+Aspiradora
+Aire acondicionado | Aire | Split
+Ventilador
+Cafetera
+Horno eléctrico
+Secador de pelo | Secador de cabello
+
+[30]
+Freidora de aire | Air fryer
+Batidora
+Minipimer | Mixer | Batidora de mano
+Estufa eléctrica | Caloventor | Vitroconvector | Radiador eléctrico
+Freezer | Congelador
+Lavavajillas
+Secarropas | Secadora | Koh-i-noor | Kohinoor
+Exprimidor | Exprimidor eléctrico
+Sandwichera
+Extractor de aire | Campana | Purificador de aire
+Multiprocesadora | Procesadora de alimentos
+Planchita de pelo | Plancha de pelo | Alisadora
+Lustraspiradora | Lustradora
+
+[60]
+Aspiradora robot | Robot aspirador | Roomba
+Panquequera | Panquequera eléctrica
+Wafflera
+Pochoclera
+Yogurtera
+Maquina de hacer pan | Fábrica de pan | Horno de pan
+Jugosera | Juguería | Extractor de jugos | Juguera
+Vaporetto | Limpiadora a vapor | Vaporeta
+Deshumidificador
+Humidificador
+Cava de vinos | Cava eléctrica
+Anafe eléctrico | Anafe
+Termotanque eléctrico | Calefón eléctrico
+Afeitadora eléctrica | Máquina de afeitar
+
+[100]
+Envasadora al vacío | Selladora al vacío
+Deshidratador de alimentos | Deshidratador
+Heladera portátil | Conservadora eléctrica
+Máquina de hacer pastas | Fábrica de pastas eléctrica
+Fondue eléctrica
+Racletera | Raclette
+Arrocera | Olla arrocera
+Olla a presión eléctrica
+Cocina a inducción | Anafe de inducción
+Secador de manos
+Trturador de basura | Triturador de alimentos
+Manta eléctrica | Calientacamas
+Rizador de pelo | Buclera
+Depiladora eléctrica

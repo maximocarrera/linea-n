@@ -1,0 +1,71 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Especialidades médicas reconocidas en Argentina (incluye denominaciones habituales de la especialidad y del especialista).
+
+categoria: General 
+consigna: Nombrá una especialidad médica
+activa: si
+apellidos: no
+
+[10]
+Pediatría | Pediatra
+Cardiología | Cardiólogo | Cardióloga
+Dermatología | Dermatólogo | Dermatóloga
+Ginecología | Ginecólogo | Ginecóloga | Tocoginecología | Ginecología y Obstetricia
+Oftalmología | Oftalmólogo | Oftalmóloga | Oculista
+Traumatología | Traumatólogo | Traumatóloga | Ortopedia y Traumatología
+Neurología | Neurólogo | Neuróloga
+Psiquiatría | Psiquiatra
+Clínica Médica | Médico Clínico | Médica Clínica | Medicina Interna
+Odontología | Odontólogo | Odontóloga | Dentista
+Nutrición | Nutricionista | Médica Nutricionista | Médico Nutricionista
+Kinesiología | Kinesiólogo | Kinesióloga | Fisiatría | Medicina Física y Rehabilitación
+Urología | Urólogo | Uróloga
+
+[30]
+Otorrinolaringología | Otorrino | Otorrinolaringólogo | Otorrinolaringóloga
+Gastroenterología | Gastroenterólogo | Gastroenteróloga
+Endocrinología | Endocrinólogo | Endocrinóloga
+Neumonología | Neumonólogo | Neumonóloga | Neumología
+Obstetricia | Obstetra
+Oncología | Oncólogo | Oncóloga
+Cirugía General | Cirujano | Cirujana | Cirugía
+Anestesiología | Anestesista | Anestesiólogo | Anestesióloga
+Alergia e Inmunología | Alergista | Inmunología | Alergología
+Radiología | Radiólogo | Radióloga | Diagnóstico por Imágenes
+Medicina General | Médico de Familia | Medicina Familiar | Medicina General y Familiar
+Geriatría | Geriatra | Gerontología
+Cirugía Plástica | Cirujano Plástico | Cirugía Plástica y Reparadora
+
+[60]
+Hematología | Hematólogo | Hematóloga
+Nefrología | Nefrólogo | Nefróloga
+Reumatología | Reumatólogo | Reumatóloga
+Infectología | Infectólogo | Infectóloga
+Proctología | Proctólogo | Proctóloga | Coloproctología
+Hepatología | Hepatólgo | Hepatólga
+Neurocirugía | Neurocirujano | Neurocirujana
+Cirugía Cardiovascular | Cirujano Cardiovascular | Cardiocirugía
+Terapia Intensiva | Intensivista | Medicina Crítica
+Medicina Legal | Médico Legista | Medicina Forense | Forense
+Patología | Anatomía Patológica | Patólogo | Patóloga
+Medicina del Deporte | Deportología | Deportólogo | Deportóloga
+Fonoaudiología | Fonoaudiólogo | Fonoaudióloga
+Flebolología | Flebología | Flebólogo | Flebóloga
+
+[100]
+Toxicología | Toxicólogo | Toxicóloga
+Genética Médica | Genetista
+Medicina Nuclear
+Hemoterapia | Hemoterapia e Inmunohematología
+Medicina del Trabajo | Medicina Laboral
+Epidemiología | Epidemiólogo | Epidemióloga
+Mastología | Mastólogo | Mastóloga
+Sexología | Sexólogo | Sexóloga | Sexología Clínica
+Andrología | Andrólogo | Andróloga
+Neonatología | Neonatólogo | Neonatóloga
+Paliativos | Cuidados Paliativos | Medicina Paliativa
+Medicina Aeroespacial | Medicina Aeronáutica
+Medicina Hiperbárica
+Farmacología Clínica | Farmacología

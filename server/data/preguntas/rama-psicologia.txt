@@ -1,0 +1,55 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Ramas, áreas de aplicación y corrientes principales de la Psicología (incluye denominaciones habituales en universidades argentinas como la UBA).
+
+categoria: General 
+consigna: Nombrá una rama o corriente de la psicología
+activa: si
+apellidos: no
+
+[10]
+Psicología Clínica | Clínica
+Psicoanálisis | Psicología Psicoanalítica
+Psicología Infantil | Psicología del Niño | Psicología Infantojuvenil
+Psicología Social | Social
+Psicología Laboral | Laboral | Psicología Organizacional | Psicología del Trabajo
+Psicología Cognitiva | Cognitiva | Cognitivismo | Terapia Cognitivo Conductual | TCC
+Conductismo | Psicología Conductual | Conductista
+Psicología Educacional | Educacional | Psicología Educativa
+
+[30]
+Psicología Forense | Forense | Psicología Jurídica
+Psicología del Deporte | Psicología Deportiva | Deportiva
+Psicología Evolutiva | Psicología del Desarrollo | Evolutiva
+Neuropsicología | Neuropsicología Clínica
+Psicología Sistémica | Sistémica | Terapia Sistémica
+Psicología Humanista | Humanismo | Humanista
+Gestalt | Psicología de la Gestalt | Terapia Gestalt
+Sexología | Psicología de la Sexualidad
+
+[60]
+Psicología Comunitaria | Comunitaria
+Psicología Criminal | Psicología Criminológica | Criminología
+Psicología Experimental | Experimental
+Psicología del Consumidor | Psicología del Marketing | Neuromarketing
+Psicología Institucional | Institucional
+Psicología Positiva | Positiva
+Psicología Perinatal | Perinatal
+Psicogerontología | Psicología de la Tercera Edad | Psicología del Envejecimiento
+Psicología de la Salud | Salud
+Psicología Ambiental | Ambiental
+
+[100]
+Psicología Transpersonal | Transpersonal
+Psicología Evolucionista | Evolucionista
+Psicología Política | Política
+Psicología Intercultural | Psicología Transcultural
+Psicología Militar | Militar
+Psicología Aeronáutica | Psicología Aeroespacial
+Psicología del Tránsito | Psicología Vial
+Psicología de Emergencias | Psicología de Catástrofes | Psicología de Desastres
+Psicometría
+Psicobiología | Psicofisiología | Psicología Biológica
+Psicología Comparada | Psicología Animal
+Etología

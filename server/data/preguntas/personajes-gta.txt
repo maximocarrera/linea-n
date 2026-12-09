@@ -1,0 +1,46 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Protagonistas jugables de la saga Grand Theft Auto (incluye entregas principales, expansiones y spin-offs).
+
+categoria: Videojuegos
+consigna: Nombrá un protagonista de GTA
+activa: si
+apellidos: no
+
+
+[10]
+Carl Johnson | CJ | Carl "CJ" Johnson
+Tommy Vercetti | Tommy
+Trevor Philips | Trevor
+Michael De Santa | Michael | Michael Townley
+Franklin Clinton | Franklin
+Niko Bellic | Niko
+
+[30]
+Claude | Claude Speed
+Lucía Caminos | Lucía | Lucia
+Jason Duval | Jason
+Johnny Klebitz | Johnny
+Luis Fernando López | Luis López | Luis Lopez
+
+[60]
+Toni Cipriani | Toni
+Victor Vance | Vic Vance | Victor
+Huang Lee | Huang
+
+[100]
+Mike
+Bubba
+Divine
+Katie
+Kivlov
+Mikki
+Travis
+Troy
+Ulrika
+Rodney Morash | Rodney
+Charles Jones | Charles
+Maurice Caine | Maurice
+Mick Casey | Mick
+Sid Vacant | Sid

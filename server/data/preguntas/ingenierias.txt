@@ -1,0 +1,63 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Ramas y carreras de Ingeniería (incluye denominaciones habituales en universidades argentinas como UBA y UTN).
+
+categoria: General
+consigna: Nombrá un tipo de ingeniería
+activa: si
+apellidos: no
+
+[10]
+Ingeniería Civil | Civil
+Ingeniería Industrial | Industrial
+Ingeniería Mecánica | Mecánica
+Ingeniería Química | Química
+Ingeniería Electrónica | Electrónica
+Ingeniería Eléctrica | Eléctrica | Ingeniería Electrotécnica
+Ingeniería en Sistemas | Sistemas | Ingeniería en Sistemas de Información
+Ingeniería en Informática | Informática | Ingeniería en Computación | Ingeniería de Software
+Ingeniería Agronómica | Agronomía | Ingeniería Agraria
+
+[30]
+Ingeniería Ambiental | Ambiental
+Ingeniería Biomédica | Biomédica | Bioingeniería
+Ingeniería Aeroespacial | Aeroespacial | Ingeniería Aeronáutica | Aeronáutica
+Ingeniería Naval | Naval | Ingeniería Naval y Mecánica
+Ingeniería en Alimentos | Alimentos
+Ingeniería en Petróleo | Petróleo | Ingeniería Petrolera
+Ingeniería en Telecomunicaciones | Telecomunicaciones
+Ingeniería Electromecánica | Electromecánica
+Ingeniería Nuclear | Nuclear
+Ingeniería de Materiales | Materiales
+Ingeniería Mecatrónica | Mecatrónica
+
+[60]
+Ingeniería en Minas | Minas | Ingeniería Minera
+Ingeniería Metalúrgica | Metalúrgica | Ingeniería en Metalurgia
+Ingeniería Textil | Textil
+Ingeniería Ferroviaria | Ferroviaria
+Ingeniería Forestal | Forestal
+Ingeniería Hidráulica | Hidráulica
+Ingeniería Geodésica | Geodesia | Ingeniería en Agrimensura | Agrimensura
+Ingeniería en Sonido | Sonido
+Ingeniería en Transporte | Transporte
+Ingeniería en Seguridad e Higiene | Seguridad e Higiene | Ingeniería Laboral
+Ingeniería en Robótica | Robótica
+Ingeniería Genética | Genética
+Ingeniería en Biotecnología | Biotecnología
+
+[100]
+Ingeniería Acústica | Acústica
+Ingeniería Topográfica | Topografía
+Ingeniería Geológica | Geológica
+Ingeniería Oceánica | Oceánica | Ingeniería Marítima
+Ingeniería Pesquera | Pesquera
+Ingeniería Zootecnista | Zootecnia
+Ingeniería en Recursos Hídricos | Recursos Hídricos
+Ingeniería en Energía | Energética | Ingeniería en Energías Renovables
+Ingeniería Automotriz | Automotriz
+Ingeniería de Producción | Producción
+Ingeniería Fotónica | Fotónica | Ingeniería Óptica
+Ingeniería en Nanotecnología | Nanotecnología
+Ingeniería Financiera | Financiera

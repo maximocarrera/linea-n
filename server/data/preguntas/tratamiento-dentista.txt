@@ -1,0 +1,47 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Tratamientos y procedimientos odontológicos (incluye nombres coloquiales usados en Argentina).
+
+categoria: General
+consigna: Nombrá un tratamiento que te puede hacer un dentista
+activa: si
+apellidos: no
+
+[10]
+Limpieza dental | Limpieza | Tartrectomía | Destartraje
+Arreglo | Empaste | Obturación | Tapadura | Arreglo de caries | Resina
+Conducto | Tratamiento de conducto | Endodoncia
+Extracción | Sacar una muela | Sacar un diente | Exodoncia
+Ortodoncia | Brackets | Aparatos
+Blanqueamiento | Blanqueamiento dental
+Radiografía | Placa | Radiografía dental
+
+[30]
+Corona | Funda | Corona dental
+Implante | Implante dental
+Prótesis | Dentadura postiza | Prótesis dental | Placa dental
+Carillas | Carillas dentales | Carillas de porcelana
+Placa de descanso | Férula de descarga | Placa miorrelajante | Placa para bruxismo
+Fluoración | Aplicación de flúor | Flúor
+Sellador | Selladores | Sellado de fosas y fisuras
+Alineadores | Alineadores invisibles | Invisalign
+
+[60]
+Perno | Perno muñón | Perno y corona
+Puente | Puente dental
+Cirugía de muela de juicio | Extracción de terceros molares | Cirugía de terceros molares
+Curetaje | Raspaje y alisado radicular | Raspado periodontal
+Gingivectomía | Recorte de encía
+Reconstrucción dental | Reconstrucción
+
+[100]
+Apicectomía
+Injerto de encía | Injerto gingival
+Injerto óseo | Injerto de hueso
+Pulpotomía
+Pulpectomía
+Frenectomía | Cirugía de frenillo
+Alargamiento coronario
+Incrustación | Incrustación dental | Onlay | Inlay
+Elevación de seno maxilar

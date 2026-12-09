@@ -1,0 +1,72 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Videojuegos desarrollados y publicados por Rockstar Games (incluye sagas principales, expansiones, remasters y títulos clásicos).
+
+categoria: Videojuegos
+consigna: Nombrá un juego de Rockstar Games
+activa: si
+apellidos: no
+
+[10]
+Grand Theft Auto V | GTA V | GTA 5
+Grand Theft Auto: San Andreas | GTA San Andreas | San Andreas
+Grand Theft Auto: Vice City | GTA Vice City | Vice City
+Grand Theft Auto IV | GTA IV | GTA 4
+Grand Theft Auto III | GTA III | GTA 3
+Grand Theft Auto VI | GTA VI | GTA 6
+Grand Theft Auto Online | GTA Online
+Red Dead Redemption 2 | Red Dead Redemption II | RDR2
+Red Dead Redemption | RDR | RDR1
+Bully | Canis Canem Edit
+
+[30]
+Max Payne
+Max Payne 2 | Max Payne 2: The Fall of Max Payne
+Max Payne 3
+L.A. Noire | LA Noire
+Manhunt
+Manhunt 2
+Midnight Club: Street Racing | Midnight Club
+Midnight Club II | Midnight Club 2
+Midnight Club 3: DUB Edition | Midnight Club 3
+Midnight Club: Los Angeles
+Grand Theft Auto | GTA | GTA 1
+Grand Theft Auto 2 | GTA 2
+Grand Theft Auto: Liberty City Stories | GTA Liberty City Stories | Liberty City Stories
+Grand Theft Auto: Vice City Stories | GTA Vice City Stories | Vice City Stories
+Red Dead Online
+
+[60]
+Red Dead Revolver
+The Warriors
+Grand Theft Auto: Chinatown Wars | GTA Chinatown Wars | Chinatown Wars
+Grand Theft Auto: The Lost and Damned | The Lost and Damned
+Grand Theft Auto: The Ballad of Gay Tony | The Ballad of Gay Tony
+Grand Theft Auto: Episodes from Liberty City | Episodes from Liberty City
+Grand Theft Auto Advance | GTA Advance
+Grand Theft Auto: The Trilogy - The Definitive Edition | GTA The Trilogy
+Rockstar Games Presents Table Tennis | Table Tennis
+State of Emergency
+Smuggler's Run
+Smuggler's Run 2 | Smuggler's Run 2: Hostile Territory
+Oni
+
+[100]
+Grand Theft Auto: London 1969 | GTA London 1969 | GTA London
+Grand Theft Auto: London 1961 | GTA London 1961
+Beaterator
+Wild Metal | Wild Metal Country
+Earthworm Jim 3D
+Thrasher: Skate and Destroy | Thrasher
+Monster Truck Madness 64
+The Italian Job
+Surfing H3O
+Austin Powers: Oh, Behave!
+Austin Powers: Welcome to My Underground Lair!
+Evel Knievel
+You Don't Know Jack: Mock 2
+Smuggler's Run: Warzones
+Midnight Club: L.A. Remix
+L.A. Noire: The VR Case Files
+Red Dead Redemption: Undead Nightmare | Undead Nightmare

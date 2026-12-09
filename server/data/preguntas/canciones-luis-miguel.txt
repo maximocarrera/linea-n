@@ -1,5 +1,5 @@
-# Canciones de Luis Miguel, incluidos los boleros de la saga Romance (son versiones, pero se las asocia con él).
-# Sin rancheras de "México en la piel" de las que no estoy seguro.
+# Canciones de Luis Miguel, incluidos los boleros de la saga Romance y las rancheras de "México en la piel" (son versiones, pero se las asocia con él).
+# Sin versiones en portugués o italiano, instrumentales ni medleys (cuentan como la canción original).
 
 categoria: Música
 consigna: Nombrá una canción de Luis Miguel
@@ -14,7 +14,7 @@ Suave
 Hasta que me olvides
 Cuando calienta el sol
 Será que no me amas | Sera que no me amas
-Culpable o no
+Culpable o no | Miénteme como siempre | Mienteme como siempre
 Entrégate | Entregate
 Tengo todo excepto a ti
 Te extraño | Te extrano
@@ -24,7 +24,7 @@ Fría como el viento | Fria como el viento
 Isabel
 Decídete | Decidete
 La chica del bikini azul
-Un hombre busca una mujer
+Un hombre busca a una mujer | Un hombre busca una mujer
 Palabra de honor
 No sé tú | No se tu
 Contigo en la distancia
@@ -44,7 +44,7 @@ Si nos dejan
 
 [60]
 Todo y nada
-Reloj
+El reloj | Reloj
 Solamente una vez
 La gloria eres tú | La gloria eres tu
 Delirio
@@ -57,3 +57,231 @@ Sol, arena y mar | Sol arena y mar
 Ya nunca más | Ya nunca mas
 Te necesito
 Cómo es posible que a mi lado | Como es posible que a mi lado
+
+[87]
+A mis años ya te amo | A mis anos ya te amo
+Abrázame | Abrazame
+Acapulco amor
+Adolescente soñador | Adolescente sonador
+Ahora que te vas
+Al que me siga
+Alguien como tú | Alguien como tu
+Amanecer
+Amanecí en tus brazos | Amaneci en tus brazos
+Amante del amor
+América, América | America America
+Amor a mares
+Amor de escuela
+Amor de hecho
+Amor, amor, amor | Amor amor amor
+Amorcito corazón | Amorcito corazon
+Ay cariño | Ay carino
+Ayer
+Balada para mi abuela
+Bandido cupido
+Bésame mucho | Besame mucho
+Blanca Navidad
+Bravo amor bravo
+Campeón | Campeon
+Cielito lindo
+Cielo rojo
+Cómo duele | Como duele
+Cómo fue | Como fue
+Cómo yo te amé | Como yo te ame
+¿Cómo? | Cómo | Como
+Cómplices | Complices
+Con tus besos
+Contigo (Estar contigo) | Estar contigo | Contigo
+Contigo aprendí | Contigo aprendi
+Voy a apagar la luz
+Cosas del amor
+Cruz de olvido
+Cuando vuelva a tu lado
+Cuestión de piel | Cuestion de piel
+Dame
+Dame tu amor
+Danny
+De nuevo al paraíso | De nuevo al paraiso
+De qué manera te olvido | De que manera te olvido
+De quererte así | De quererte asi
+¿De quién es usted? | De quién es usted | De quien es usted
+Decide amor
+Deja que salga la luna
+Déjà vu | Deja vu
+Devuélveme el amor | Devuelveme el amor
+Dicen
+Dímelo en un beso | Dimelo en un beso
+Directo al corazón | Directo al corazon
+Disfraces
+Échame a mí la culpa | Echame a mi la culpa
+El balajú | El balaju
+El brujo | Yummy yummy yummy
+El primero
+El rey
+El siete mares
+El tiempo
+El tiempo que te quede libre
+El viajero
+Ella es así | Ella es asi
+En Japón | En Japon
+En mi corazón | En mi corazon
+En mi viejo San Juan
+Encadenados
+Entre tus brazos
+Entrega total
+Eres
+Eres tú | Eres tu
+Es mejor
+Es por ti
+Esa niña | Esa nina
+Ese momento
+Estaré en mi casa esta Navidad | Estare en mi casa esta Navidad
+Este amor
+Estrenando amor
+Fiebre de amor
+Frente a la chimenea
+Granada
+Háblame | Hablame
+Hasta el fin
+Hasta que vuelvas
+Hay un algo
+Historia de un amor | La historia de un amor
+Hoy el aire huele a ti
+Juego de amigos
+Júrame | Jurame
+La bikina
+La fiesta del mariachi
+La juventud
+La media vuelta
+La mentira
+La puerta
+La última noche | La ultima noche
+Labios de miel
+Lilí | Lili
+Llamarada
+Llegó la Navidad | Llego la Navidad
+Lloviendo estrellas
+Lo leí en tu diario | Lo lei en tu diario
+Lo que me gusta
+Lo que queda de mí | Lo que queda de mi
+Los días felices | Los dias felices
+Los muchachos de hoy
+Lupe
+Luz de luna
+Luz verde
+Malagueña salerosa | Malaguena salerosa
+Mamá, mamá | Mama mama
+Mañana de carnaval | Manana de carnaval
+Marcela
+Más | Mas
+Más allá de todo | Mas alla de todo
+Me gustas tal como eres
+Me muero por ti
+Me niego a estar solo
+Mentira
+
+[93]
+México en la piel | Mexico en la piel
+Mi ciudad
+Mi gran amor
+Mi humilde oración | Mi humilde oracion
+Mía | Mia
+Mini amor
+Misterios del amor
+Motivos
+Mucho corazón | Mucho corazon
+Mujer de fuego
+Muñeca rota | Muneca rota
+Nada es igual
+Navidad, Navidad | Navidad Navidad
+No discutamos
+No es permitido
+No existen límites | No existen limites
+No me amenaces
+No me fío | No me fio
+No me platiques más | No me platiques mas
+No me puedes dejar así | No me puedes dejar asi
+No me puedo escapar de ti
+Noche de paz
+Noche de ronda
+Nos hizo falta tiempo
+Nosotros
+Nosotros dos
+Ora pro nobis | Ora pronobis
+Paloma querida
+Pensar en ti
+Perdóname | Perdoname | All by myself
+Perfidia
+Por favor señora | Por favor senora
+Por ti
+Por un amor
+¿Por qué te conocí? | Por qué te conocí | Por que te conoci
+Pupilas de gato
+¿Qué sabes tú? | Qué sabes tú | Que sabes tu
+Qué bonita es mi tierra | Que bonita es mi tierra
+Qué hacer | Que hacer
+
+[100]
+Que seas feliz
+Que te vaya bonito
+Qué tristeza | Que tristeza
+Que tú te vas | Que tu te vas
+Queda la música | Queda la musica
+Quiero
+Recuerdos encadenados
+Rey de corazones
+Rock de la niña cruel | Rock de la nina cruel
+Romance
+Sabes una cosa
+Safari
+Santa Claus llegó a la ciudad | Santa Claus llego a la ciudad
+Se amaban
+Separados
+Serenata huasteca
+Si te perdiera
+Si te vas
+Si tú te atreves | Si tu te atreves
+Si ves a mi chica dile que la amo
+Siempre me quedo, siempre me voy | Siempre me quedo siempre me voy
+Siempre te seguiré | Siempre te seguire
+Siento
+Sin hablar
+Sin sangre en las venas
+Sin ti
+Sintiéndote lejos | Sintiendote lejos
+Solo tú | Solo tu
+Someday
+Sonríe | Sonrie
+Soy como quiero ser
+Soy como soy
+Soy lo prohibido
+Soy un perdedor
+Soy yo
+Sueños | Suenos
+Sunny
+Tal vez me mientes
+Te desean
+Te deseo muy felices fiestas
+Toda una vida
+Todo el amor del mundo
+Todo por su amor
+Tomemos los patines
+Tres palabras
+Tu imaginación | Tu imaginacion
+Tú me acostumbraste | Tu me acostumbraste
+Tu mirada
+Tú no tienes corazón | Tu no tienes corazon
+Tú, sólo tú | Tú sólo tú | Tu solo tu
+Tú y yo | Tu y yo
+Un día más | Un dia mas
+Un mundo raro
+Un poco más | Un poco mas
+Un rock and roll sonó | Un rock & roll sonó | Un rock and roll sono
+Un te amo
+Uno
+Va a nevar
+Volver
+Vuelve
+Y sigo
+Yo que no vivo sin ti
+Yo sé que volverás | Yo se que volveras

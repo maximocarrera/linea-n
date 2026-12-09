@@ -1,0 +1,67 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Ramas y orientaciones del Derecho (incluye materias y orientaciones de la Facultad de Derecho de la UBA).
+
+categoria: General
+consigna: Nombrá una rama o tipo de Derecho
+activa: si
+apellidos: no
+
+[10]
+Derecho Civil | Civil
+Derecho Penal | Penal
+Derecho Laboral | Derecho del Trabajo | Laboral | Derecho del Trabajo y de la Seguridad Social
+Derecho Comercial | Comercial | Derecho Mercantil
+Derecho Constitucional | Constitucional
+Derecho Internacional | Internacional
+Derecho de Familia | Familia | Derecho de Familia y Sucesiones
+Derechos Humanos | DDHH
+
+[30]
+Derecho Administrativo | Administrativo
+Derecho Procesal | Procesal | Derecho Procesal Civil | Derecho Procesal Penal
+Derecho Tributario | Tributario | Derecho Fiscal | Derecho Impositivo
+Derecho Empresarial | Empresarial | Derecho Societario | Derecho Corporativo
+Derecho Público | Público
+Derecho Privado | Privado
+Derecho Internacional Público | Internacional Público
+Derecho Internacional Privado | Internacional Privado
+Derecho Ambiental | Ambiental | Derecho de los Recursos Naturales y Protección del Ambiente
+Derecho del Consumidor | Consumidor
+Derecho Sucesorio | Sucesiones
+
+[60]
+Derecho Notarial | Notarial | Derecho Notarial, Registral e Inmobiliario
+Derecho Registral | Registral
+Derecho Inmobiliario | Inmobiliario
+Derecho Romano | Romano
+Derecho de Daños | Daños
+Derecho Concursal | Concursal | Quiebras
+Derecho Bancario | Bancario | Derecho Financiero | Derecho Bancario y Financiero
+Derecho de la Seguridad Social | Seguridad Social | Derecho Previsional | Previsional
+Derecho Agrario | Agrario | Derecho Rural
+Derecho Marítimo | Marítimo | Derecho de la Navegación
+Derecho Aeronáutico | Aeronáutico | Derecho Espacial
+Derecho Informático | Informático | Derecho Digital | Derecho Tecnológico
+Derecho de Propiedad Intelectual | Propiedad Intelectual | Derechos de Autor
+Derecho Político | Político
+Derecho Electoral | Electoral
+Derecho Municipal | Municipal
+
+[100]
+Derecho Canónico | Canónico
+Derecho Aduanero | Aduanero
+Derecho Minero | Minero
+Derecho Energético | Energético
+Derecho Deportivo | Deportivo | Derecho del Deporte
+Derecho Sanitario | Sanitario | Derecho de la Salud | Bioderecho
+Derecho Migratorio | Migratorio | Derecho de Extranjería
+Derecho de la Integración | Integración
+Derecho Comparado | Comparado
+Derecho Cambiario | Cambiario | Títulos de Crédito
+Derecho de Seguros | Seguros
+Derecho Cooperativo | Cooperativo
+Derecho Indígena | Indígena
+Derecho Militar | Militar
+Derecho Parlamentario | Parlamentario

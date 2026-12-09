@@ -16,7 +16,7 @@ Bar
 22
 Fresa
 Oye
-La Original | La_Original.mp3
+La Original | La_Original.mp3 | La Original.mp3
 Muñecas | Munecas
 El Último Beso | El Ultimo Beso
 2:50 | 2 50
@@ -88,7 +88,7 @@ Yo Me Escaparé | Yo Me Escapare
 36 Vidas
 Agua
 All You Gotta Do
-All'alba Sorgerò | All'alba Sorgero
+All'alba Sorgerò | All'alba Sorgero | Allalba Sorgero
 Beso En Las Rocas
 Born To Shine
 Confía En Mí | Confia En Mi
@@ -96,11 +96,11 @@ De Papel
 Desde Cuando
 Destined To Shine
 Diciembre
-Don't Cry For Me
+Don't Cry For Me | Dont Cry For Me
 Down
 Finders Keepers
 Flores
-Friends 'Till The End
+Friends 'Till The End | Friends Till The End
 Got Me Started
 Great Escape
 Handwritten
@@ -116,7 +116,7 @@ Losing The Love
 Love Is Love
 My Stupid Heart
 Never Ready
-Pa' Él | Pa El
+Pa' Él | Pa Él | Pa El
 Respirar
 Se Escapa Tu Amor
 Si Tu Supieras
@@ -133,4 +133,4 @@ Tuyo
 Underneath It All
 Vueltas En Tu Mente
 Waves
-Yo Te Amo a Tí | Yo Te Amo a Ti
+Yo Te Amo a Ti | Yo Te Amo a Tí
