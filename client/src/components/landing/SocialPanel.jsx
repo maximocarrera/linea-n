@@ -1,11 +1,14 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, Play, Volume2, VolumeX } from 'lucide-react';
+import { ArrowUpRight, ChevronLeft, ChevronRight, Play, Volume2, VolumeX } from 'lucide-react';
 import { SOCIALS } from '@linean/shared';
 import { track } from '../../lib/analytics';
 
-// Último clip. Para cambiarlo: comprimir el video (540 px de ancho, ~0,5 MB) y su portada
-// .webp en client/public/clips/ y actualizar estas rutas (nombre nuevo = sin caché vieja).
-const CLIP = { src: '/clips/clip-1210.mp4', poster: '/clips/clip-1210.webp', alt: 'Clip de una partida de Línea N: "Nombrá equipos de la Premier League"' };
+// Reels, en orden (el primero es el insignia). Cada uno: video comprimido (≤540 px de ancho)
+// y portada .webp en client/public/clips/. Nombre nuevo para un video nuevo = sin caché vieja.
+const CLIPS = [
+  { id: 'banzas', src: '/clips/clip-banzas.mp4', poster: '/clips/clip-banzas.webp', alt: 'Reel de Línea N: "Nombrá un músculo del cuerpo humano"' },
+  { id: '1210', src: '/clips/clip-1210.mp4', poster: '/clips/clip-1210.webp', alt: 'Reel de Línea N: "Nombrá equipos de la Premier League"' },
+];
 
 const TIKTOK = SOCIALS.find((s) => s.key === 'tiktok');
 // Color de fondo del ícono de cada red (con el logo en blanco o negro, contraste alto).
@@ -107,30 +110,61 @@ function lightMode() {
   return Boolean(slow || calm);
 }
 
+/**
+ * Reels uno al lado del otro dentro del teléfono: se desliza de costado (o con las flechas)
+ * para saltear, y al terminar uno pasa solo al siguiente (después del último vuelve al primero).
+ * Solo se reproduce el que está a la vista; los demás no se bajan hasta que les toca.
+ */
 function ClipPhone() {
   const box = useRef(null);
-  const video = useRef(null);
-  const [started, setStarted] = useState(false);
+  const scroller = useRef(null);
+  const videos = useRef([]);
+  const activeRef = useRef(0);
+  const visible = useRef(false);
+  const wantPlay = useRef(false); // reproducción automática permitida, o la persona tocó play
+  const [active, setActive] = useState(0);
+  const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
 
-  const play = () => {
-    const v = video.current;
+  const pauseAll = () => videos.current.forEach((v) => v && !v.paused && v.pause());
+  const playAt = (i) => {
+    videos.current.forEach((v, j) => j !== i && v && !v.paused && v.pause());
+    const v = videos.current[i];
     if (!v) return;
-    setStarted(true);
-    v.play().catch(() => setStarted(false)); // si el navegador no deja, vuelve el botón de play
+    v.play().catch(() => setPlaying(false)); // si el navegador no deja, vuelve el botón de play
+  };
+
+  const goTo = (i) => {
+    const el = scroller.current;
+    if (!el) return;
+    const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollTo({ left: i * el.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+  };
+  const next = () => goTo((activeRef.current + 1) % CLIPS.length);
+  const prev = () => goTo((activeRef.current - 1 + CLIPS.length) % CLIPS.length);
+
+  // El reel que quedó centrado después de deslizar pasa a ser el activo.
+  const onScroll = () => {
+    const el = scroller.current;
+    const i = Math.min(CLIPS.length - 1, Math.max(0, Math.round(el.scrollLeft / el.clientWidth)));
+    if (i === activeRef.current) return;
+    activeRef.current = i;
+    setActive(i);
+    const old = videos.current.find((v, j) => j !== i && v && !v.paused);
+    old?.pause();
+    if (visible.current && wantPlay.current) playAt(i);
   };
 
   useEffect(() => {
     const el = box.current;
     if (!el || typeof IntersectionObserver !== 'function') return undefined;
-    const auto = !lightMode();
+    wantPlay.current = !lightMode();
     const io = new IntersectionObserver(
       ([entry]) => {
-        const v = video.current;
-        if (!v) return;
+        visible.current = entry.isIntersecting;
         if (entry.isIntersecting) {
-          if (auto) play();
-        } else if (!v.paused) v.pause();
+          if (wantPlay.current) playAt(activeRef.current);
+        } else pauseAll();
       },
       { threshold: 0.5 },
     );
@@ -139,38 +173,63 @@ function ClipPhone() {
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
+  const startByTap = () => {
+    wantPlay.current = true;
+    playAt(activeRef.current);
+    track('clip_play', { clip: CLIPS[activeRef.current].id });
+  };
+  const togglePause = () => {
+    const v = videos.current[activeRef.current];
+    if (!v) return;
+    if (v.paused) startByTap();
+    else {
+      wantPlay.current = false;
+      v.pause();
+    }
+  };
+
   return (
-    <figure className="mx-auto grid w-full max-w-[17rem] gap-3 md:w-64">
-      <div ref={box} className="relative aspect-[9/16] rotate-2 overflow-hidden rounded-[1.75rem] border-[6px] border-chalk bg-tunnel shadow-[8px_8px_0_0_#000]">
-        <video
-          ref={video}
-          src={CLIP.src}
-          poster={CLIP.poster}
-          preload="none"
-          muted={muted}
-          loop
-          playsInline
-          aria-label={CLIP.alt}
-          className="size-full object-cover"
-          onPause={() => setStarted(false)}
-          onPlay={() => setStarted(true)}
-        />
-        {!started && (
-          <button
-            type="button"
-            onClick={() => {
-              play();
-              track('clip_play');
-            }}
-            aria-label="Reproducir el clip"
-            className="absolute inset-0 grid cursor-pointer place-items-center bg-tunnel/30"
-          >
-            <span className="grid size-16 place-items-center rounded-full bg-signal text-tunnel shadow-[4px_4px_0_0_#000]">
+    <figure className="mx-auto grid w-full max-w-[17rem] gap-3 md:w-64" aria-roledescription="carrusel" aria-label="Reels de Línea N">
+      <div ref={box} className="relative aspect-[9/16] overflow-hidden rounded-[1.75rem] border-[6px] border-chalk bg-tunnel shadow-[8px_8px_0_0_#000]">
+        <div
+          ref={scroller}
+          onScroll={onScroll}
+          className="flex size-full snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        >
+          {CLIPS.map((clip, i) => (
+            <div key={clip.id} className="relative size-full shrink-0 snap-center snap-always" aria-roledescription="reel" aria-label={`${i + 1} de ${CLIPS.length}`}>
+              <video
+                ref={(el) => (videos.current[i] = el)}
+                src={clip.src}
+                poster={clip.poster}
+                preload="none"
+                muted={muted}
+                playsInline
+                aria-label={clip.alt}
+                onClick={togglePause}
+                onEnded={() => (CLIPS.length > 1 ? next() : playAt(0))}
+                onPlay={() => i === activeRef.current && setPlaying(true)}
+                onPause={() => i === activeRef.current && setPlaying(false)}
+                className="size-full cursor-pointer object-cover"
+              />
+            </div>
+          ))}
+        </div>
+
+        {!playing && (
+          // El velo no tapa los toques: se puede deslizar al siguiente reel aunque esté en pausa.
+          <div className="pointer-events-none absolute inset-0 grid place-items-center bg-tunnel/30">
+            <button
+              type="button"
+              onClick={startByTap}
+              aria-label="Reproducir el reel"
+              className="pointer-events-auto grid size-16 cursor-pointer place-items-center rounded-full bg-signal text-tunnel shadow-[4px_4px_0_0_#000]"
+            >
               <Play className="size-8 translate-x-0.5" fill="currentColor" aria-hidden />
-            </span>
-          </button>
+            </button>
+          </div>
         )}
-        {started && (
+        {playing && (
           <button
             type="button"
             onClick={() => setMuted((m) => !m)}
@@ -181,8 +240,28 @@ function ClipPhone() {
             {muted ? <VolumeX className="size-5" aria-hidden /> : <Volume2 className="size-5" aria-hidden />}
           </button>
         )}
-        <span className="absolute top-3 left-3 bg-signal px-2 py-0.5 font-mono text-xs font-bold text-tunnel uppercase">Último clip</span>
+        <span className="pointer-events-none absolute top-3 left-3 bg-signal px-2 py-0.5 font-mono text-xs font-bold text-tunnel uppercase">
+          {active === 0 ? 'Reel insignia' : `Reel ${active + 1}/${CLIPS.length}`}
+        </span>
       </div>
+
+      {CLIPS.length > 1 && (
+        <div className="flex items-center justify-between gap-2">
+          <button type="button" onClick={prev} aria-label="Reel anterior" className="icon-btn">
+            <ChevronLeft className="size-6" aria-hidden />
+          </button>
+          <div className="flex items-center gap-2" aria-hidden>
+            {CLIPS.map((clip, i) => (
+              <span key={clip.id} className={`h-2 ${i === active ? 'w-6 bg-signal' : 'w-2 bg-rail'}`} />
+            ))}
+          </div>
+          <button type="button" onClick={next} aria-label="Reel siguiente" className="icon-btn">
+            <ChevronRight className="size-6" aria-hidden />
+          </button>
+        </div>
+      )}
+      <p className="text-center text-sm text-mute">Deslizá para ver el siguiente</p>
+
       <figcaption className="text-center">
         <a
           href={TIKTOK.url}
