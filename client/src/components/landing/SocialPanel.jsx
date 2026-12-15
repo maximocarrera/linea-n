@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, ChevronLeft, ChevronRight, Play, Volume2, VolumeX } from 'lucide-react';
+import { ArrowUpRight, ChevronDown, ChevronUp, Play, Volume2, VolumeX } from 'lucide-react';
 import { SOCIALS } from '@linean/shared';
 import { track } from '../../lib/analytics';
 
@@ -138,7 +138,7 @@ function ClipPhone() {
     const el = scroller.current;
     if (!el) return;
     const reduce = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    el.scrollTo({ left: i * el.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+    el.scrollTo({ top: i * el.clientHeight, behavior: reduce ? 'auto' : 'smooth' });
   };
   const next = () => goTo((activeRef.current + 1) % CLIPS.length);
   const prev = () => goTo((activeRef.current - 1 + CLIPS.length) % CLIPS.length);
@@ -146,7 +146,7 @@ function ClipPhone() {
   // El reel que quedó centrado después de deslizar pasa a ser el activo.
   const onScroll = () => {
     const el = scroller.current;
-    const i = Math.min(CLIPS.length - 1, Math.max(0, Math.round(el.scrollLeft / el.clientWidth)));
+    const i = Math.min(CLIPS.length - 1, Math.max(0, Math.round(el.scrollTop / el.clientHeight)));
     if (i === activeRef.current) return;
     activeRef.current = i;
     setActive(i);
@@ -189,15 +189,18 @@ function ClipPhone() {
   };
 
   return (
-    <figure className="mx-auto grid w-full max-w-[17rem] gap-3 md:w-64" aria-roledescription="carrusel" aria-label="Reels de Línea N">
-      <div ref={box} className="relative aspect-[9/16] overflow-hidden rounded-[1.75rem] border-[6px] border-chalk bg-tunnel shadow-[8px_8px_0_0_#000]">
+    <figure className="mx-auto grid w-full max-w-[18rem] gap-3 md:w-72" aria-roledescription="carrusel" aria-label="Reels de Línea N">
+      {/* Teléfono: marco negro con borde claro; adentro, la pantalla exacta 9:16 (el video entra entero) */}
+      <div className="rounded-[2rem] border-2 border-chalk bg-black p-2 shadow-[8px_8px_0_0_#000]">
+      <div ref={box} className="relative aspect-[9/16] overflow-hidden rounded-[1.4rem] bg-black">
+        {/* Como en el celu: se desliza para arriba y el siguiente reel queda centrado en la pantalla */}
         <div
           ref={scroller}
           onScroll={onScroll}
-          className="flex size-full snap-x snap-mandatory overflow-x-auto overscroll-x-contain [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+          className="size-full snap-y snap-mandatory overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
         >
           {CLIPS.map((clip, i) => (
-            <div key={clip.id} className="relative size-full shrink-0 snap-center snap-always" aria-roledescription="reel" aria-label={`${i + 1} de ${CLIPS.length}`}>
+            <div key={clip.id} className="relative size-full snap-start snap-always" aria-roledescription="reel" aria-label={`${i + 1} de ${CLIPS.length}`}>
               <video
                 ref={(el) => (videos.current[i] = el)}
                 src={clip.src}
@@ -210,7 +213,7 @@ function ClipPhone() {
                 onEnded={() => (CLIPS.length > 1 ? next() : playAt(0))}
                 onPlay={() => i === activeRef.current && setPlaying(true)}
                 onPause={() => i === activeRef.current && setPlaying(false)}
-                className="size-full cursor-pointer object-cover"
+                className="size-full cursor-pointer bg-black object-contain"
               />
             </div>
           ))}
@@ -240,15 +243,13 @@ function ClipPhone() {
             {muted ? <VolumeX className="size-5" aria-hidden /> : <Volume2 className="size-5" aria-hidden />}
           </button>
         )}
-        <span className="pointer-events-none absolute top-3 left-3 bg-signal px-2 py-0.5 font-mono text-xs font-bold text-tunnel uppercase">
-          {active === 0 ? 'Reel insignia' : `Reel ${active + 1}/${CLIPS.length}`}
-        </span>
+      </div>
       </div>
 
       {CLIPS.length > 1 && (
         <div className="flex items-center justify-between gap-2">
           <button type="button" onClick={prev} aria-label="Reel anterior" className="icon-btn">
-            <ChevronLeft className="size-6" aria-hidden />
+            <ChevronUp className="size-6" aria-hidden />
           </button>
           <div className="flex items-center gap-2" aria-hidden>
             {CLIPS.map((clip, i) => (
@@ -256,11 +257,11 @@ function ClipPhone() {
             ))}
           </div>
           <button type="button" onClick={next} aria-label="Reel siguiente" className="icon-btn">
-            <ChevronRight className="size-6" aria-hidden />
+            <ChevronDown className="size-6" aria-hidden />
           </button>
         </div>
       )}
-      <p className="text-center text-sm text-mute">Deslizá para ver el siguiente</p>
+      <p className="text-center text-sm text-mute">Deslizá para arriba para ver el siguiente</p>
 
       <figcaption className="text-center">
         <a
