@@ -1,9 +1,19 @@
-import { useState } from 'react';
-import { ArrowUpRight, Play } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowUpRight, Play, Volume2, VolumeX } from 'lucide-react';
 import { SOCIALS } from '@linean/shared';
 import { track } from '../../lib/analytics';
 
+// Último clip. Para cambiarlo: comprimir el video (540 px de ancho, ~0,5 MB) y su portada
+// .webp en client/public/clips/ y actualizar estas rutas (nombre nuevo = sin caché vieja).
+const CLIP = { src: '/clips/clip-1210.mp4', poster: '/clips/clip-1210.webp', alt: 'Clip de una partida de Línea N: "Nombrá equipos de la Premier League"' };
+
 const TIKTOK = SOCIALS.find((s) => s.key === 'tiktok');
+// Color de fondo del ícono de cada red (con el logo en blanco o negro, contraste alto).
+const BRAND = {
+  tiktok: 'bg-black text-white ring-2 ring-[#25f4ee]',
+  instagram: 'bg-[linear-gradient(45deg,#f9a825,#e1306c_45%,#833ab4)] text-white',
+  x: 'bg-white text-black',
+};
 
 /** Logos de las redes en un solo color (lucide no trae marcas). */
 export function BrandIcon({ name, className = 'size-6' }) {
@@ -30,23 +40,23 @@ export function BrandIcon({ name, className = 'size-6' }) {
   );
 }
 
-/**
- * Panel de redes: links a TikTok, Instagram y X con el pedido de apoyo, y los últimos
- * clips de TikTok. El embed de TikTok carga un script y cookies de TikTok, así que
- * solo se carga cuando la persona toca "Ver los clips" (y la portada sigue liviana).
- */
+/** Panel de redes: pedido de apoyo bien visible, links grandes y el último clip. */
 export default function SocialPanel() {
   return (
-    <section aria-labelledby="redes-title" className="slab bg-sign">
-      <header className="flex flex-wrap items-center justify-between gap-3 border-b-2 border-rail px-5 py-3">
-        <h2 id="redes-title" className="label-caps !text-chalk">Seguí el recorrido en redes</h2>
-        <span className="font-mono text-xs text-mute">@lineanicho</span>
-      </header>
-      <div className="grid gap-6 p-5 sm:p-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:gap-8">
-        <div className="grid content-start gap-4">
-          <p className="max-w-[52ch] text-lg leading-snug">
-            Somos un proyecto chico: <strong className="text-signal">un like, una respuesta o un retuit ayudan muchísimo</strong> a que Línea N llegue a más gente.
-          </p>
+    <section aria-labelledby="redes-title" className="relative overflow-hidden border-2 border-signal bg-platform shadow-[8px_8px_0_0_#000]">
+      <div className="safety-strip h-2" aria-hidden />
+      <div className="grid gap-8 p-5 sm:p-7 md:grid-cols-[minmax(0,1fr)_auto] md:items-center md:gap-10">
+        <div className="grid min-w-0 content-start gap-5">
+          <div>
+            <p className="label-caps">Andén de redes · @lineanicho</p>
+            <h2 id="redes-title" className="mt-2 text-[clamp(2rem,8vw,3.25rem)] leading-[0.9] font-bold tracking-[-0.03em] uppercase">
+              Subite al <span className="inline-block -rotate-2 bg-signal px-2 text-tunnel shadow-[4px_4px_0_0_#000]">recorrido</span>
+            </h2>
+            <p className="mt-4 max-w-[48ch] text-lg leading-snug text-mute">
+              Somos un proyecto chico: <strong className="text-chalk">un like, una respuesta o un retuit</strong> nos ayudan muchísimo a llegar a más gente.
+            </p>
+          </div>
+
           <ul className="grid gap-3">
             {SOCIALS.map((s) => (
               <li key={s.key}>
@@ -55,81 +65,136 @@ export default function SocialPanel() {
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => track('red_social', { red: s.key })}
-                  className="focus-ring group flex min-h-16 items-center gap-4 border-2 border-rail bg-platform px-4 py-2 transition-colors hover:border-signal"
+                  className="press group flex min-h-16 items-center gap-4 border-2 border-chalk bg-platform-2 px-3 py-2"
+                  style={{ '--press-shadow': '#000' }}
                 >
-                  <span className="grid size-11 shrink-0 place-items-center bg-chalk text-tunnel">
+                  <span className={`grid size-12 shrink-0 place-items-center ${BRAND[s.key]}`}>
                     <BrandIcon name={s.key} className="size-6" />
                   </span>
                   <span className="min-w-0 flex-1">
-                    <span className="block font-bold">
+                    <span className="block text-lg leading-tight font-bold">
                       {s.name} <span className="font-mono text-sm font-medium text-mute">{s.handle}</span>
                     </span>
                     <span className="block text-sm text-mute">{s.ask}</span>
                   </span>
-                  <ArrowUpRight className="size-5 shrink-0 text-mute transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-signal" aria-hidden />
+                  <span className="hidden shrink-0 items-center gap-1 bg-signal px-3 py-2 text-sm font-bold text-tunnel uppercase sm:flex">
+                    Seguir <ArrowUpRight className="size-4" aria-hidden />
+                  </span>
+                  <ArrowUpRight className="size-5 shrink-0 text-signal sm:hidden" aria-hidden />
                   <span className="sr-only">(abre {s.name} en otra pestaña)</span>
                 </a>
               </li>
             ))}
           </ul>
         </div>
-        <TikTokClips />
+
+        <ClipPhone />
       </div>
     </section>
   );
 }
 
-/** Últimos clips del perfil de TikTok (embed oficial de creador), a pedido. */
-function TikTokClips() {
-  const [open, setOpen] = useState(false);
-
-  if (!open) {
-    return (
-      <button
-        type="button"
-        onClick={() => {
-          setOpen(true);
-          track('tiktok_clips');
-        }}
-        className="focus-ring group grid min-h-56 place-items-center gap-3 border-2 border-dashed border-rail bg-platform p-6 text-center transition-colors hover:border-signal"
-      >
-        <span className="grid size-16 place-items-center rounded-full bg-signal text-tunnel shadow-[4px_4px_0_0_#000] transition-transform duration-200 group-hover:scale-105">
-          <Play className="size-8 translate-x-0.5" fill="currentColor" aria-hidden />
-        </span>
-        <span className="grid gap-1">
-          <span className="text-lg font-bold uppercase">Ver los últimos clips</span>
-          <span className="text-sm text-mute">Se cargan desde TikTok al tocar</span>
-        </span>
-      </button>
-    );
-  }
-
-  return (
-    <div className="min-h-56 overflow-hidden bg-chalk">
-      <TikTokEmbed />
-    </div>
-  );
+/**
+ * Para no gastar datos: el video no se baja con la página (preload="none"); al principio
+ * solo se ve la portada (14 KB). Arranca solo, sin sonido, cuando el panel aparece en
+ * pantalla, salvo con ahorro de datos, conexión lenta o "reducir movimiento": ahí espera
+ * a que la persona toque play. Fuera de pantalla se pausa.
+ */
+function lightMode() {
+  const c = navigator.connection;
+  const slow = c && (c.saveData || /(^|-)2g|3g/.test(c.effectiveType ?? ''));
+  const calm = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  return Boolean(slow || calm);
 }
 
-function TikTokEmbed() {
-  // El script de TikTok busca los <blockquote class="tiktok-embed"> y los reemplaza por el reproductor.
-  const ref = (node) => {
-    if (!node || node.dataset.loaded) return;
-    node.dataset.loaded = '1';
-    const s = document.createElement('script');
-    s.src = 'https://www.tiktok.com/embed.js';
-    s.async = true;
-    node.appendChild(s);
+function ClipPhone() {
+  const box = useRef(null);
+  const video = useRef(null);
+  const [started, setStarted] = useState(false);
+  const [muted, setMuted] = useState(true);
+
+  const play = () => {
+    const v = video.current;
+    if (!v) return;
+    setStarted(true);
+    v.play().catch(() => setStarted(false)); // si el navegador no deja, vuelve el botón de play
   };
+
+  useEffect(() => {
+    const el = box.current;
+    if (!el || typeof IntersectionObserver !== 'function') return undefined;
+    const auto = !lightMode();
+    const io = new IntersectionObserver(
+      ([entry]) => {
+        const v = video.current;
+        if (!v) return;
+        if (entry.isIntersecting) {
+          if (auto) play();
+        } else if (!v.paused) v.pause();
+      },
+      { threshold: 0.5 },
+    );
+    io.observe(el);
+    return () => io.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   return (
-    <div ref={ref}>
-      <blockquote className="tiktok-embed" cite={TIKTOK.url} data-unique-id="lineanicho" data-embed-type="creator" style={{ maxWidth: 780, minWidth: 288, margin: 0 }}>
-        <section>
-          <a target="_blank" rel="noopener noreferrer" href={TIKTOK.url}>
-            {TIKTOK.handle} en TikTok
-          </a>
-        </section>
-      </blockquote>
-    </div>
+    <figure className="mx-auto grid w-full max-w-[17rem] gap-3 md:w-64">
+      <div ref={box} className="relative aspect-[9/16] rotate-2 overflow-hidden rounded-[1.75rem] border-[6px] border-chalk bg-tunnel shadow-[8px_8px_0_0_#000]">
+        <video
+          ref={video}
+          src={CLIP.src}
+          poster={CLIP.poster}
+          preload="none"
+          muted={muted}
+          loop
+          playsInline
+          aria-label={CLIP.alt}
+          className="size-full object-cover"
+          onPause={() => setStarted(false)}
+          onPlay={() => setStarted(true)}
+        />
+        {!started && (
+          <button
+            type="button"
+            onClick={() => {
+              play();
+              track('clip_play');
+            }}
+            aria-label="Reproducir el clip"
+            className="absolute inset-0 grid cursor-pointer place-items-center bg-tunnel/30"
+          >
+            <span className="grid size-16 place-items-center rounded-full bg-signal text-tunnel shadow-[4px_4px_0_0_#000]">
+              <Play className="size-8 translate-x-0.5" fill="currentColor" aria-hidden />
+            </span>
+          </button>
+        )}
+        {started && (
+          <button
+            type="button"
+            onClick={() => setMuted((m) => !m)}
+            aria-label={muted ? 'Activar sonido' : 'Silenciar'}
+            aria-pressed={!muted}
+            className="absolute right-2 bottom-2 grid size-12 cursor-pointer place-items-center bg-tunnel/85 text-chalk"
+          >
+            {muted ? <VolumeX className="size-5" aria-hidden /> : <Volume2 className="size-5" aria-hidden />}
+          </button>
+        )}
+        <span className="absolute top-3 left-3 bg-signal px-2 py-0.5 font-mono text-xs font-bold text-tunnel uppercase">Último clip</span>
+      </div>
+      <figcaption className="text-center">
+        <a
+          href={TIKTOK.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => track('red_social', { red: 'tiktok', desde: 'clip' })}
+          className="focus-ring inline-flex min-h-12 items-center gap-2 font-bold text-signal underline-offset-4 hover:underline"
+        >
+          <BrandIcon name="tiktok" className="size-4" /> Ver más clips en TikTok
+          <ArrowUpRight className="size-4" aria-hidden />
+        </a>
+      </figcaption>
+    </figure>
   );
 }

@@ -289,7 +289,6 @@ export function privacidadPage() {
 
 <h2>Estadísticas de uso</h2>
 <p>Usamos Google Analytics para saber cuánta gente visita el sitio y juega (por ejemplo, cuántas partidas se empiezan y se terminan, desde qué país y con qué tipo de dispositivo). Google Analytics usa cookies y no recibe tu nombre ni tus respuestas. Podés bloquearlo con el <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">complemento de inhabilitación de Google Analytics</a> o desde la configuración de tu navegador.</p>
-<p>En la portada podés ver nuestros últimos clips de TikTok. El reproductor de TikTok (que usa sus propias cookies) se carga solo si tocás "Ver los últimos clips".</p>
 <p>Además, el juego guarda en tu navegador un identificador al azar (no tiene tu nombre ni ningún dato tuyo) que sirve para las salas y para que nosotros contemos cuántas personas distintas entran y juegan cada día. Si borrás los datos del sitio en tu navegador, se genera uno nuevo.</p>
 
 <h2>Registros técnicos</h2>
