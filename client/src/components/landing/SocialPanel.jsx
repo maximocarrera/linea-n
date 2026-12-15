@@ -7,6 +7,8 @@ import { track } from '../../lib/analytics';
 // y portada .webp en client/public/clips/. Nombre nuevo para un video nuevo = sin caché vieja.
 const CLIPS = [
   { id: 'banzas', src: '/clips/clip-banzas.mp4', poster: '/clips/clip-banzas.webp', alt: 'Reel de Línea N: "Nombrá un músculo del cuerpo humano"' },
+  { id: 'mernuel', src: '/clips/clip-mernuel.mp4', poster: '/clips/clip-mernuel.webp', alt: 'Reel de Línea N: Mernuel jugando' },
+  { id: 'lokonazo', src: '/clips/clip-lokonazo.mp4', poster: '/clips/clip-lokonazo.webp', alt: 'Reel de Línea N: Lokonazo jugando "Nombrá una factura de panadería argentina"' },
   { id: '1210', src: '/clips/clip-1210.mp4', poster: '/clips/clip-1210.webp', alt: 'Reel de Línea N: "Nombrá equipos de la Premier League"' },
 ];
 

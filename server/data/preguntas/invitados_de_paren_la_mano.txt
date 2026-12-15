@@ -6,7 +6,7 @@
 categoria: Streaming
 consigna: Nombrá a un invitado de Paren la Mano
 activa: si
-apellidos: no
+apellidos: si
 
 [10]
 Duki
