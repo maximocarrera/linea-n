@@ -9,7 +9,7 @@ export const INTRO_MS = 1400; // tren que pasa entre estaciones
 export const REVEAL_MS = 5500; // pantalla de resultados de la ronda (multi)
 export const SOLO_REVEAL_MS = 4500;
 
-export const MAX_PLAYERS = 12;
+export const MAX_PLAYERS = 24;
 export const MAX_NAME = 16;
 export const MAX_ANSWER = 60;
 
@@ -31,4 +31,6 @@ export const TIERS = [
 export const tierFor = (points) => (points > 0 ? TIERS.find((t) => points >= t.min) : null);
 
 // Colores de línea para identificar jugadores.
-export const LINE_COLORS = ['#18b4e9', '#e5262f', '#1f5fbf', '#00a05a', '#7b3fa0', '#ffc20e', '#ff7a1a', '#e64fa0', '#2ec4b6', '#a3c639', '#8d99ae', '#f25f5c'];
+export const LINE_COLORS = ['#18b4e9', '#e5262f', '#1f5fbf', '#00a05a', '#7b3fa0', '#ffc20e', '#ff7a1a', '#e64fa0', '#2ec4b6', '#a3c639', '#8d99ae', '#f25f5c',
+  '#5ad1ff', '#c2255c', '#4c6ef5', '#37b24d', '#be4bdb', '#fab005', '#fd7e14', '#f783ac', '#20c997', '#82c91e', '#adb5bd', '#e03131',
+];

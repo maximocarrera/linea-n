@@ -18,20 +18,20 @@ Sebastián Driussi
 
 [30]
 Lucas Martínez Quarta
-Rafael Santos Borré | Borré
-Lucas Beltrán
+Rafael Santos Borre | Borre
+Lucas Beltran
 Mauro Arambarri
 Aníbal Moreno
 Fausto Vera
 Giovanni González
-Santiago Beltrán
+Santiago Beltran
 Lautaro Rivero
 Tomás Galván
 Juan Carlos Portillo
 Francisco Ortega
 
 [60]
-Ezequiel Centurión
+Ezequiel Centurion
 Lucas Silva
 Tobías Andrada
 Juan Cruz Meza
@@ -41,7 +41,7 @@ Lautaro Pereyra
 Agustín Ruberto
 
 [98]
-Facundo González
+Facundo Gonzalez
 Tobías Ramírez
 
 [100]

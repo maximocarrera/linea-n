@@ -50,10 +50,19 @@ let visited = false;
 export function sendVisit() {
   if (visited) return;
   visited = true;
+  // ?ref=qr (el QR del sticker, un flyer, etc.): se manda una vez y se saca de la URL
+  // para que no se cuente de nuevo si comparten el link.
+  const params = new URLSearchParams(location.search);
+  const ref = params.get('ref');
+  if (ref) {
+    params.delete('ref');
+    const rest = params.toString();
+    history.replaceState(null, '', location.pathname + (rest ? `?${rest}` : '') + location.hash);
+  }
   fetch(`${BASE}/api/visit`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ pid: getPlayerId() }),
+    body: JSON.stringify({ pid: getPlayerId(), ref }),
     keepalive: true,
   }).catch(() => {});
 }

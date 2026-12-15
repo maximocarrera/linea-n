@@ -1,4 +1,4 @@
-// Panel privado de estadísticas: /admin/estadisticas
+// Panel privado de estadísticas: /admin/estadisticas (?tab=resumen | qr | sugerencias)
 // Se protege con la variable de entorno ADMIN_PASSWORD (en Railway: Variables).
 // Sin esa variable el panel no existe (404). El navegador pide usuario y contraseña:
 // el usuario puede ser cualquiera, la contraseña es ADMIN_PASSWORD.
@@ -38,31 +38,133 @@ const label = (day) => {
   const [y, m, d] = day.split('-').map(Number);
   return `${DAY_NAMES[new Date(Date.UTC(y, m - 1, d)).getUTCDay()]} ${d}/${m}`;
 };
-const n = (v) => (v ?? 0).toLocaleString('es-AR');
+const dayName = (day, i) => (i === 0 ? 'Hoy' : i === 1 ? 'Ayer' : label(day));
+const n = (v) => Math.round(v ?? 0).toLocaleString('es-AR');
+const pct = (a, b) => (b ? `${Math.round((a / b) * 100)}%` : '–');
+const avg = (a, b) => (b ? n(a / b) : '–');
 
-export function statsPage({ days, totals }, { persistent }) {
+const card = (title, value, sub = '') => `
+  <div class="card"><p class="k">${title}</p><p class="v">${value}</p>${sub ? `<p class="s">${sub}</p>` : ''}</div>`;
+
+const table = (head, rows, minWidth = 640) => `
+  <div class="wrap"><table style="min-width:${minWidth}px">
+    <thead><tr>${head.map((h) => `<th>${h}</th>`).join('')}</tr></thead>
+    <tbody>${rows}</tbody>
+  </table></div>`;
+
+// ───────────── Pestaña Resumen ─────────────
+function resumen({ days, totals }) {
   const t = days[0];
   const c = (d, k) => d.counts[k] ?? 0;
   const partidas = (d) => c(d, 'solo_inicio') + c(d, 'amigos_inicio');
   const max = Math.max(1, ...days.map(partidas));
 
-  const card = (title, value, sub = '') => `
-    <div class="card"><p class="k">${title}</p><p class="v">${value}</p>${sub ? `<p class="s">${sub}</p>` : ''}</div>`;
-
   const rows = days
     .map(
       (d, i) => `
       <tr${i === 0 ? ' class="hoy"' : ''}>
-        <th scope="row">${i === 0 ? 'Hoy' : i === 1 ? 'Ayer' : label(d.day)}</th>
+        <th scope="row">${dayName(d.day, i)}</th>
         <td>${n(d.visitantes)}</td>
         <td>${n(d.nuevos)}</td>
-        <td>${n(d.jugadores)}</td>
-        <td>${n(c(d, 'solo_inicio'))} <span class="m">/ ${n(c(d, 'solo_fin'))}</span></td>
-        <td>${n(c(d, 'amigos_inicio'))} <span class="m">/ ${n(c(d, 'amigos_fin'))}</span></td>
+        <td>${n(d.visitantes - d.nuevos)}</td>
+        <td>${n(d.jugadores)} <span class="m">${pct(d.jugadores, d.visitantes)}</span></td>
+        <td>${n(c(d, 'solo_inicio'))}</td>
+        <td>${n(c(d, 'solo_fin'))} <span class="m">${pct(c(d, 'solo_fin'), c(d, 'solo_inicio'))}</span></td>
+        <td>${n(c(d, 'solo_ganadas'))} <span class="m">${pct(c(d, 'solo_ganadas'), c(d, 'solo_fin'))}</span></td>
+        <td>${avg(c(d, 'solo_puntos'), c(d, 'solo_fin'))}</td>
+        <td>${n(c(d, 'amigos_inicio'))}</td>
+        <td>${avg(c(d, 'amigos_jugadores'), c(d, 'amigos_inicio'))}</td>
+        <td>${n(d.sugerencias)}</td>
         <td class="barcell"><span class="bar" style="width:${(partidas(d) / max) * 100}%"></span><b>${n(partidas(d))}</b></td>
       </tr>`,
     )
     .join('');
+
+  return `
+  <h2>Hoy</h2>
+  <div class="cards">
+    ${card('Visitantes', n(t.visitantes), `${n(t.nuevos)} nuevos · ${n(t.visitantes - t.nuevos)} volvieron`)}
+    ${card('Jugaron', n(t.jugadores), `${pct(t.jugadores, t.visitantes)} de los que entraron`)}
+    ${card('Partidas', n(partidas(t)), `${n(c(t, 'solo_inicio'))} solo · ${n(c(t, 'amigos_inicio'))} con amigos`)}
+    ${card('Ganaron solo', n(c(t, 'solo_ganadas')), `${pct(c(t, 'solo_ganadas'), c(t, 'solo_fin'))} de las terminadas · promedio ${avg(c(t, 'solo_puntos'), c(t, 'solo_fin'))} pts`)}
+    ${card('Salas con amigos', n(c(t, 'amigos_inicio')), `${avg(c(t, 'amigos_jugadores'), c(t, 'amigos_inicio'))} jugadores por sala`)}
+    ${card('Sugerencias', n(t.sugerencias), '<a href="?tab=sugerencias">leerlas</a>')}
+  </div>
+
+  <h2>Últimos ${days.length} días</h2>
+  ${table(
+    ['Día', 'Visitantes', 'Nuevos', 'Volvieron', 'Jugaron', 'Solo', 'Terminadas', 'Ganadas', 'Pts prom.', 'Salas', 'Jug./sala', 'Sugerencias', 'Partidas'],
+    rows,
+    1100,
+  )}
+
+  <h2>Desde que se mide${totals.desde ? ` (${esc(label(totals.desde))})` : ''}</h2>
+  <div class="cards">
+    ${card('Personas distintas', n(totals.visitantes))}
+    ${card('Partidas solo', n(totals.solo_inicio), `${n(totals.solo_fin)} terminadas · ${n(totals.solo_ganadas)} ganadas`)}
+    ${card('Salas con amigos', n(totals.amigos_inicio), `${n(totals.amigos_jugadores)} jugadores en total`)}
+  </div>
+
+  <h2>Cómo leerlo</h2>
+  <ul>
+    <li><b>Visitantes</b>: navegadores distintos que abrieron el juego ese día (la misma persona en el celu y en la compu cuenta dos veces). <b>Volvieron</b>: los que ya habían entrado otro día.</li>
+    <li><b>Jugaron</b>: personas distintas que arrancaron al menos una partida; el % es sobre los visitantes.</li>
+    <li><b>Terminadas</b> y <b>Ganadas</b>: partidas solo que llegaron al final y las que pasaron la meta. Pts prom. es el puntaje promedio de las terminadas.</li>
+    <li><b>Salas</b>: partidas con amigos (una por sala, no una por jugador). Jug./sala es el promedio de jugadores.</li>
+    <li>Las partidas ganadas y el puntaje se miden desde el 14/12; antes de esa fecha aparecen en 0.</li>
+  </ul>`;
+}
+
+// ───────────── Pestaña QR ─────────────
+function qr({ refs, days, totals }) {
+  const head = refs.length ? refs : ['qr'];
+  const total = (ref) => totals.find((t) => t.ref === ref) ?? { personas: 0, jugaron: 0 };
+  const rows = days
+    .map((d, i) => {
+      const cells = head
+        .map((ref) => {
+          const r = d.byRef[ref];
+          return r
+            ? `<td>${n(r.personas)} <span class="m">(${n(r.entradas)})</span></td><td>${n(r.nuevos)}</td><td>${n(r.jugaron)} <span class="m">${pct(r.jugaron, r.personas)}</span></td>`
+            : '<td class="m">0</td><td class="m">0</td><td class="m">0</td>';
+        })
+        .join('');
+      return `<tr${i === 0 ? ' class="hoy"' : ''}><th scope="row">${dayName(d.day, i)}</th>${cells}</tr>`;
+    })
+    .join('');
+
+  return `
+  <h2>Entradas por QR</h2>
+  <div class="cards">
+    ${head.map((ref) => card(`Origen: ${esc(ref)}`, n(total(ref).personas), `personas distintas · ${n(total(ref).jugaron)} jugaron (${pct(total(ref).jugaron, total(ref).personas)})`)).join('')}
+  </div>
+  <p class="m">Cuenta a quienes entran con un link que tiene <code>?ref=</code>. El QR del sticker tiene que apuntar a
+  <code>https://lineanicho.com/?ref=qr</code>. Para otro sticker, flyer o red social usá otro nombre
+  (por ejemplo <code>?ref=flyer</code> o <code>?ref=instagram</code>) y aparece como una columna nueva.</p>
+
+  <h2>Últimos ${days.length} días</h2>
+  ${table(['Día', ...head.flatMap((ref) => [`${esc(ref)}: personas <span class="m">(escaneos)</span>`, 'Nuevos', 'Jugaron'])], rows, 360 + head.length * 300)}`;
+}
+
+// ───────────── Pestaña Sugerencias ─────────────
+function sugerencias(list) {
+  if (!list.length) return '<h2>Sugerencias</h2><p class="m">Todavía no hay sugerencias.</p>';
+  const items = list
+    .map(
+      (s) => `
+      <li class="sug">
+        <p class="meta">${esc(s.fecha?.slice(0, 16))}${s.pregunta ? ` · sobre <b>${esc(s.pregunta)}</b>` : ' · general'}</p>
+        <p class="txt">${esc(s.text)}</p>
+      </li>`,
+    )
+    .join('');
+  return `<h2>Últimas ${list.length} sugerencias</h2><ul class="sugs">${items}</ul>`;
+}
+
+export function statsPage(data, { persistent }) {
+  const { tab } = data;
+  const body = tab === 'qr' ? qr(data.refs) : tab === 'sugerencias' ? sugerencias(data.suggestions) : resumen(data.report);
+  const tabLink = (id, text) => `<a href="?tab=${id}" class="tab${tab === id ? ' on' : ''}"${tab === id ? ' aria-current="page"' : ''}>${text}</a>`;
 
   return `<!doctype html>
 <html lang="es"><head>
@@ -73,27 +175,35 @@ export function statsPage({ days, totals }, { persistent }) {
   :root { --tunnel:#0b0d12; --platform:#151a24; --rail:#2a3140; --chalk:#f4f2ea; --mute:#aeaca4; --signal:#ffd400; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--tunnel); color:var(--chalk); font-family: system-ui, sans-serif; line-height:1.5; }
-  main { max-width: 980px; margin: 0 auto; padding: 24px 16px 48px; }
+  main { max-width: 1180px; margin: 0 auto; padding: 24px 16px 48px; }
   h1 { margin: 0 0 4px; font-size: 1.6rem; text-transform: uppercase; letter-spacing: -.02em; }
   h2 { margin: 32px 0 12px; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
   .m, .s { color: var(--mute); }
   .warn { border: 2px solid #ff4d4f; background: #ff4d4f1a; padding: 12px 14px; margin: 16px 0; }
-  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:16px; }
+  .tab { display:inline-flex; align-items:center; min-height:48px; padding:0 18px; border:2px solid var(--rail); color:var(--chalk); text-decoration:none; font-weight:700; text-transform:uppercase; font-size:.85rem; letter-spacing:.06em; }
+  .tab.on { background: var(--signal); color: var(--tunnel); border-color: var(--signal); }
+  .cards { display:grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
   .card { border: 2px solid var(--rail); background: var(--platform); padding: 14px; }
   .card .k { margin:0; font-size:.75rem; letter-spacing:.12em; text-transform:uppercase; color:var(--mute); font-weight:700; }
   .card .v { margin:4px 0 0; font: 700 2rem/1.1 ui-monospace, monospace; color: var(--signal); }
   .card .s { margin:4px 0 0; font-size:.85rem; }
   .wrap { overflow-x: auto; border: 2px solid var(--rail); }
-  table { border-collapse: collapse; width: 100%; min-width: 640px; font-variant-numeric: tabular-nums; }
+  table { border-collapse: collapse; width: 100%; font-variant-numeric: tabular-nums; }
   th, td { padding: 8px 10px; text-align: right; border-bottom: 1px solid var(--rail); white-space: nowrap; }
   th[scope=row], thead th:first-child { text-align: left; }
-  thead th { font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; color: var(--mute); background: var(--platform); }
+  thead th { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--mute); background: var(--platform); }
   tr.hoy { background: #ffd4000f; }
   tr.hoy th { color: var(--signal); }
   .barcell { position: relative; min-width: 140px; }
   .bar { position:absolute; left:10px; top:50%; height:10px; transform:translateY(-50%); background: var(--signal); opacity:.35; max-width: calc(100% - 50px); }
   .barcell b { position: relative; }
   ul { padding-left: 18px; color: var(--mute); }
+  .sugs { list-style: none; padding: 0; display: grid; gap: 10px; color: var(--chalk); }
+  .sug { border: 2px solid var(--rail); background: var(--platform); padding: 12px 14px; }
+  .sug .meta { margin: 0; font-size: .8rem; color: var(--mute); }
+  .sug .txt { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+  code { background: var(--platform); padding: 1px 5px; }
   a { color: var(--signal); }
 </style></head>
 <body><main>
@@ -104,37 +214,7 @@ export function statsPage({ days, totals }, { persistent }) {
       ? ''
       : '<p class="warn"><b>Ojo:</b> la base no está en un volumen (falta la variable <code>LINEAN_DB</code>), así que estos números se borran en cada deploy. Ver README → Railway.</p>'
   }
-
-  <h2>Hoy</h2>
-  <div class="cards">
-    ${card('Visitantes', n(t.visitantes), 'personas que abrieron el juego')}
-    ${card('Nuevos', n(t.nuevos), 'primera vez que entran')}
-    ${card('Jugaron', n(t.jugadores), 'personas que arrancaron una partida')}
-    ${card('Partidas', n(partidas(t)), `${n(c(t, 'solo_inicio'))} solo · ${n(c(t, 'amigos_inicio'))} con amigos`)}
-  </div>
-
-  <h2>Últimos ${days.length} días</h2>
-  <div class="wrap"><table>
-    <thead><tr>
-      <th>Día</th><th>Visitantes</th><th>Nuevos</th><th>Jugaron</th>
-      <th>Solo <span class="m">/ terminadas</span></th><th>Amigos <span class="m">/ terminadas</span></th><th>Partidas</th>
-    </tr></thead>
-    <tbody>${rows}</tbody>
-  </table></div>
-
-  <h2>Desde que se mide${totals.desde ? ` (${esc(label(totals.desde))})` : ''}</h2>
-  <div class="cards">
-    ${card('Personas distintas', n(totals.visitantes))}
-    ${card('Partidas solo', n(totals.solo_inicio), `${n(totals.solo_fin)} terminadas`)}
-    ${card('Partidas con amigos', n(totals.amigos_inicio), `${n(totals.amigos_jugadores)} jugadores en total`)}
-  </div>
-
-  <h2>Cómo leerlo</h2>
-  <ul>
-    <li><b>Visitantes</b>: navegadores distintos que abrieron el juego ese día. La misma persona en el celu y en la compu cuenta dos veces; en modo incógnito, cada vez.</li>
-    <li><b>Nuevos</b>: los que entraron por primera vez ese día. El primer día que se mide, todos cuentan como nuevos.</li>
-    <li><b>Jugaron</b>: personas distintas que arrancaron al menos una partida (solo o con amigos).</li>
-    <li><b>Partidas con amigos</b>: una por sala, no una por jugador.</li>
-  </ul>
+  <nav aria-label="Secciones">${tabLink('resumen', 'Resumen')}${tabLink('qr', 'QR')}${tabLink('sugerencias', 'Sugerencias')}</nav>
+  ${body}
 </main></body></html>`;
 }

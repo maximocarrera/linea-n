@@ -6,7 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Server } from 'socket.io';
 import compression from 'compression';
-import { QUESTIONS_PER_GAME, buildQuestion, matchAnswer } from '@linean/shared';
+import { QUESTIONS_PER_GAME, SOLO_TARGET, buildQuestion, matchAnswer } from '@linean/shared';
 import { SoloTickets, parsePlays, parseSuggestion, rateLimiter } from './community.js';
 import { DB_PATH, QuestionStore, openDb, toWire } from './db.js';
 import { IMAGES_WEB_DIR } from '../db/images.js';
@@ -49,13 +49,14 @@ app.use(compression());
 
 app.get('/health', (_req, res) => res.json({ ok: true, rooms: rooms.size, questions: store.countPlayable() }));
 
-// Límites por IP (anti-spam). Una partida solo dura ~4 min, así que estos números sobran para jugar.
+// Límites por IP (anti-spam). Altos a propósito: muchos celulares de la misma compañía
+// (o el wifi de un colegio o un bar) salen por la misma IP y no hay que frenarlos.
 const limits = {
-  soloGame: rateLimiter({ max: 60, windowMs: 10 * 60_000 }),
-  soloResults: rateLimiter({ max: 30, windowMs: 10 * 60_000 }),
+  soloGame: rateLimiter({ max: 600, windowMs: 10 * 60_000 }),
+  soloResults: rateLimiter({ max: 600, windowMs: 10 * 60_000 }),
   suggestion: rateLimiter({ max: 6, windowMs: 10 * 60_000 }),
   suggestionGlobal: rateLimiter({ max: 300, windowMs: 60 * 60_000 }), // tope total por hora
-  visit: rateLimiter({ max: 60, windowMs: 10 * 60_000 }),
+  visit: rateLimiter({ max: 1000, windowMs: 10 * 60_000 }),
 };
 const tooMany = (res) => res.status(429).json({ error: 'Muchos pedidos seguidos. Probá de nuevo en unos minutos.' });
 const tickets = new SoloTickets();
@@ -89,10 +90,12 @@ app.post('/api/solo-game/:gameId/results', json, (req, res) => {
     const plays = parsePlays(req.body, ticket.ids);
     const questions = store.load(ticket.ids).map(buildQuestion);
     const mine = new Map();
+    let puntos = 0;
     for (const q of questions) {
       const text = plays.get(q.id);
       const match = text ? matchAnswer(q, text) : null;
       if (match) {
+        puntos += match.points;
         mine.set(q.id, match.display);
         store.recordPicks(q.id, [match.display]);
       }
@@ -100,7 +103,7 @@ app.post('/api/solo-game/:gameId/results', json, (req, res) => {
     ticket.summary = store
       .crowd(questions.map((q) => ({ id: q.id, category: q.category, prompt: q.prompt, chosen: [mine.get(q.id)] })))
       .map((r) => ({ ...r, mine: mine.get(r.id) ?? null }));
-    metrics.game('solo', 'fin');
+    metrics.game('solo', 'fin', [], { puntos, gano: puntos >= SOLO_TARGET });
     res.set('Cache-Control', 'no-store').json({ rounds: ticket.summary });
   } catch (err) {
     console.error('solo-results:', err);
@@ -127,7 +130,7 @@ app.post('/api/suggestions', json, (req, res) => {
 
 // Alguien abrió el juego (para el panel de estadísticas). Solo un id al azar del navegador.
 app.post('/api/visit', json, (req, res) => {
-  if (limits.visit(req.ip)) metrics.visit(req.body?.pid);
+  if (limits.visit(req.ip)) metrics.visit(req.body?.pid, req.body?.ref);
   res.status(204).end();
 });
 
@@ -171,11 +174,16 @@ app.get('/preguntas/:slug', (req, res, next) => {
 app.get('/acerca', (_req, res) => html(res, acercaPage(catalog.get())));
 app.get('/privacidad', (_req, res) => html(res, privacidadPage()));
 // Panel privado de estadísticas (contraseña en la variable ADMIN_PASSWORD).
-app.get('/admin/estadisticas', adminAuth(process.env.ADMIN_PASSWORD), (_req, res) => {
+// ?tab=resumen | qr | sugerencias
+app.get('/admin/estadisticas', adminAuth(process.env.ADMIN_PASSWORD), (req, res) => {
+  const tab = ['qr', 'sugerencias'].includes(req.query.tab) ? req.query.tab : 'resumen';
+  const data = { tab, report: metrics.report(30) };
+  if (tab === 'qr') data.refs = metrics.refReport(30);
+  if (tab === 'sugerencias') data.suggestions = metrics.suggestions(300);
   res
     .set('Cache-Control', 'no-store')
     .type('html')
-    .send(statsPage(metrics.report(30), { persistent: !IS_PROD || Boolean(process.env.LINEAN_DB) }));
+    .send(statsPage(data, { persistent: !IS_PROD || Boolean(process.env.LINEAN_DB) }));
 });
 app.get('/robots.txt', (_req, res) => res.type('text/plain').send(robotsTxt()));
 app.get('/sitemap.xml', (_req, res) => res.type('application/xml').send(sitemapXml(catalog.get())));
