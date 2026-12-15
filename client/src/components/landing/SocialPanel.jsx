@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowUpRight, ChevronDown, ChevronUp, Play, Volume2, VolumeX } from 'lucide-react';
+import { ArrowUpRight, Play, Volume2, VolumeX } from 'lucide-react';
 import { SOCIALS } from '@linean/shared';
 import { track } from '../../lib/analytics';
 
@@ -10,7 +10,6 @@ const CLIPS = [
   { id: '1210', src: '/clips/clip-1210.mp4', poster: '/clips/clip-1210.webp', alt: 'Reel de Línea N: "Nombrá equipos de la Premier League"' },
 ];
 
-const TIKTOK = SOCIALS.find((s) => s.key === 'tiktok');
 // Color de fondo del ícono de cada red (con el logo en blanco o negro, contraste alto).
 const BRAND = {
   tiktok: 'bg-black text-white ring-2 ring-[#25f4ee]',
@@ -98,22 +97,10 @@ export default function SocialPanel() {
 }
 
 /**
- * Para no gastar datos: el video no se baja con la página (preload="none"); al principio
- * solo se ve la portada (14 KB). Arranca solo, sin sonido, cuando el panel aparece en
- * pantalla, salvo con ahorro de datos, conexión lenta o "reducir movimiento": ahí espera
- * a que la persona toque play. Fuera de pantalla se pausa.
- */
-function lightMode() {
-  const c = navigator.connection;
-  const slow = c && (c.saveData || /(^|-)2g|3g/.test(c.effectiveType ?? ''));
-  const calm = typeof matchMedia === 'function' && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  return Boolean(slow || calm);
-}
-
-/**
- * Reels uno al lado del otro dentro del teléfono: se desliza de costado (o con las flechas)
- * para saltear, y al terminar uno pasa solo al siguiente (después del último vuelve al primero).
- * Solo se reproduce el que está a la vista; los demás no se bajan hasta que les toca.
+ * Reels apilados dentro del teléfono, como en el celu: se desliza para arriba para saltear.
+ * Nada se baja con la página (preload="none"; solo las portadas, ~20 KB): arranca cuando la
+ * persona toca play, y desde ahí sigue solo: al terminar uno pasa al siguiente (después del
+ * último vuelve al primero). Fuera de pantalla se pausa y al volver sigue.
  */
 function ClipPhone() {
   const box = useRef(null);
@@ -121,8 +108,7 @@ function ClipPhone() {
   const videos = useRef([]);
   const activeRef = useRef(0);
   const visible = useRef(false);
-  const wantPlay = useRef(false); // reproducción automática permitida, o la persona tocó play
-  const [active, setActive] = useState(0);
+  const wantPlay = useRef(false); // la persona tocó play (y no pausó)
   const [playing, setPlaying] = useState(false);
   const [muted, setMuted] = useState(true);
 
@@ -141,7 +127,6 @@ function ClipPhone() {
     el.scrollTo({ top: i * el.clientHeight, behavior: reduce ? 'auto' : 'smooth' });
   };
   const next = () => goTo((activeRef.current + 1) % CLIPS.length);
-  const prev = () => goTo((activeRef.current - 1 + CLIPS.length) % CLIPS.length);
 
   // El reel que quedó centrado después de deslizar pasa a ser el activo.
   const onScroll = () => {
@@ -149,7 +134,6 @@ function ClipPhone() {
     const i = Math.min(CLIPS.length - 1, Math.max(0, Math.round(el.scrollTop / el.clientHeight)));
     if (i === activeRef.current) return;
     activeRef.current = i;
-    setActive(i);
     const old = videos.current.find((v, j) => j !== i && v && !v.paused);
     old?.pause();
     if (visible.current && wantPlay.current) playAt(i);
@@ -158,7 +142,6 @@ function ClipPhone() {
   useEffect(() => {
     const el = box.current;
     if (!el || typeof IntersectionObserver !== 'function') return undefined;
-    wantPlay.current = !lightMode();
     const io = new IntersectionObserver(
       ([entry]) => {
         visible.current = entry.isIntersecting;
@@ -245,36 +228,6 @@ function ClipPhone() {
         )}
       </div>
       </div>
-
-      {CLIPS.length > 1 && (
-        <div className="flex items-center justify-between gap-2">
-          <button type="button" onClick={prev} aria-label="Reel anterior" className="icon-btn">
-            <ChevronUp className="size-6" aria-hidden />
-          </button>
-          <div className="flex items-center gap-2" aria-hidden>
-            {CLIPS.map((clip, i) => (
-              <span key={clip.id} className={`h-2 ${i === active ? 'w-6 bg-signal' : 'w-2 bg-rail'}`} />
-            ))}
-          </div>
-          <button type="button" onClick={next} aria-label="Reel siguiente" className="icon-btn">
-            <ChevronDown className="size-6" aria-hidden />
-          </button>
-        </div>
-      )}
-      <p className="text-center text-sm text-mute">Deslizá para arriba para ver el siguiente</p>
-
-      <figcaption className="text-center">
-        <a
-          href={TIKTOK.url}
-          target="_blank"
-          rel="noopener noreferrer"
-          onClick={() => track('red_social', { red: 'tiktok', desde: 'clip' })}
-          className="focus-ring inline-flex min-h-12 items-center gap-2 font-bold text-signal underline-offset-4 hover:underline"
-        >
-          <BrandIcon name="tiktok" className="size-4" /> Ver más clips en TikTok
-          <ArrowUpRight className="size-4" aria-hidden />
-        </a>
-      </figcaption>
     </figure>
   );
 }
