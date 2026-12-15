@@ -117,7 +117,7 @@ function resumen({ days, totals }) {
 
 // ───────────── Pestaña QR ─────────────
 function qr({ refs, days, totals }) {
-  const head = refs.length ? refs : ['qr'];
+  const head = refs.length ? refs : ['sticker'];
   const total = (ref) => totals.find((t) => t.ref === ref) ?? { personas: 0, jugaron: 0 };
   const rows = days
     .map((d, i) => {
@@ -134,13 +134,14 @@ function qr({ refs, days, totals }) {
     .join('');
 
   return `
-  <h2>Entradas por QR</h2>
+  <h2>Entradas por QR y links</h2>
   <div class="cards">
     ${head.map((ref) => card(`Origen: ${esc(ref)}`, n(total(ref).personas), `personas distintas · ${n(total(ref).jugaron)} jugaron (${pct(total(ref).jugaron, total(ref).personas)})`)).join('')}
   </div>
-  <p class="m">Cuenta a quienes entran con un link que tiene <code>?ref=</code>. El QR del sticker tiene que apuntar a
-  <code>https://lineanicho.com/?ref=qr</code>. Para otro sticker, flyer o red social usá otro nombre
-  (por ejemplo <code>?ref=flyer</code> o <code>?ref=instagram</code>) y aparece como una columna nueva.</p>
+  <p class="m">Cuenta a quienes entran con un link que tiene <code>?utm_source=</code> o <code>?ref=</code>.
+  El QR del sticker (<code>lineanicho.com/?utm_source=sticker&amp;utm_medium=qr</code>) aparece como <b>sticker</b>.
+  Para un flyer o una red social usá otro nombre (por ejemplo <code>?utm_source=flyer</code> o <code>?utm_source=instagram</code>)
+  y aparece como una columna nueva. Se mide desde el 15/12: los escaneos de antes no quedaron acá, pero sí en Google Analytics (Adquisición → Fuente "sticker").</p>
 
   <h2>Últimos ${days.length} días</h2>
   ${table(['Día', ...head.flatMap((ref) => [`${esc(ref)}: personas <span class="m">(escaneos)</span>`, 'Nuevos', 'Jugaron'])], rows, 360 + head.length * 300)}`;

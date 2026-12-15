@@ -52,9 +52,11 @@ export function sendVisit() {
   visited = true;
   // ?ref=qr (el QR del sticker, un flyer, etc.): se manda una vez y se saca de la URL
   // para que no se cuente de nuevo si comparten el link.
+  // También vale utm_source (el QR del sticker: ?utm_source=sticker&utm_medium=qr). Ese no se
+  // borra de la URL: Google Analytics lo lee para saber de dónde vino la visita.
   const params = new URLSearchParams(location.search);
-  const ref = params.get('ref');
-  if (ref) {
+  const ref = params.get('ref') || params.get('utm_source');
+  if (params.has('ref')) {
     params.delete('ref');
     const rest = params.toString();
     history.replaceState(null, '', location.pathname + (rest ? `?${rest}` : '') + location.hash);

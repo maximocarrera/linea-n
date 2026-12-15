@@ -1,7 +1,7 @@
 // Páginas de contenido en HTML plano (sin JavaScript): cómo jugar, catálogo de preguntas,
 // acerca de y privacidad. Existen para que buscadores y revisores (Google AdSense) vean
 // contenido real del sitio: la app del juego es una SPA cuyo HTML inicial está vacío.
-import { QUESTIONS_PER_GAME, ROUND_SECONDS, MAX_PLAYERS, SOLO_TARGET, TERMINAL_STATION } from '@linean/shared';
+import { QUESTIONS_PER_GAME, ROUND_SECONDS, MAX_PLAYERS, SOCIALS, SOLO_TARGET, TERMINAL_STATION } from '@linean/shared';
 
 const SITE = 'https://lineanicho.com';
 const ADSENSE_CLIENT = 'ca-pub-3032830759957402';
@@ -61,7 +61,8 @@ function layout({ title, description, path, body }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(title)} · Línea N</title>
+<title>${esc(title)} · Línea N (Línea Nicho)</title>
+<meta property="og:site_name" content="Línea Nicho">
 <meta name="description" content="${esc(description)}">
 <link rel="canonical" href="${SITE}${path}">
 <meta name="theme-color" content="#0b0d12">
@@ -84,7 +85,8 @@ function layout({ title, description, path, body }) {
 </nav></div></header>
 <main class="wrap">${body}</main>
 <footer><div class="wrap">
-<p>Línea N · trivia de respuestas raras. <a href="/">Jugar</a> · <a href="/como-jugar">Cómo jugar</a> · <a href="/preguntas">Preguntas</a> · <a href="/acerca">Acerca de</a> · <a href="/privacidad">Privacidad</a></p>
+<p>Seguinos: ${SOCIALS.map((s) => `<a href="${s.url}" rel="noopener noreferrer">${s.name} ${esc(s.handle)}</a>`).join(' · ')}. Un like, una respuesta o un retuit nos ayudan muchísimo.</p>
+<p>Línea N (Línea Nicho) · trivia de respuestas raras. <a href="/">Jugar</a> · <a href="/como-jugar">Cómo jugar</a> · <a href="/preguntas">Preguntas</a> · <a href="/acerca">Acerca de</a> · <a href="/privacidad">Privacidad</a></p>
 </div></footer>
 </body>
 </html>`;
@@ -237,7 +239,7 @@ export function acercaPage(catalog) {
     path: '/acerca',
     body: `
 <h1>Acerca de Línea N</h1>
-<p class="lead">Línea N es un juego de trivia argentino, gratuito y sin registro, inspirado en la estética de la cartelería del subte de Buenos Aires.</p>
+<p class="lead">Línea N (también conocido como Línea Nicho, por <a href="/">lineanicho.com</a>) es un juego de trivia argentino, gratuito y sin registro, inspirado en la estética de la cartelería del subte de Buenos Aires.</p>
 
 <h2>Qué tiene de distinto</h2>
 <p>En la mayoría de las trivias gana quien sabe la respuesta. En Línea N casi todas las preguntas tienen decenas o cientos de respuestas correctas, y lo que importa es cuán original es la tuya. Hoy el juego tiene ${catalog.questions} preguntas y más de ${fmt(Math.floor(catalog.answers / 100) * 100)} respuestas válidas.</p>
@@ -251,6 +253,7 @@ export function acercaPage(catalog) {
 
 <h2>Bancar el proyecto</h2>
 <p>Línea N es un proyecto independiente. Si te gusta, podés invitarnos un <a href="${CAFECITO}" rel="noopener noreferrer">cafecito</a>: ayuda a pagar el servidor y a sumar preguntas nuevas.</p>
+<p>También estamos en ${SOCIALS.map((s) => `<a href="${s.url}" rel="noopener noreferrer">${s.name}</a>`).join(', ').replace(/, ([^,]*)$/, ' y $1')}: ahí subimos clips de partidas y preguntas nuevas.</p>
 
 <p class="mute">Ver también: <a href="/privacidad">política de privacidad</a>.</p>
 `,
@@ -286,6 +289,7 @@ export function privacidadPage() {
 
 <h2>Estadísticas de uso</h2>
 <p>Usamos Google Analytics para saber cuánta gente visita el sitio y juega (por ejemplo, cuántas partidas se empiezan y se terminan, desde qué país y con qué tipo de dispositivo). Google Analytics usa cookies y no recibe tu nombre ni tus respuestas. Podés bloquearlo con el <a href="https://tools.google.com/dlpage/gaoptout" rel="noopener noreferrer">complemento de inhabilitación de Google Analytics</a> o desde la configuración de tu navegador.</p>
+<p>En la portada podés ver nuestros últimos clips de TikTok. El reproductor de TikTok (que usa sus propias cookies) se carga solo si tocás "Ver los últimos clips".</p>
 <p>Además, el juego guarda en tu navegador un identificador al azar (no tiene tu nombre ni ningún dato tuyo) que sirve para las salas y para que nosotros contemos cuántas personas distintas entran y juegan cada día. Si borrás los datos del sitio en tu navegador, se genera uno nuevo.</p>
 
 <h2>Registros técnicos</h2>

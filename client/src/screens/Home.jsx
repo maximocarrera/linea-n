@@ -5,6 +5,7 @@ import LineBadge from '../components/LineBadge';
 import DepartureBoard from '../components/landing/DepartureBoard';
 import NicheTicker from '../components/landing/NicheTicker';
 import RarityFare from '../components/landing/RarityFare';
+import SocialPanel from '../components/landing/SocialPanel';
 import TicketCard from '../components/landing/TicketCard';
 import { TreePalm } from 'lucide-react';
 import { track } from '../lib/analytics';
@@ -47,6 +48,7 @@ export default function Home(props) {
       </div>
 
       <footer className="mt-4 grid gap-8 border-t-2 border-rail pt-8 pb-4">
+        <SocialPanel />
         <CafecitoPanel />
         <AdSlot slot={AD_SLOTS.footer} minHeight={100} className="mx-auto w-full max-w-3xl" />
         <nav aria-label="Información" className="flex flex-wrap justify-center gap-x-6 text-sm">
