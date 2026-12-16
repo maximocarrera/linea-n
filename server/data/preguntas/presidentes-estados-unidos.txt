@@ -1,0 +1,63 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Los 45 presidentes de Estados Unidos, de Washington a Trump (actualizado a diciembre de 2026). Trump y Cleveland tuvieron dos mandatos no consecutivos, por eso hay 47 mandatos y 45 personas.
+# Apellidos repetidos (Adams, Harrison, Johnson, Roosevelt, Bush): el apellido solo va como variante de uno de los dos.
+
+categoria: Mundo
+consigna: Nombrá un presidente de Estados Unidos
+activa: si
+apellidos: no
+
+[10]
+George Washington | Washington
+Abraham Lincoln | Lincoln
+John F. Kennedy | John Kennedy | JFK | Kennedy
+Barack Obama | Obama
+Donald Trump | Trump
+Joe Biden | Biden
+Bill Clinton | Clinton
+Ronald Reagan | Reagan
+George W. Bush | George Bush hijo | Bush hijo | Bush
+Franklin D. Roosevelt | Franklin Roosevelt | FDR | Roosevelt
+Richard Nixon | Nixon
+
+[30]
+Thomas Jefferson | Jefferson
+Theodore Roosevelt | Teddy Roosevelt
+George H. W. Bush | George Bush padre | Bush padre
+Jimmy Carter | Carter
+Dwight Eisenhower | Eisenhower
+Harry Truman | Truman
+Gerald Ford | Ford
+Lyndon B. Johnson | Lyndon Johnson | LBJ | Johnson
+Ulysses S. Grant | Ulysses Grant | Grant
+Andrew Jackson | Jackson
+Woodrow Wilson | Wilson
+John Adams | Adams
+
+[60]
+James Madison | Madison
+James Monroe | Monroe
+John Quincy Adams | Quincy Adams
+Herbert Hoover | Hoover
+Calvin Coolidge | Coolidge
+William McKinley | McKinley
+William Howard Taft | William Taft | Taft
+Warren G. Harding | Warren Harding | Harding
+James K. Polk | James Polk | Polk
+Andrew Johnson
+Grover Cleveland | Cleveland
+
+[100]
+Martin Van Buren | Van Buren
+William Henry Harrison | Harrison
+John Tyler | Tyler
+Zachary Taylor | Taylor
+Millard Fillmore | Fillmore
+Franklin Pierce | Pierce
+James Buchanan | Buchanan
+Rutherford B. Hayes | Rutherford Hayes | Hayes
+James A. Garfield | James Garfield | Garfield
+Chester A. Arthur | Chester Arthur | Arthur
+Benjamin Harrison

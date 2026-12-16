@@ -1,0 +1,56 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Animales cuyo nombre común empieza con M.
+
+categoria: Animales
+consigna: Nombrá un animal que empiece con M
+activa: si
+apellidos: no
+
+[10]
+Mono
+Mosca
+Mosquito
+Mariposa
+Murciélago
+Mapache
+Medusa
+Mula
+
+[30]
+Mantis | Mamboretá
+Marmota
+Mofeta | Zorrino
+Mandril
+Manatí
+Morsa
+Merluza
+Mejillón
+Mantarraya | Manta raya
+Mangosta
+Mariquita | Vaquita de San Antonio
+Milpiés
+Macaco
+Martín pescador
+
+[60]
+Mulita
+Mara
+Marta
+Musaraña
+Mamut
+Mero
+Mojarra
+Morena | Murena
+Mirlo
+Moscardón
+Marsopa
+Muflón
+
+[100]
+Marabú
+Markhor
+Martineta
+Mangabey
+Moa

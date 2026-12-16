@@ -1,0 +1,65 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Capitales de países de Asia. Incluye países transcontinentales con capital en Asia (Turquía, el Cáucaso, Kazajistán) y Taiwán. Sin Rusia.
+
+categoria: Mundo
+consigna: Nombrá una capital asiática
+activa: si
+apellidos: no
+
+[10]
+Tokio | Tokyo
+Pekín | Pekin | Beijing
+Seúl | Seul
+Nueva Delhi | Delhi
+Bangkok
+
+[30]
+Manila
+Yakarta | Jakarta
+Kuala Lumpur
+Singapur
+Hanói | Hanoi
+Teherán | Teheran
+Bagdad
+Riad | Riyadh
+Doha
+Abu Dabi | Abu Dhabi
+Jerusalén | Jerusalen
+Beirut
+Damasco
+Kabul
+Islamabad
+Pionyang | Pyongyang
+Ankara
+Taipéi | Taipei
+
+[60]
+Katmandú | Katmandu
+Daca | Dhaka
+Colombo
+Amán | Aman | Amman
+Kuwait | Ciudad de Kuwait
+Mascate
+Manama
+Saná | Sana | Sanaa
+Ulán Bator | Ulan Bator | Ulaanbaatar
+Nom Pen | Phnom Penh
+Vientián | Vientian | Vientiane
+Malé | Male
+Tiflis | Tbilisi
+Bakú | Baku
+Ereván | Erevan
+Astaná | Astana
+Taskent | Tashkent
+
+[100]
+Naipyidó | Naipyido | Naypyidaw
+Timbu | Thimphu
+Bandar Seri Begawan
+Dili
+Biskek | Bishkek
+Dusambé | Dusambe | Dushanbe
+Asjabad | Ashgabat
+Sri Jayawardenapura Kotte | Kotte

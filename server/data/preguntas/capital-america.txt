@@ -1,0 +1,53 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Capitales de los 35 países soberanos de América, de Canadá a Argentina (sin territorios dependientes).
+
+categoria: Mundo
+consigna: Nombrá una capital de un país de América
+activa: si
+apellidos: no
+
+[10]
+Buenos Aires
+Santiago | Santiago de Chile
+Montevideo
+Lima
+Bogotá | Bogota
+Caracas
+Quito
+Asunción | Asuncion
+La Paz
+Brasilia
+Ciudad de México | Ciudad de Mexico | México DF | Mexico DF | CDMX
+Washington | Washington D.C. | Washington DC
+La Habana | Habana
+
+[30]
+Ottawa
+Sucre
+Ciudad de Panamá | Ciudad de Panama | Panamá | Panama
+San José | San Jose
+Santo Domingo
+Tegucigalpa
+Managua
+San Salvador
+Ciudad de Guatemala | Guatemala
+Kingston
+
+[60]
+Puerto Príncipe | Puerto Principe | Port-au-Prince
+Georgetown
+Paramaribo
+Belmopán | Belmopan
+Nasáu | Nasau | Nassau
+Puerto España | Port of Spain
+Bridgetown
+
+[100]
+Kingstown
+Castries
+Roseau
+Saint George's | Saint Georges | San Jorge
+Basseterre
+Saint John's | Saint Johns | San Juan de Antigua

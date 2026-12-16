@@ -1,0 +1,25 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Países soberanos (miembros de la ONU) cuyo nombre en español empieza con R.
+
+categoria: Mundo
+consigna: Nombrá un país que empiece con R
+activa: si
+apellidos: no
+
+[10]
+Rusia
+Reino Unido
+República Dominicana | Republica Dominicana
+
+[30]
+Rumania | Rumanía
+República Checa | Republica Checa
+
+[60]
+Ruanda | Rwanda
+República Democrática del Congo | Republica Democratica del Congo
+
+[100]
+República Centroafricana | Republica Centroafricana
+República del Congo | Republica del Congo

@@ -1,0 +1,49 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# OJO: cambia con cada mercado de pases. Plantel según ESPN (consultado el 15/12/2026).
+
+categoria: Fútbol
+consigna: Nombrá un jugador que actualmente esté jugando en el Inter Miami
+activa: si
+apellidos: si
+
+[10]
+Lionel Messi | Leo Messi
+Luis Suárez
+Rodrigo De Paul
+Casemiro
+
+[30]
+Sergio Reguilón
+Germán Berterame
+Telasco Segovia
+Tadeo Allende
+Dayne St. Clair
+
+[60]
+Gonzalo Luján
+Facundo Mura
+Maximiliano Falcón | Maxi Falcón
+David Ayala
+Mateo Silvetti
+Rocco Ríos Novo
+Ian Fray
+Yannick Bright
+Riquelme
+
+[100]
+Luis Barraza
+Fricio Caicedo
+Tyler Hall
+Israel Boatwright
+Daniel Sumalla
+Cesar Abadia-Reda | Cesar Abadia
+Santiago Morales
+Ian Urkidi
+Preston Plambeck
+Alexander Shaw
+Idoh Zeltzer-Zubida | Idoh Zeltzer
+Diego Rey
+Lovens Delinois
+Dániel Pintér

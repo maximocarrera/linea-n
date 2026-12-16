@@ -1,0 +1,74 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Capitales de los 54 países de África. Sudáfrica tiene tres (Pretoria, Ciudad del Cabo y Bloemfontein) y Esuatini dos (Mbabane y Lobamba).
+
+categoria: Mundo
+consigna: Nombrá una capital africana
+activa: si
+apellidos: no
+
+[10]
+El Cairo | Cairo
+Nairobi
+Pretoria
+Dakar
+
+[30]
+Rabat
+Argel
+Túnez | Tunez
+Trípoli | Tripoli
+Adís Abeba | Adis Abeba | Addis Abeba
+Ciudad del Cabo
+Acra | Accra
+Abuya | Abuja
+Luanda
+Kinsasa | Kinshasa
+Jartum | Jartún
+Mogadiscio
+Kampala
+
+[60]
+Bloemfontein
+Dodoma
+Harare
+Lusaka
+Maputo
+Antananarivo
+Yaundé | Yaunde | Yaoundé
+Bamako
+Niamey
+Uagadugú | Uagadugu | Ouagadougou
+Conakri | Conakry
+Freetown
+Monrovia
+Yamusukro | Yamoussoukro
+Brazzaville
+Libreville
+Windhoek
+Gaborone
+Kigali
+Asmara
+Yibuti | Djibouti
+Nuakchot | Nouakchott
+Banjul
+Lomé | Lome
+Porto Novo | Porto-Novo
+Yuba | Juba
+Bangui
+Yamena | N'Djamena | Ndjamena
+
+[100]
+Malabo
+Bisáu | Bisau | Bissau
+Praia
+Santo Tomé | Santo Tome
+Moroni
+Victoria
+Port Louis
+Lilongüe | Lilongue | Lilongwe
+Gitega
+Maseru
+Mbabane
+Lobamba

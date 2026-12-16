@@ -6,6 +6,10 @@ export function normalize(input) {
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '')
     .toLowerCase()
+    // Letras que no se descomponen en letra + tilde: sin esto "Bodø" quedaba "bod".
+    .replace(/[øłıđßæœ]/g, (c) => ({ ø: 'o', ł: 'l', ı: 'i', đ: 'd', ß: 'ss', æ: 'ae', œ: 'oe' })[c])
+    // Apóstrofos y tildes sueltas (teclados que mandan "Peru´"): se borran, no cortan la palabra.
+    .replace(/['’‘`´¨^~]/g, '')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim()
     .replace(ARTICLES, '');

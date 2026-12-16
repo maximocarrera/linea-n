@@ -1,0 +1,58 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Villanos de Spider-Man (cómics, películas, series y videojuegos).
+
+categoria: Cine
+consigna: Nombrá un villano de Spider-Man
+activa: si
+apellidos: no
+
+[10]
+Duende Verde | Green Goblin | Norman Osborn
+Doctor Octopus | Doc Ock | Otto Octavius
+Venom | Eddie Brock
+Electro | Max Dillon
+Hombre de Arena | El Hombre de Arena | Sandman | Flint Marko
+Buitre | Vulture | Adrian Toomes
+Mysterio | Quentin Beck
+Lagarto | Lizard | Curt Connors
+
+[30]
+Carnage | Matanza | Cletus Kasady
+Kraven | Kraven el Cazador
+Duende Macabro | Hobgoblin
+Rino | Rhino
+Escorpión | Scorpion | Mac Gargan
+Kingpin | Wilson Fisk
+Morbius
+Shocker
+Nuevo Duende | Harry Osborn
+
+[60]
+Camaleón | Chameleon
+Gata Negra | Black Cat | Felicia Hardy
+Tombstone | Lápida
+Cabeza de Martillo | Hammerhead
+Mister Negativo | Mr. Negative
+Chacal | Jackal | Miles Warren
+La Mancha | The Spot | Spot
+Merodeador | Prowler
+Morlun
+Silvermane
+
+[100]
+Boomerang
+Hydro-Man | Hydroman | Hombre de Agua
+Hombre Fundido | Molten Man
+Escarabajo | Beetle
+Chapucero | Tinkerer
+Shriek
+Puma
+Grizzly
+Kangaroo | Canguro
+Big Wheel
+Jack O'Lantern
+Mendel Stromm
+Vermin
+Alistair Smythe | Spider-Slayer

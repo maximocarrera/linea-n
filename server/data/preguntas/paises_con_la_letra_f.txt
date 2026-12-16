@@ -1,0 +1,18 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Países soberanos (miembros de la ONU) cuyo nombre en español empieza con F.
+
+categoria: Mundo
+consigna: Nombrá un país que empiece con F
+activa: si
+apellidos: no
+
+[10]
+Francia
+
+[30]
+Finlandia
+Filipinas
+
+[100]
+Fiyi | Fiji

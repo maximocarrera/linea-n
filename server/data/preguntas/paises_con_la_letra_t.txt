@@ -1,0 +1,27 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Países soberanos (miembros de la ONU) cuyo nombre en español empieza con T.
+
+categoria: Mundo
+consigna: Nombrá un país que empiece con T
+activa: si
+apellidos: no
+
+[10]
+Turquía | Turquia
+Tailandia
+
+[30]
+Túnez | Tunez
+Trinidad y Tobago | Trinidad
+Tanzania
+
+[60]
+Togo
+Tayikistán | Tayikistan | Tajikistán | Tajikistan
+Turkmenistán | Turkmenistan
+
+[100]
+Timor Oriental | Timor Leste | Timor-Leste
+Tonga
+Tuvalu

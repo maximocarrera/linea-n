@@ -78,6 +78,7 @@ Tussy
 
 [67]
 NewRuls 
+Animal | ANM 
 
 [100]
 Ditrens
@@ -100,3 +101,4 @@ Juanita Jo
 Ted Bodin
 Bensimon
 Hermanos Estebecorena
+Rotten Future

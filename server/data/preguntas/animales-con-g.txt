@@ -1,0 +1,52 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Animales cuyo nombre común empieza con G.
+
+categoria: Animales
+consigna: Nombrá un animal que empiece con G
+activa: si
+apellidos: no
+
+[10]
+Gato
+Gallina
+Gallo
+Gorila
+Ganso
+Gaviota
+Grillo
+Guepardo | Chita
+
+[30]
+Gacela
+Garza
+Gusano
+Golondrina
+Gorrión
+Guanaco
+Garrapata
+Gavilán
+Geco | Gecko
+Gamba
+
+[60]
+Gamo
+Guacamayo
+Gibón
+Grulla
+Jerbo | Gerbo
+Gorgojo
+Galápago
+Gaviotín
+Gato montés
+Gálago
+
+[100]
+Gaur
+Gavial
+Garduña
+Gelada
+Gerenuk
+Gineta
+Guácharo
