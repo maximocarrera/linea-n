@@ -1,0 +1,64 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Marcas (de ropa, lujo, entretenimiento) que sacaron productos en colaboración con Adidas.
+# Las marcas de famosos valen por la marca o por el famoso (Yeezy | Kanye West). No valen los equipos ni selecciones que Adidas viste.
+
+categoria: Ropa
+consigna: Nombrá una marca que haya hecho una colaboración con Adidas
+activa: si
+apellidos: no
+
+[10]
+Yeezy | Kanye West | Kanye | Ye
+Gucci
+Prada
+Balenciaga
+Bad Bunny
+Pharrell | Pharrell Williams | Humanrace
+Ivy Park | Beyoncé | Beyonce
+Star Wars
+Disney
+Lego
+
+[30]
+Y-3 | Y3 | Yohji Yamamoto
+Stella McCartney
+Wales Bonner
+Fear of God | Fear of God Athletics
+Jeremy Scott
+Raf Simons
+Bape | A Bathing Ape
+Palace
+Kith | Ronnie Fieg
+Moncler
+Marvel
+Los Simpson | The Simpsons | Simpsons
+Bob Esponja | SpongeBob | Bob Esponja SpongeBob
+Toy Story
+Sporty & Rich | Sporty and Rich
+Oasis
+
+[60]
+Human Made | Nigo
+Neighborhood
+Rick Owens
+Alexander Wang
+Marimekko
+Liberty London | Liberty
+Craig Green
+Song for the Mute
+Undefeated
+Sneakersnstuff | SNS
+Atmos
+Clot
+Game of Thrones
+Sean Wotherspoon
+Kerwin Frost
+Hello Kitty
+
+[100]
+Porsche Design
+END. | END
+Packer Shoes | Packer
+Extra Butter

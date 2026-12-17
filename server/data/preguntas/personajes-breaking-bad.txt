@@ -1,0 +1,72 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Personajes de la serie Breaking Bad (2008-2013). Valen también los que después aparecen en Better Call Saul o El Camino, si estuvieron en Breaking Bad.
+
+categoria: Televisión
+consigna: Nombrá un personaje de Breaking Bad
+activa: si
+apellidos: no
+
+[10]
+Walter White | Walter | Walt | Heisenberg | Mr. White
+Jesse Pinkman | Jesse | Pinkman
+Saul Goodman | Saul | Jimmy McGill
+Skyler White | Skyler
+Hank Schrader | Hank
+Gus Fring | Gustavo Fring | Gus | Fring
+Mike Ehrmantraut | Mike
+Walter White Jr. | Walt Jr. | Walter Jr | Flynn
+
+[30]
+Marie Schrader | Marie
+Todd Alquist | Todd
+Tuco Salamanca | Tuco
+Héctor Salamanca | Hector Salamanca | Tío Salamanca | Tio Salamanca | Don Héctor
+Jane Margolis | Jane
+Badger | Brandon Mayhew
+Skinny Pete
+Gale Boetticher | Gale
+Lydia Rodarte-Quayle | Lydia
+Holly White | Holly
+Steven Gomez | Gomez | Gomie
+Huell Babineaux | Huell
+Tío Jack | Tio Jack | Jack Welker | Uncle Jack
+Los Primos | Leonel Salamanca | Marco Salamanca | Los gemelos Salamanca
+
+[60]
+Krazy-8 | Krazy 8 | Domingo Molina
+Emilio Koyama | Emilio
+Andrea Cantillo | Andrea
+Brock Cantillo | Brock
+Ted Beneke | Ted
+Gretchen Schwartz | Gretchen
+Elliott Schwartz | Elliott
+Don Eladio | Eladio Vuente
+Combo
+Victor
+Tyrus
+Francesca Liddy | Francesca
+Juan Bolsa
+Kenny
+Kuby
+Ed Galbraith | Ed | El desaparecedor
+Donald Margolis
+Max Arciniega
+Wendy
+
+[100]
+Gonzo
+No-Doze | No Doze
+Tortuga
+Spooge
+Declan
+Old Joe | Joe
+Kaylee Ehrmantraut | Kaylee
+Carmen Molina
+Hugo Archuleta | Hugo
+Louis Corbett | Louis
+Dr. Delcavoli | Delcavoli
+Bogdan Wolynetz | Bogdan
+Clovis
+Lawson

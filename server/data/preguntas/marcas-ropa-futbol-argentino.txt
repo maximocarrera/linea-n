@@ -1,4 +1,4 @@
-categoria: Futbol
+categoria: Fútbol
 consigna: Nombrá marcas de indumentaria de la Liga Argentina 2026.
 activa: si
 apellidos: no

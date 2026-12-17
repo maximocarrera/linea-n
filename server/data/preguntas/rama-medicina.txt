@@ -3,7 +3,7 @@
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Especialidades médicas reconocidas en Argentina (incluye denominaciones habituales de la especialidad y del especialista).
 
-categoria: General 
+categoria: General
 consigna: Nombrá una especialidad médica
 activa: si
 apellidos: no

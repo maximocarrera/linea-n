@@ -1,0 +1,114 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Personajes de la serie The Walking Dead (2010-2022). No valen los de los spin-offs (Fear the Walking Dead, etc.) que no aparecieron en la serie principal.
+
+categoria: Televisión
+consigna: Nombrá un personaje de la serie The Walking Dead
+activa: si
+apellidos: no
+
+[10]
+Rick Grimes | Rick
+Daryl Dixon | Daryl
+Negan
+Michonne
+Glenn Rhee | Glenn
+Carl Grimes | Carl
+Carol Peletier | Carol
+Maggie Greene | Maggie | Maggie Rhee
+Shane Walsh | Shane
+El Gobernador | Gobernador | The Governor | Philip Blake
+Lori Grimes | Lori
+Andrea
+Merle Dixon | Merle
+
+[30]
+Hershel Greene | Hershel
+Beth Greene | Beth
+Morgan Jones | Morgan
+Eugene Porter | Eugene
+Abraham Ford | Abraham
+Rosita Espinosa | Rosita
+Sasha Williams | Sasha
+Tyreese | Tyreese Williams
+Judith Grimes | Judith
+Ezekiel | Rey Ezekiel | King Ezekiel
+Alpha
+Beta
+Gabriel Stokes | Padre Gabriel | Father Gabriel | Gabriel
+Tara Chambler | Tara
+Aaron
+Jesus | Paul Rovia
+Dwight
+Simon
+Siddiq
+Enid
+Sophia Peletier | Sophia
+Dale Horvath | Dale
+T-Dog | T Dog
+Bob Stookey | Bob
+Gareth
+Deanna Monroe | Deanna
+Lydia
+Jadis | Anne
+Shiva
+
+[60]
+Spencer Monroe | Spencer
+Ron Anderson | Ron
+Jessie Anderson | Jessie
+Sam Anderson | Sam
+Gregory
+Henry
+Connie
+Kelly
+Magna
+Yumiko
+Luke
+Princess | Princesa | Juanita Sanchez
+Mercer
+Pamela Milton | Pamela
+Lance Hornsby | Lance
+Leah Shaw | Leah
+Lizzie Samuels | Lizzie
+Mika Samuels | Mika
+Milton Mamet | Milton
+Caesar Martinez | Martinez
+Noah
+Dawn Lerner | Dawn
+Dr. Edwin Jenner | Jenner
+Heath
+Alden
+Laura
+Arat
+Sherry
+Axel
+Oscar
+Amy
+Ed Peletier | Ed
+
+[100]
+Duane Jones | Duane
+Jenny Jones | Jenny
+Otis
+Patricia
+Jimmy
+Randall
+Jacqui
+Jim
+Morales
+Mary
+Earl Sutton | Earl
+Tammy Rose Sutton | Tammy Rose
+Pete Anderson | Pete
+Nicholas
+Elijah
+Stephanie
+Max
+Pope
+Ozzy
+Justin
+Eastman
+Rodney
+Dante

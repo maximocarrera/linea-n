@@ -1,0 +1,70 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Villanos de Batman (cómics, películas, series y videojuegos). Nombre en español, en inglés o el nombre real.
+
+categoria: Cine
+consigna: Nombrá un villano de Batman
+activa: si
+apellidos: no
+
+[10]
+Joker | Guasón | Guason | Jóker
+Pingüino | Pinguino | Penguin | Oswald Cobblepot
+Gatúbela | Gatubela | Catwoman | Selina Kyle
+Acertijo | Riddler | Enigma | Edward Nygma | Edward Nashton
+Dos Caras | Two-Face | Two Face | Harvey Dent
+Bane
+Espantapájaros | Espantapajaros | Scarecrow | Jonathan Crane
+Harley Quinn | Harleen Quinzel
+Hiedra Venenosa | Poison Ivy | Pamela Isley
+Señor Frío | Senor Frio | Mr. Freeze | Mister Freeze | Victor Fries
+Ra's al Ghul | Ras al Ghul
+
+[30]
+Killer Croc | Waylon Jones
+Sombrerero Loco | Sombrerero | Mad Hatter | Jervis Tetch
+Hombre de Arcilla | Clayface | Basil Karlo
+Deathstroke | Slade Wilson
+Talia al Ghul | Talía al Ghul
+Hush | Silencio | Thomas Elliot
+Ventrílocuo | Ventrilocuo | Ventriloquist | Scarface | Arnold Wesker
+Luciérnaga | Luciernaga | Firefly | Garfield Lynns
+Black Mask | Máscara Negra | Mascara Negra | Roman Sionis
+Carmine Falcone | Falcone
+Victor Zsasz | Zsasz | Mr. Zsasz
+Hugo Strange
+Man-Bat | Hombre Murciélago | Hombre Murcielago | Kirk Langstrom
+Corte de los Búhos | Corte de los Buhos | Court of Owls
+Batman que Ríe | Batman que Rie | The Batman Who Laughs
+
+[60]
+Hombre Calendario | Calendar Man | Julian Day
+Rey Reloj | Clock King
+Polilla Asesina | Killer Moth
+Rupert Thorne
+Sal Maroni | Salvatore Maroni
+Joe Chill
+Solomon Grundy
+Anarky
+Profesor Pyg | Professor Pyg
+Cazarratas | Ratcatcher
+Tweedledum y Tweedledee | Tweedledum | Tweedledee
+Lady Shiva
+KGBeast | KGBestia
+Electrocutioner | Electrocutor
+Kite Man | Hombre Cometa
+Cluemaster | Maestro de las Pistas
+Magpie | Urraca
+Blockbuster
+Mr. Bloom
+
+[100]
+Doctor Hurt | Dr. Hurt
+Holiday | Asesino de las Fiestas
+Nocturna
+Copperhead
+Spellbinder
+Condesa Vertigo | Countess Vertigo
+Firebug
+Doctor Muerte | Doctor Death | Dr. Death

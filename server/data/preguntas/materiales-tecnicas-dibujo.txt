@@ -1,0 +1,75 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Materiales con los que se dibuja o pinta, y técnicas de dibujo, pintura y grabado.
+
+categoria: Arte
+consigna: Nombrá un material o una técnica de dibujo o pintura
+activa: si
+apellidos: no
+
+[10]
+Lápiz | Lapiz | Lápiz negro | Lapiz negro
+Lápices de colores | Lapices de colores | Lápiz de color | Lapiz de color
+Acuarela | Acuarelas
+Témpera | Tempera | Témperas | Temperas
+Óleo | Oleo
+Crayón | Crayon | Crayones | Crayola
+Fibra | Fibras | Marcador | Marcadores | Fibrón | Fibron
+Birome | Bolígrafo | Boligrafo | Lapicera
+Tiza | Tizas
+Carbonilla | Carboncillo
+
+[30]
+Acrílico | Acrilico | Pintura acrílica | Pintura acrilica
+Pastel | Pasteles | Tiza pastel
+Tinta china | Tinta
+Grafito
+Pastel al óleo | Pastel al oleo | Oil pastel
+Lápiz de cera | Lapiz de cera | Cera | Ceras
+Collage
+Aerosol | Grafiti | Graffiti | Spray
+Dibujo digital | Ilustración digital | Ilustracion digital
+Sombreado
+Puntillismo
+Estarcido | Stencil | Esténcil
+Plumín | Plumin | Pluma
+Fresco | Pintura al fresco
+Microfibra | Microfibras
+
+[60]
+Gouache | Guache
+Claroscuro
+Esfumado | Sfumato
+Aguada
+Grabado
+Serigrafía | Serigrafia
+Xilografía | Xilografia
+Litografía | Litografia
+Linograbado | Linóleo | Linoleo
+Aerógrafo | Aerografo
+Sanguina
+Rotulador | Rotuladores
+Temple | Témpera al huevo | Pintura al temple
+Trama | Rayado | Achurado | Tramado
+Esgrafiado
+Monocopia | Monotipo
+Mosaico
+
+[100]
+Aguafuerte
+Aguatinta
+Punta seca
+Encáustica | Encaustica
+Barra Conté | Conté | Conte | Crayón Conté
+Mezzotinta | Manera negra
+Lápiz pastel | Lapiz pastel
+Lápiz acuarelable | Lapiz acuarelable | Lápices acuarelables
+Grisalla
+Trampantojo | Trompe l'oeil | Trompe loeil
+Frottage
+Dripping | Goteo
+Impasto | Empaste
+Veladura | Veladuras
+Pointillé
+Tinta sepia | Sepia

@@ -1,0 +1,66 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Elecciones nacionales 2023 (las que ganó Milei). Valen: la fórmula presidencial, los candidatos a gobernador bonaerense y a jefe de Gobierno porteño,
+# y TODOS los diputados y senadores nacionales que entraron por La Libertad Avanza o listas aliadas (Arriba Neuquén, Ahora Patria, Partido Renovador Federal, Republicanos Unidos).
+# Fuente: Diario Río Negro, 24/10/2023 (escrutinio provisorio). Los candidatos que no entraron al Congreso no están, salvo los de arriba.
+
+categoria: Argentina
+consigna: Nombrá a alguien que fue candidato de La Libertad Avanza (el partido de Milei) en las elecciones 2023
+activa: si
+apellidos: si
+
+[10]
+Javier Milei | Milei
+Victoria Villarruel | Villarruel
+Diana Mondino | Mondino
+Lilia Lemoine | Lemoine
+Ramiro Marra | Marra
+Carolina Píparo | Carolina Piparo | Píparo | Piparo
+Martín Menem | Martin Menem | Menem
+
+[30]
+Alberto Benegas Lynch | Bertie Benegas Lynch | Benegas Lynch
+Marcela Pagano | Pagano
+Francisco Oneto | Oneto
+Oscar Zago | Zago
+Romina Diez
+Bartolomé Abdala | Bartolome Abdala | Abdala
+Francisco Paoltroni | Paoltroni
+Juliana Santillán | Juliana Santillan | Carla Santillán Juárez Brahim | Santillán | Santillan
+Ricardo Bussi | Bussi
+Lourdes Arrieta | Arrieta
+
+[60]
+Gabriel Bornoroni | Bornoroni
+Nicolás Mayoraz | Nicolas Mayoraz | Mayoraz
+Rocío Bonacci | Rocio Bonacci | Bonacci
+Santiago Santurio | Santurio
+Ezequiel Atauche | Atauche
+Juan Carlos Pagotto | Pagotto
+Bruno Olivera | Bruno Olivera Lucero
+Nadia Márquez | Nadia Marquez
+María Celeste Ponce | Maria Celeste Ponce | Celeste Ponce
+María Emilia Orozco | Maria Emilia Orozco | Emilia Orozco
+Beltrán Benedit | Beltran Benedit | Benedit
+Mercedes Llano | María Mercedes Llano | Maria Mercedes Llano
+Facundo Correa Llano | Correa Llano
+Manuel Quintar | Quintar
+Lorena Villaverde | María Lorena Villaverde | Villaverde
+Pablo Ansaloni | Ansaloni
+
+[100]
+Vilma Bedia | Bedia
+Mariana Coria
+Ivanna Arrascaeta | Arrascaeta
+María Lorena Macyszyn | Maria Lorena Macyszyn | Lorena Macyszyn | Macyszyn
+Eduardo Falcone | Falcone
+María Cecilia Ibáñez | Maria Cecilia Ibañez | Cecilia Ibáñez | Cecilia Ibañez
+Julio Moreno Ovalle | Julio Moreno
+Claudio Almirón | Claudio Almiron | Lisandro Almirón
+Carlos García | Carlos Garcia
+César Treffinger | Cesar Treffinger | Treffinger
+Gerardo González | Gerardo Gonzalez
+José Asad Peluc | Jose Asad Peluc | Peluc
+Carlos D'Alessandro | Carlos González D'Alessandro | D'Alessandro | DAlessandro
+Jorge Pauli | Pauli

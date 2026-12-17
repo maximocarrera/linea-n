@@ -1,0 +1,69 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Museos de la Ciudad de Buenos Aires. Centros culturales (CCK, Recoleta, Usina del Arte) no cuentan.
+
+categoria: Arte
+consigna: Nombrá un museo de la Ciudad de Buenos Aires
+activa: si
+apellidos: no
+
+[10]
+MALBA | Museo de Arte Latinoamericano de Buenos Aires | Museo de Arte Latinoamericano
+Museo Nacional de Bellas Artes | Bellas Artes | MNBA | Museo de Bellas Artes
+Museo de Ciencias Naturales | Museo Argentino de Ciencias Naturales | Museo Bernardino Rivadavia | Ciencias Naturales
+Museo Evita | Evita
+Museo de Arte Moderno | MAMBA | Moderno | Museo Moderno
+Museo del Cabildo | Cabildo | Museo Histórico Nacional del Cabildo | Museo Historico Nacional del Cabildo
+Museo de la Pasión Boquense | Museo de la Pasion Boquense | Museo de Boca
+Museo River | Museo de River
+
+[30]
+Museo Histórico Nacional | Museo Historico Nacional
+Museo Casa Rosada | Museo del Bicentenario
+Colección Fortabat | Coleccion Fortabat | Museo Fortabat | Fortabat | Colección de Arte Amalia Lacroze de Fortabat
+Museo Xul Solar | Xul Solar
+Museo Quinquela Martín | Museo Quinquela Martin | Museo Benito Quinquela Martín | Quinquela
+Museo de Arte Decorativo | Museo Nacional de Arte Decorativo | Palacio Errázuriz | Palacio Errazuriz
+Museo Fernández Blanco | Museo Fernandez Blanco | Museo de Arte Hispanoamericano Isaac Fernández Blanco
+Museo Larreta | Museo de Arte Español Enrique Larreta | Museo de Arte Espanol Enrique Larreta
+Museo Sívori | Museo Sivori | Museo de Artes Plásticas Eduardo Sívori
+MACBA | Museo de Arte Contemporáneo de Buenos Aires | Museo de Arte Contemporaneo de Buenos Aires
+Museo Sitio de Memoria ESMA | ESMA | Ex ESMA
+Museo del Holocausto | Museo del Holocausto de Buenos Aires
+Museo de los Niños | Museo de los Ninos
+Museo Casa Carlos Gardel | Museo Gardel | Casa de Gardel
+Museo Malvinas | Museo Malvinas e Islas del Atlántico Sur
+Museo de la Inmigración | Museo de la Inmigracion | MUNTREF
+Fundación Proa | Fundacion Proa | Proa
+
+[60]
+Museo Mitre
+Museo Histórico Sarmiento | Museo Historico Sarmiento | Museo Sarmiento
+Museo de Arte Popular José Hernández | Museo José Hernández | Museo Jose Hernandez
+Museo de Arte Oriental | Museo Nacional de Arte Oriental
+Museo del Humor | MuHu
+Museo Etnográfico | Museo Etnografico | Museo Etnográfico Juan B. Ambrosetti
+Museo del Cine | Museo del Cine Pablo Ducrós Hicken
+Museo de la Ciudad
+Museo Participativo Minero | MUMIN
+Museo del Agua | Museo del Agua y de la Historia Sanitaria | Palacio de Aguas Corrientes
+Museo Penitenciario | Museo Penitenciario Antonio Ballvé
+Museo Ferroviario | Museo Nacional Ferroviario
+Museo de Calcos | Museo de Calcos Ernesto de la Cárcova | Museo de la Cárcova
+Museo Histórico Saavedra | Museo Historico Saavedra | Museo Saavedra
+Fragata Sarmiento | Museo Fragata Sarmiento
+Museo Casa de Ricardo Rojas | Casa de Ricardo Rojas
+Museo de Cera | Museo de Cera de La Boca
+
+[100]
+Museo del Traje | Museo Nacional de la Historia del Traje
+Museo Casa de Yrurtia | Casa Museo Yrurtia | Museo Yrurtia
+Museo del Grabado | Museo Nacional del Grabado
+Museo Argentino del Títere | Museo Argentino del Titere | Museo del Títere
+Museo Kosice | Museo Gyula Kosice
+Museo Mundial del Tango | Museo del Tango
+Museo de la Deuda Externa
+Museo Numismático | Museo Numismatico | Museo Numismático del Banco Central
+Museo de la Policía Federal | Museo de la Policia Federal | Museo Policial
+Corbeta Uruguay | Museo Corbeta Uruguay

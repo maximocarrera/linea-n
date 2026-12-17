@@ -1,0 +1,80 @@
+# Artistas que grabaron una canción con TINI (Martina Stoessel), como invitados de ella
+# o con ella invitada: featurings, remixes y versiones en vivo publicadas, de 2016 a 2026.
+# Lista pasada por el dueño (dic. 2026).
+
+categoria: Música
+consigna: Nombrá un artista que haya grabado una canción con TINI
+activa: si
+apellidos: si
+imagen: https://commons.wikimedia.org/wiki/File:TINI_2021_01.png
+
+[10]
+Sebastián Yatra | Yatra
+Karol G
+María Becerra
+Emilia | Emilia Mernes
+Nicki Nicole
+Duki
+L-Gante | L Gante | Elian Valenzuela
+Becky G
+Coldplay
+
+[30]
+Tiago PZK | Tiago
+La Joaqui
+Khea
+Manuel Turizo
+Alejandro Sanz
+David Bisbal
+Christina Aguilera
+Ca7riel y Paco Amoroso | Ca7riel | Catriel | Paco Amoroso | Ca7riel & Paco Amoroso
+Miranda! | Miranda
+Ricky Martin
+Lola Índigo | Lola Indigo
+Christian Nodal | Nodal
+Ozuna
+Anitta
+Jorge Blanco
+Cacho Castaña
+Mau y Ricky | Mau & Ricky
+Nacho
+Greeicy
+Reik
+Aitana
+Milo J
+Ulises Bueno
+Los Ángeles Azules | Angeles Azules
+Belinda
+Morat
+
+[60]
+Cali y El Dandee | Cali & El Dandee
+Lalo Ebratt
+Ovy on the Drums | Ovy
+R3hab | Rehab
+John C
+Beéle | Beele
+Steve Aoki
+Big One
+Danny Ocean
+Álvaro Soler | Alvaro Soler
+Flo Rida
+Ana Guerra
+Jessie J
+Jhay Cortez | Jay Cortez
+Elena Rose
+The Vamps | Vamps
+MYA
+Burna Boy
+
+[100]
+Odino Faccia
+MAX
+Daneon
+Jonas Blue
+Chelcee Grimes
+Alesso
+Little Simz
+Elyanna
+JP Saxe
+BM

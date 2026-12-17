@@ -1,0 +1,43 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Lista de 26 de Marcelo Bielsa (31/05/2026). Sin Luis Suárez ni Nahitan Nández.
+
+categoria: Fútbol
+consigna: Nombrá un jugador de la lista de convocados de Uruguay al Mundial 2026
+activa: si
+apellidos: si
+
+[10]
+Federico Valverde | Fede Valverde | Valverde
+Darwin Núñez | Darwin Nunez | Darwin
+Ronald Araujo | Araujo
+José María Giménez | Jose Maria Gimenez | Josema Giménez | Giménez
+Fernando Muslera | Muslera
+Rodrigo Bentancur | Bentancur
+Manuel Ugarte | Ugarte
+
+[30]
+Giorgian De Arrascaeta | De Arrascaeta | Arrascaeta
+Nicolás De La Cruz | Nicolas De La Cruz | De La Cruz
+Facundo Pellistri | Pellistri
+Mathías Olivera | Mathias Olivera | Olivera
+Sergio Rochet | Rochet
+Maximiliano Araújo | Maxi Araújo | Maxi Araujo
+Matías Viña | Matias Viña | Viña
+Sebastián Cáceres | Sebastian Caceres | Cáceres
+
+[60]
+Guillermo Varela | Varela
+Joaquín Piquerez | Joaquin Piquerez | Piquerez
+Santiago Bueno | Bueno
+Rodrigo Zalazar | Zalazar
+Emiliano Martínez | Emiliano Martinez
+Brian Rodríguez | Brian Rodriguez
+Agustín Canobbio | Agustin Canobbio | Canobbio
+Rodrigo Aguirre | Aguirre
+
+[100]
+Santiago Mele | Mele
+Juan Manuel Sanabria | Sanabria
+Federico Viñas | Viñas

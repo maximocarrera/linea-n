@@ -1,0 +1,110 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Personajes de la saga de la Tierra Media: El Señor de los Anillos y El Hobbit (libros y películas). Nombre en español o en inglés.
+
+categoria: Cine
+consigna: Nombrá un personaje de El Señor de los Anillos o El Hobbit
+activa: si
+apellidos: no
+
+[10]
+Frodo | Frodo Bolsón | Frodo Bolson | Frodo Baggins
+Gandalf | Gandalf el Gris | Gandalf el Blanco | Mithrandir
+Aragorn | Trancos | Strider | Elessar
+Legolas
+Gimli
+Sam | Samsagaz Gamyi | Samwise Gamgee | Samsagaz
+Gollum | Sméagol | Smeagol
+Sauron
+Saruman
+Bilbo | Bilbo Bolsón | Bilbo Bolson | Bilbo Baggins
+Merry | Meriadoc Brandigamo | Meriadoc Brandybuck
+Pippin | Peregrin Tuk | Peregrin Took
+Boromir
+Arwen
+Galadriel
+Elrond
+
+[30]
+Faramir
+Éowyn | Eowyn
+Théoden | Theoden
+Éomer | Eomer
+Gríma Lengua de Serpiente | Grima | Lengua de Serpiente | Wormtongue
+Bárbol | Barbol | Treebeard
+Denethor
+Rey Brujo de Angmar | Rey Brujo | Witch-king | Señor de los Nazgûl
+Thorin | Thorin Escudo de Roble | Thorin Oakenshield
+Smaug
+Radagast
+Ella-Laraña | Ella Laraña | Shelob
+Balrog | Balrog de Morgoth | Durin's Bane
+Thranduil
+Tauriel
+Bardo | Bard | Bardo el Arquero
+Azog | Azog el Profanador
+Isildur
+Lurtz
+Tom Bombadil | Bombadil
+Celeborn
+Haldir
+Kili | Kíli
+Fili | Fíli
+Balin
+Rosita Coto | Rosie Coto | Rosie Cotton
+
+[60]
+Dwalin
+Bofur
+Bombur
+Bifur
+Óin | Oin
+Glóin | Gloin
+Dori
+Nori
+Ori
+Beorn
+Bolgo | Bolg
+Elendil
+Gothmog
+Shagrat
+Gorbag
+Uglúk | Ugluk
+Grishnákh | Grishnakh
+Sombragrís | Sombragris | Shadowfax
+Gwaihir
+Déagol | Deagol
+Lobelia Sacovilla-Bolsón | Lobelia | Lobelia Sackville-Baggins
+Cebadilla Mantecona | Barliman Butterbur | Mantecona
+Rey de los Muertos | King of the Dead
+Háma | Hama
+Gamelin | Gamling
+Thrór | Thror
+Thráin | Thrain
+Alfrid
+Gran Trasgo | Great Goblin | Rey Trasgo
+Glorfindel
+Bill el Poni | Bill | Bill the Pony
+
+[100]
+Morgoth | Melkor
+Celebrimbor
+Gil-galad | Gil galad
+Círdan | Cirdan
+Baya de Oro | Goldberry
+Granjero Maggot | Farmer Maggot | Maggot
+Bill Helechal | Bill Ferny
+Elladan
+Elrohir
+Imrahil
+Beregond
+Erkenbrand
+Ioreth
+Fredegar Bolger | Gordo Bolger
+Snaga
+Mauhúr | Mauhur
+Ted Arenas | Ted Sandyman
+Gamgee el Tío | Hamfast Gamyi | El Tío
+Bert, Tom y William | Bert | Tom | William | Trolls de piedra
+Maestro de la Ciudad del Lago | Master of Lake-town

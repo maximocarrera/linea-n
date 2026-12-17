@@ -1,0 +1,53 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Marcas de fernet que se venden o se vendieron en Argentina, incluidas las artesanales.
+
+categoria: Comida
+consigna: Nombrá una marca de fernet
+activa: si
+apellidos: no
+
+[10]
+Fernet Branca | Branca
+Fernet 1882 | 1882
+Capri
+
+[30]
+Brancamenta
+Buhero Negro
+Vittone
+Cinzano
+Ramazzotti
+Lusera
+
+[60]
+Imperio
+Ottone
+777
+Mastrolorenzo
+Veneto
+Pini
+Bari
+Fernet Beney | Beney
+Martini
+Gancia
+Carpano
+Stock
+
+[100]
+Nero 53
+Los Horneros
+Cestari
+Chihuancu
+Baraldo
+Allignani
+León | Leon
+La Malala
+La Alegre Rebeldía | La Alegre Rebeldia
+Intramundos
+Fernet-Vallet | Fernet Vallet | Vallet
+Cusenier
+Porta
+Mariposa
+Della Casa

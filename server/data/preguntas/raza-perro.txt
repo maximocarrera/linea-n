@@ -58,7 +58,7 @@ Cane Corso
 Vizsla | Braco húngaro
 Basenji
 Lhasa Apso
-Pekinés | Pekines
+Pekinés | Pekines | Pequines 
 Pointer | Pointer inglés
 Afgano | Lebrel afgano
 Komondor

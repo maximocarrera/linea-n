@@ -28,7 +28,7 @@ Vauquita
 Punta Ballena
 Entre Dos
 Balcarce
-
+Rasta 
 [50] 
 Havanna Playa Grande
 Havanna Playa Bristol
@@ -76,3 +76,4 @@ Hermenia
 Pescado Raul
 Giga 
 Tim Payne
+Las Colonias

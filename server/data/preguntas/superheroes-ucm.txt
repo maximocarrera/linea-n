@@ -1,0 +1,146 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Superhéroes (y antihéroes del lado de los buenos) que aparecieron en el Universo Cinematográfico de Marvel: películas y series de Disney+ / Marvel Studios.
+
+categoria: Cine
+consigna: Nombrá un superhéroe del Universo Cinematográfico de Marvel (UCM)
+activa: si
+apellidos: no
+
+[10]
+Iron Man | Tony Stark | Hombre de Hierro
+Capitán América | Capitan America | Steve Rogers | Captain America
+Thor
+Hulk | Bruce Banner
+Viuda Negra | Black Widow | Natasha Romanoff | Natasha Romanov
+Ojo de Halcón | Ojo de Halcon | Hawkeye | Clint Barton
+Spider-Man | Spiderman | Hombre Araña | Hombre Arana | Peter Parker
+Black Panther | Pantera Negra | T'Challa | TChalla
+Doctor Strange | Doctor Extraño | Doctor Extrano | Stephen Strange
+Capitana Marvel | Captain Marvel | Carol Danvers
+Ant-Man | Antman | Hombre Hormiga | Scott Lang
+Star-Lord | Star Lord | Peter Quill
+Groot
+Rocket | Rocket Raccoon
+Gamora
+Drax
+Loki
+Scarlet Witch | Bruja Escarlata | Wanda Maximoff | Wanda
+Visión | Vision
+Deadpool | Wade Wilson
+Wolverine | Logan
+
+[30]
+Falcon | Halcón | Halcon | Sam Wilson
+Soldado del Invierno | Winter Soldier | Bucky Barnes | Bucky
+Máquina de Guerra | Maquina de Guerra | War Machine | Rhodey | James Rhodes
+Avispa | Wasp | Hope van Dyne
+Mantis
+Nebula
+Shang-Chi | Shang Chi
+Okoye
+Shuri
+Valquiria | Valkyrie
+Quicksilver | Pietro Maximoff
+Nick Fury
+Wong
+Ms. Marvel | Ms Marvel | Kamala Khan
+Moon Knight | Caballero Luna | Marc Spector
+She-Hulk | She Hulk | Jennifer Walters
+Kate Bishop
+Yelena Belova | Yelena
+Sersi
+Ikaris
+Thena
+Kingo
+Gilgamesh
+Druig
+Makkari
+Ajak
+Phastos
+Sprite
+Kraglin
+Yondu
+Agente Carter | Peggy Carter
+Echo | Maya Lopez
+Daredevil | Matt Murdock
+Mighty Thor | Jane Foster
+
+[60]
+Cassie Lang | Stature
+John Walker | U.S. Agent | US Agent
+Ghost | Fantasma | Ava Starr
+Guardián Rojo | Guardian Rojo | Red Guardian | Alexei Shostakovich
+Monica Rambeau | Photon
+Hank Pym
+Janet van Dyne
+Namor
+Ironheart | Riri Williams
+Korg
+Miek
+Cosmo
+Adam Warlock
+Mar-Vell | Mar Vell
+Heimdall
+Sif
+Los Tres Guerreros | Fandral | Volstagg | Hogun
+Karnak
+Medusa
+Rayo Negro | Black Bolt
+Gorgon
+Crystal
+Lockjaw
+Isaiah Bradley
+Joaquín Torres | Joaquin Torres
+Agatha Harkness | Agatha
+Billy Maximoff | Wiccan
+Tommy Maximoff | Speed
+Sylvie
+Hombre Lobo | Werewolf by Night | Jack Russell
+Elsa Bloodstone
+Man-Thing | Ted
+Blade
+Scarlet Scarab | Escarabajo Escarlata | Layla El-Faouly
+Kid Loki
+Bob | Sentry | Centinela | Robert Reynolds
+Mister Fantástico | Mister Fantastico | Reed Richards
+Mujer Invisible | Invisible Woman | Sue Storm
+Antorcha Humana | Human Torch | Johnny Storm
+La Mole | The Thing | Ben Grimm
+Silver Surfer | Estela Plateada | Shalla-Bal
+Punisher | Frank Castle
+Luke Cage
+Jessica Jones
+Iron Fist | Puño de Hierro | Danny Rand
+Wonder Man | Simon Williams
+
+[100]
+Mr. Immortal | Mister Immortal
+Pájaro Burlón | Pajaro Burlon | Mockingbird | Bobbi Morse
+Quake | Daisy Johnson
+Phil Coulson | Coulson
+Ronin
+Dum Dum Dugan
+Gabe Jones
+Union Jack
+Jim Morita
+Dane Whitman | Caballero Negro | Black Knight
+Pip el Troll | Pip
+Hércules | Hercules
+Love | Amor
+Ayo
+Aneka
+M'Baku | MBaku
+Nakia
+Throg | Rana Thor
+Agente 13 | Sharon Carter
+Maria Hill
+Captain Carter | Capitana Carter
+Moira MacTaggert
+Visión Blanca | Vision Blanca | White Vision
+Dogpool
+Lady Deadpool
+Elektra
+X-23 | Laura Kinney
+Gambito | Gambit

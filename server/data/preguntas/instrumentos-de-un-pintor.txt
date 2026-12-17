@@ -1,0 +1,63 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Herramientas y objetos que usa un pintor artístico en el taller (no un pintor de paredes). Las pinturas en sí están en materiales-tecnicas-dibujo.txt.
+
+categoria: Arte
+consigna: Nombrá algo que usa un pintor para pintar un cuadro
+activa: si
+apellidos: no
+
+[10]
+Pincel | Pinceles
+Paleta
+Caballete
+Lienzo | Tela
+Pintura | Pinturas
+Espátula | Espatula
+
+[30]
+Bastidor
+Trapo | Trapos
+Vaso con agua | Vaso de agua | Frasco con agua | Frasco
+Delantal | Guardapolvo
+Esponja
+Lápiz | Lapiz
+Goma | Goma de borrar
+Godete | Godetes
+Pomo | Pomos | Tubo de pintura | Pomo de pintura
+Papel | Hoja
+Aguarrás | Aguarras
+Banco | Banqueta | Taburete
+Bocetero | Cuaderno de bocetos | Croquera | Sketchbook
+
+[60]
+Aceite de linaza
+Trementina
+Barniz
+Gesso | Imprimación | Imprimacion
+Cinta de papel | Cinta de enmascarar | Cinta
+Paleta de mezclas
+Rodillo
+Regla
+Tablero
+Brocha
+Atril
+Modelo
+Lámpara | Lampara | Luz
+Disolvente | Diluyente | Solvente
+Pulverizador | Rociador
+
+[100]
+Tiento | Apoyamanos | Bastón de pintor | Baston de pintor
+Moleta
+Cuentagotas
+Fijador | Spray fijador
+Cartón entelado | Carton entelado
+Papel de acuarela | Papel acuarela
+Visor | Visor de encuadre
+Esfumino | Difumino
+Limpiapinceles | Limpia pinceles
+Tela de lino | Lino
+Grapadora de tapicero | Engrampadora
+Mesa de luz

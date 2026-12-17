@@ -1,0 +1,31 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Capitales de los 14 países soberanos de Oceanía. Nauru no tiene capital oficial: se acepta Yaren, la sede del gobierno. Sídney no es capital.
+
+categoria: Mundo
+consigna: Nombrá una capital de un país de Oceanía
+activa: si
+apellidos: no
+
+[10]
+Canberra
+Wellington
+
+[30]
+Suva
+Port Moresby | Puerto Moresby
+
+[60]
+Apia
+Port Vila | Puerto Vila
+Honiara
+Nukualofa | Nuku'alofa
+
+[100]
+Tarawa | Tarawa Sur
+Palikir
+Majuro
+Ngerulmud
+Funafuti
+Yaren

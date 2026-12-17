@@ -1,0 +1,67 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Marcas (de ropa, lujo, comida, entretenimiento) que sacaron productos en colaboración con Nike, Jordan o Nike SB.
+# Las marcas de famosos valen por la marca o por el famoso (Cactus Jack | Travis Scott). No valen los equipos ni selecciones que Nike viste.
+
+categoria: Ropa
+consigna: Nombrá una marca que haya hecho una colaboración con Nike
+activa: si
+apellidos: no
+
+[10]
+Off-White | Off White | Virgil Abloh
+Supreme
+Travis Scott | Cactus Jack
+Louis Vuitton | LV
+Dior
+Tiffany & Co. | Tiffany | Tiffany and Co
+Stüssy | Stussy
+NOCTA | Nocta | Drake
+Skims | NikeSkims | Kim Kardashian
+
+[30]
+Sacai
+Comme des Garçons | Comme des Garcons | CDG
+Fear of God
+Jacquemus
+Ambush
+Kith
+Union | Union LA
+Fragment | Fragment Design | Hiroshi Fujiwara
+Apple
+Ben & Jerry's | Ben and Jerry's | Ben & Jerrys
+Stranger Things
+Space Jam
+Billie Eilish
+Corteiz
+A Ma Maniére | A Ma Maniere
+Levi's | Levis
+
+[60]
+Undercover | Gyakusou
+Acronym
+Patta
+Concepts
+Atmos
+Clot
+Peaceminusone | G-Dragon
+Martine Rose
+1017 Alyx 9SM | Alyx | Matthew Williams | MMW
+Undefeated
+Social Status
+Grateful Dead
+Parra | Piet Parra
+Momofuku
+Kaws
+Tom Sachs
+Carhartt | Carhartt WIP
+Lego
+Hello Kitty
+
+[100]
+Readymade
+Diamond Supply Co | Diamond Supply
+Trophy Room
+Bephies Beauty Supply
+Kim Jones

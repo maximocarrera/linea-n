@@ -1,0 +1,31 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Los 14 estados soberanos de Oceanía (sin territorios dependientes como Nueva Caledonia, Hawái o Guam).
+
+categoria: Mundo
+consigna: Nombrá un país de Oceanía
+activa: si
+apellidos: no
+
+[10]
+Australia
+Nueva Zelanda | Nueva Zelandia
+
+[30]
+Fiyi | Fiji
+Papúa Nueva Guinea | Papua Nueva Guinea
+Samoa
+
+[60]
+Islas Salomón | Islas Salomon | Salomón
+Vanuatu
+Tonga
+Islas Marshall | Marshall
+
+[100]
+Kiribati
+Micronesia | Estados Federados de Micronesia
+Palaos | Palau
+Tuvalu
+Nauru

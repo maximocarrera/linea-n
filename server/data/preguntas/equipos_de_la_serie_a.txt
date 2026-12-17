@@ -1,4 +1,4 @@
-categoria: Futbol
+categoria: Fútbol
 consigna: Nombrá equipos de la Serie A de Italia
 activa: sí
 apellidos: no

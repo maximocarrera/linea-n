@@ -1,4 +1,4 @@
-categoria: Belleza y Cuidado personal
+categoria: Belleza y Cuidado Personal
 consigna: Nombrá productos o artículos de maquillaje
 activa: si
 apellidos: no

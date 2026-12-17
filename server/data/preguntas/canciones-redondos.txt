@@ -1,4 +1,5 @@
 # Canciones de Patricio Rey y sus Redonditos de Ricota (1985-2000, discos de estudio y Lobo suelto/Cordero atado).
+# En [100] también van temas inéditos, de antes de Gulp! o que solo tocaron en vivo.
 # No valen las canciones del Indio Solari solista ni de Skay.
 
 categoria: Música
@@ -18,6 +19,7 @@ Esa estrella era mi lujo
 Héroe del whisky | Heroe del whisky
 Mariposa Pontiac
 La bestia pop
+Fuegos de octubre
 
 [30]
 Nuestro amo juega al esclavo
@@ -25,7 +27,7 @@ Divina TV Führer | Divina TV Fuhrer
 Del cielito
 Tarea fina
 El pibe de los astilleros
-Motorpsico
+Motorpsico | Motor psico
 Rock del país | Rock del pais
 Criminal mambo
 Unos pocos peligros sensatos
@@ -41,13 +43,17 @@ Queso ruso
 Caña seca y un membrillo | Caña seca
 Todo preso es político | Todo preso es politico
 Preso en mi ciudad
-Pabellón séptimo | Pabellon septimo | Relato de Horacio
 Masacre en el puticlub
 Barbazul versus el amor letal | Barbazul
 Rock para el negro Atila
+Ya nadie va a escuchar tu remera
+Luzbelito y las sirenas | Luzbelito
+Yo caníbal | Yo canibal
+Te voy a atornillar
+Lavi-rap | Lavi rap | Lave-rap
 
 [60]
-Fanfarria del cabre-ado | Fanfarria del cabreado
+Fanfarria del cabre-ado | Fanfarria del cabreado | Fanfarria del cabrío | Fanfarria del cabrio
 Ropa sucia
 El infierno está encantador esta noche | El infierno esta encantador esta noche
 Rock para los dientes
@@ -67,8 +73,98 @@ Nueva Roma
 La parabellum del buen psicópata | La parabellum del buen psicopata
 Fusilados por la Cruz Roja
 Alien Duce
+Etiqueta negra
+Noticias de ayer
+Pogo
+Ladrón de mi cerebro | Ladron de mi cerebro
+Pool, Averna y Papusa | Pool Averna y Papusa
+Gran Lady
+Drogocop
+Nene nena
+Rato molhado
+Una piba con la remera de Greenpeace
+Shopping disco-zen | Shoping disco-zen | Shopping disco zen
+Sorpresa de Shangai
+Pierre el vitricida
+La hija del fletero
+Las increíbles andanzas del capitán Buscapina en Cybersiberia | Las increibles andanzas del capitan Buscapina en Cybersiberia | Capitán Buscapina
+Buenas noticias
+Cruz diablo! | Cruz diablo
+Perdiendo el tiempo
+Blues de la artillería | Blues de la artilleria
+Morta punto com | Morta.com
+Murga purga
+¡Lobo ¿estás?! | Lobo estás | Lobo estas
 
 [100]
-Murga de la virgencita
+Murga de la virgencita | La murga de la virgencita
 Scaramanzia
 Vino mareado
+Bajo las palmeras
+Blues del gallo malo
+Botija rapado
+Canción para naufragios | Cancion para naufragios
+Capricho magyar
+Contritos nos postramos
+Crazy jazz
+Crisis punk
+Cuá cuá amén | Cua cua amen
+De estos polvos futuros lodos
+Dr. Saturno | Doctor Saturno
+¡Es hora de levantarse, querido! | Es hora de levantarse querido
+El árbol del gran bonete | El arbol del gran bonete
+El bazar de Wakeman y Fripp
+El blues del noticiero
+El gordo tramposo
+El hidromedusa
+El lobo caído | El lobo caido
+El regreso de Mao
+El super sport
+El templo de Momo
+Ella baila con todos
+Espejismo
+Espiroqueta
+Estamos fritos, delitos | Estamos fritos delitos
+Estás frito, angelito | Estas frito angelito
+Esto es to-to-todo amigos! | Esto es todo amigos
+Estopa, dulce estopa | Estopa dulce estopa
+Hércules mío | Hercules mio
+Honolulu
+Imperialismo espacial
+Invocación | Invocacion
+Kazatchok
+La dicha no es una cosa alegre
+La pequeña novia del carioca | La pequena novia del carioca
+Las mañanitas del Rey David | Las mananitas del Rey David
+Mi genio amor
+Mi mamá alemana | Mi mama alemana
+Monona blues | Monona blues (merca para vender)
+Noche en Bahía | Noche en Bahia
+Nuotatori professionisti
+¡Oh mami! | Oh mami
+Omar Emir
+Orgasmos telepáticos | Orgasmos telepaticos
+¡Por fin! ¡Por fin! | Por fin por fin
+Patricio Super Show
+Pensando como una acelga
+Perra dinamita
+Petit Suisse
+Pianito
+Pura suerte
+Quema el celo
+Reina Momo | La tomatita
+Rock 18
+Rock de las abejas
+Rock yugular
+Rodando
+Roto y mal parado
+Roxana Porchelana
+San Telmo
+Soga de Caín | Soga de Cain
+Solita, déjala solita | Solita dejala solita
+Soy un perdido eléctrico | Soy un perdido electrico
+Susanita
+Sushi
+Tómalo de mi espera | Tomalo de mi espera
+Un Pac-man en el Savoy | Un Pacman en el Savoy
+Un tal Brigitte Bardot

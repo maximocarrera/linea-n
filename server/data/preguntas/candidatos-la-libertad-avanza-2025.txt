@@ -1,0 +1,46 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Legislativas nacionales del 26/10/2025 (las que ganó LLA), SOLO Provincia y Ciudad de Buenos Aires.
+# Valen los 17 diputados electos por Provincia (incluye los de origen PRO de la alianza), los 7 diputados y 2 senadores electos por Ciudad,
+# y Espert, que encabezaba la lista bonaerense hasta que se bajó en octubre. Fuente: Chequeado (27/10/2025) y Wikipedia.
+
+categoria: Argentina
+consigna: Nombrá a alguien que fue candidato de La Libertad Avanza en Buenos Aires (Provincia o Ciudad) en las elecciones legislativas 2025
+activa: si
+apellidos: si
+
+[10]
+Patricia Bullrich | Bullrich
+Diego Santilli | Santilli | Colo Santilli
+Karen Reichardt | Reichardt | Karina Celia Vázquez
+José Luis Espert | Jose Luis Espert | Espert
+
+[30]
+Alejandro Fargosi | Fargosi
+Alejandro Finocchiaro | Finocchiaro
+Sebastián Pareja | Sebastian Pareja | Pareja
+Fernando De Andreis | De Andreis
+Agustín Monteverde | Agustin Monteverde | Monteverde
+
+[60]
+Sabrina Ajmechet | Ajmechet
+Sergio Figliuolo | Tronco Figliuolo | Figliuolo | Tronco
+Patricia Holzman | Holzman
+Nicolás Emma | Nicolas Emma
+Gladys Humenuk | Humenuk
+Alejandro Carrancio | Carrancio
+Hernán Urien | Hernan Urien | Urien
+
+[100]
+Antonela Giampieri | Giampieri
+Andrés Leone | Andres Leone | Leone
+Johanna Longo | Johanna Sabrina Longo
+Miriam Niveyro | Miriam del Carmen Niveyro | Niveyro
+Giselle Castelnuovo | Castelnuovo
+Álvaro García | Alvaro Garcia
+María Florencia De Sensi | Maria Florencia De Sensi | Florencia De Sensi | De Sensi
+Joaquín Ojeda | Joaquin Ojeda | Joaquín Patricio Ojeda
+María Luisa González Estevarena | Maria Luisa Gonzalez Estevarena | González Estevarena | Gonzalez Estevarena
+Andrea Vera
+Javier Sánchez Wrba | Javier Sanchez Wrba | Sánchez Wrba | Sanchez Wrba

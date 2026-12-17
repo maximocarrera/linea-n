@@ -1,0 +1,136 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Personajes de la serie Game of Thrones (2011-2019). No valen los de House of the Dragon. Los dragones y lobos huargo también valen.
+
+categoria: Televisión
+consigna: Nombrá un personaje de la serie Game of Thrones
+activa: si
+apellidos: no
+
+[10]
+Jon Snow | Jon Nieve | Jon | Aegon Targaryen
+Daenerys Targaryen | Daenerys | Khaleesi | Dany | Madre de Dragones
+Tyrion Lannister | Tyrion | El Gnomo
+Cersei Lannister | Cersei
+Jaime Lannister | Jaime | Matarreyes | Kingslayer
+Arya Stark | Arya
+Sansa Stark | Sansa
+Ned Stark | Eddard Stark | Ned
+Joffrey Baratheon | Joffrey
+Bran Stark | Bran | Brandon Stark | Cuervo de Tres Ojos
+Robb Stark | Robb
+Khal Drogo | Drogo
+El Perro | Perro | The Hound | Sandor Clegane
+La Montaña | Montaña | The Mountain | Gregor Clegane
+Rey de la Noche | Night King
+Tywin Lannister | Tywin
+
+[30]
+Meñique | Menique | Littlefinger | Petyr Baelish
+Varys | Lord Varys | La Araña
+Brienne de Tarth | Brienne | Brienne of Tarth
+Samwell Tarly | Sam Tarly | Samwell
+Theon Greyjoy | Theon | Hediondo | Reek
+Ramsay Bolton | Ramsay | Ramsay Nieve
+Stannis Baratheon | Stannis
+Robert Baratheon | Robert | Rey Robert
+Melisandre | La Mujer Roja | Mujer Roja
+Davos Seaworth | Davos | Caballero de la Cebolla
+Jorah Mormont | Jorah | Ser Jorah
+Ygritte
+Tormund | Tormund Matagigantes
+Hodor
+Margaery Tyrell | Margaery
+Olenna Tyrell | Olenna | Reina de Espinas
+Oberyn Martell | Oberyn | La Víbora Roja | La Vibora Roja
+Gendry
+Missandei
+Gusano Gris | Grey Worm
+Catelyn Stark | Catelyn
+Bronn
+Daario Naharis | Daario
+Gorrión Supremo | Gorrion Supremo | High Sparrow
+Viserys Targaryen | Viserys
+Euron Greyjoy | Euron
+Yara Greyjoy | Yara | Asha
+Lyanna Mormont
+Shae
+Podrick Payne | Podrick | Pod
+Jaqen H'ghar | Jaqen Hghar | Jaqen
+Rickon Stark | Rickon
+Tommen Baratheon | Tommen
+Myrcella Baratheon | Myrcella
+Drogon
+
+[60]
+Rhaegal
+Viserion
+Fantasma | Ghost
+Nymeria
+Roose Bolton | Roose
+Walder Frey | Walder
+Benjen Stark | Benjen | Tío Benjen
+Osha
+Jojen Reed | Jojen
+Meera Reed | Meera
+Mance Rayder | Mance
+Barristan Selmy | Ser Barristan
+Alliser Thorne | Ser Alliser
+Qyburn
+Gilly
+Ellaria Sand | Ellaria
+Lancel Lannister | Lancel
+Loras Tyrell | Loras
+Renly Baratheon | Renly
+Shireen Baratheon | Shireen
+Selyse Baratheon | Selyse
+Thoros de Myr | Thoros
+Beric Dondarrion | Beric
+Pastel Caliente | Hot Pie
+Lysa Arryn | Lysa
+Robin Arryn | Robin
+Edmure Tully | Edmure
+Pez Negro | Brynden Tully | Blackfish
+Talisa
+Kevan Lannister | Kevan
+Septa Unella | Unella
+Doran Martell | Doran
+Maestre Aemon | Aemon
+Maestre Luwin | Luwin
+Olly
+Ilyn Payne | Ser Ilyn
+Janos Slynt | Janos
+Craster
+Vieja Tata | Old Nan
+Syrio Forel | Syrio
+Hizdahr zo Loraq | Hizdahr
+Dama | Lady
+
+[100]
+Mirri Maz Duur
+Xaro Xhoan Daxos | Xaro
+Pyat Pree
+Kraznys mo Nakloz | Kraznys
+Yoren
+Edd el Penas | Edd | Dolorous Edd | Eddison Tollett
+Grenn
+Pyp
+Locke
+Polliver
+Ros
+Orell
+Qhorin Mediamano | Qhorin Halfhand | Qhorin
+Tycho Nestoris
+Meryn Trant | Ser Meryn
+Dontos Hollard | Ser Dontos
+La Niña Abandonada | La Abandonada | The Waif
+Lady Crane
+Obara Sand
+Nymeria Sand
+Tyene Sand
+Rast
+Hijos del Bosque | Children of the Forest
+Shaggydog | Peludo
+Verano | Summer
+Viento Gris | Grey Wind

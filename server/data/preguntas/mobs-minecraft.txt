@@ -1,0 +1,104 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Animales, criaturas y enemigos (mobs) de Minecraft, en español y en inglés. OJO: sumar los mobs que agreguen en las actualizaciones nuevas.
+
+categoria: Videojuegos
+consigna: Nombrá un animal o enemigo de Minecraft
+activa: si
+apellidos: no
+
+[10]
+Creeper
+Zombi | Zombie
+Esqueleto | Skeleton
+Enderman
+Araña | Spider | Arana
+Cerdo | Pig | Chancho
+Vaca | Cow
+Oveja | Sheep
+Gallina | Chicken | Pollo
+Aldeano | Villager
+Lobo | Wolf | Perro
+Dragón del End | Ender Dragon | Dragon del End | Dragón
+Wither
+Warden
+Slime
+Ghast
+Bruja | Witch
+Caballo | Horse
+Gato | Cat
+Gólem de hierro | Golem de hierro | Iron Golem
+
+[30]
+Blaze
+Piglin
+Piglin zombificado | Zombified Piglin | Zombie Pigman | Hombre cerdo zombi
+Ahogado | Drowned
+Phantom
+Esqueleto wither | Wither Skeleton
+Guardián | Guardian | Guardian
+Saqueador | Pillager
+Evocador | Evoker
+Vindicador | Vindicator
+Devastador | Ravager
+Shulker
+Cubo de magma | Magma Cube
+Hoglin
+Zorro | Fox
+Panda
+Abeja | Bee
+Oso polar | Polar Bear
+Delfín | Delfin | Dolphin
+Tortuga | Turtle
+Loro | Parrot
+Llama
+Burro | Donkey
+Conejo | Rabbit
+Ajolote | Axolotl
+Calamar | Squid
+Murciélago | Murcielago | Bat
+Rana | Frog
+Cabra | Goat
+Champiñaca | Champinaca | Mooshroom | Vaca champiñón
+Gólem de nieve | Golem de nieve | Snow Golem | Muñeco de nieve
+Ocelote | Ocelot
+Aldeano zombi | Zombie Villager
+Araña de cueva | Arana de cueva | Cave Spider
+Lepisma | Silverfish
+Endermite
+Comerciante errante | Wandering Trader
+
+[60]
+Husk | Zombi del desierto
+Stray | Esqueleto glacial
+Vex
+Zoglin
+Piglin bruto | Piglin Brute
+Guardián anciano | Guardian anciano | Elder Guardian
+Breeze
+Creaking
+Bogged | Esqueleto pantanoso
+Allay
+Sniffer | Husmeador
+Camello | Camel
+Armadillo
+Strider
+Mula | Mule
+Bacalao | Cod
+Salmón | Salmon
+Pez globo | Pufferfish
+Pez tropical | Tropical Fish
+Calamar brillante | Glow Squid
+Renacuajo | Tadpole
+Llama de comerciante | Trader Llama
+Happy Ghast | Ghast feliz
+Gólem de cobre | Golem de cobre | Copper Golem
+Caballo esqueleto | Skeleton Horse
+Caballo zombi | Zombie Horse
+
+[100]
+Ilusionista | Illusioner
+Gigante | Giant
+Jinete araña | Spider Jockey
+Pollo jockey | Chicken Jockey

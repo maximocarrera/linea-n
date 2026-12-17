@@ -1,0 +1,37 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Candidatos y precandidatos a PRESIDENTE en 2023 (PASO de agosto, generales de octubre y balotaje). No valen los candidatos a vice.
+# Fuentes: Chequeado (27/06/2023) y Diario Río Negro (11/08/2023). Demos definía entre Bárbaro y Etchepare en interna: valen los dos.
+
+categoria: Argentina
+consigna: Nombrá a alguien que se postuló a presidente en las elecciones 2023 (PASO incluidas)
+activa: si
+apellidos: si
+
+[10]
+Javier Milei | Milei
+Sergio Massa | Massa
+Patricia Bullrich | Bullrich
+Horacio Rodríguez Larreta | Horacio Rodriguez Larreta | Rodríguez Larreta | Larreta
+Juan Schiaretti | Schiaretti
+Myriam Bregman | Bregman
+
+[30]
+Juan Grabois | Grabois
+Gabriel Solano | Solano
+Guillermo Moreno | Moreno
+
+[60]
+Manuela Castañeira | Castañeira | Castaneira
+Raúl Castells | Raul Castells | Castells
+Santiago Cúneo | Santiago Cuneo | Cúneo | Cuneo
+Marcelo Ramal | Ramal
+César Biondini | Cesar Biondini | Biondini
+
+[100]
+Jesús Escobar | Jesus Escobar
+Mempo Giardinelli | Giardinelli
+Julio Bárbaro | Julio Barbaro | Bárbaro | Barbaro
+Nazareno Etchepare | Etchepare
+Pablo Gobbi | Gobbi

@@ -1,0 +1,40 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Legislativas nacionales del 26/10/2025, Fuerza Patria (el peronismo, ex Unión por la Patria), SOLO Provincia y Ciudad de Buenos Aires.
+# Valen los 16 diputados electos por Provincia, los 4 diputados y el senador electos por Ciudad. Fuente: Chequeado (27/10/2025) y Wikipedia.
+# OJO: Hugo Antonio Moyano es el hijo abogado de Hugo Moyano, no el sindicalista.
+
+categoria: Argentina
+consigna: Nombrá a alguien que fue candidato de Fuerza Patria en Buenos Aires (Provincia o Ciudad) en las elecciones legislativas 2025
+activa: si
+apellidos: si
+
+[10]
+Jorge Taiana | Taiana
+Juan Grabois | Grabois
+
+[30]
+Mariano Recalde | Recalde
+Itai Hagman | Itaí Hagman | Hagman
+Kelly Olmos | Olmos
+Hugo Yasky | Yasky
+Horacio Pietragalla | Horacio Pietragalla Corti | Pietragalla
+Nicolás Trotta | Nicolas Trotta | Trotta
+Sergio Palazzo | Palazzo
+
+[60]
+Vanesa Siley | Siley
+Jimena López | María Jimena López | Jimena Lopez
+Sebastián Galmarini | Sebastian Galmarini | Galmarini
+Hugo Antonio Moyano | Huguito Moyano
+Santiago Roberto
+Lucía Cámpora | Lucia Campora | Cámpora | Campora
+Agustina Propato | Propato
+Teresa García | María Teresa García | Teresa Garcia
+
+[100]
+Fernanda Díaz | Fernanda Diaz
+Fernanda Miño | Ramona Fernanda Miño | Fernanda Mino
+Marina Salzmann | Marina Dorotea Salzmann | Salzmann
+María Elena Velázquez | Maria Elena Velazquez | Mari Velázquez

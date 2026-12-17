@@ -1,0 +1,146 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Las 128 cartas de Clash Royale (tropas, hechizos, estructuras, campeones y tropas de torre), hasta Barbarian King (7/12/2026). Sin evoluciones ni héroes.
+# Nombre en inglés y, cuando es seguro, el nombre en español del juego como variante. OJO: sumar las cartas nuevas.
+
+categoria: Videojuegos
+consigna: Nombrá una carta de Clash Royale
+activa: si
+apellidos: no
+
+[10]
+Hog Rider | Montapuercos
+Mega Knight | Megacaballero
+P.E.K.K.A | PEKKA
+Giant | Gigante
+Knight | Caballero
+Archers | Arqueras
+Musketeer | Mosquetera
+Valkyrie | Valquiria
+Baby Dragon | Bebé dragón | Bebe dragon
+Prince | Príncipe | Principe
+Skeleton Army | Ejército de esqueletos | Ejercito de esqueletos
+Balloon | Globo | Globo bombástico
+Fireball | Bola de fuego
+Arrows | Flechas
+The Log | Log | El tronco | Tronco
+Mini P.E.K.K.A | Mini PEKKA
+Witch | Bruja
+Skeletons | Esqueletos
+Goblins | Duendes
+Goblin Barrel | Barril de duendes
+Wizard | Mago
+Miner | Minero
+Princess | Princesa
+Golem | Gólem
+
+[30]
+Barbarians | Bárbaros | Barbaros
+Minions | Esbirros
+Minion Horde | Horda de esbirros
+Bomber | Bombardero
+Spear Goblins | Duendes con lanza
+Royal Giant | Gigante noble
+Elite Barbarians | Bárbaros de élite | Barbaros de elite
+Goblin Gang | Pandilla de duendes
+Zap | Descarga
+Cannon | Cañón | Canon
+Tesla
+Mortar | Mortero
+Inferno Tower | Torre infernal
+Rocket | Cohete
+Lightning | Rayo
+Poison | Veneno
+Freeze | Hielo
+Rage | Furia
+Tornado
+Dark Prince | Príncipe oscuro | Principe oscuro
+Giant Skeleton | Esqueleto gigante
+Lava Hound | Sabueso de lava
+Sparky
+Inferno Dragon | Dragón infernal | Dragon infernal
+Lumberjack | Leñador | Lenador
+Electro Wizard | Mago eléctrico | Mago electrico
+Ice Wizard | Mago de hielo
+Night Witch | Bruja nocturna
+Bandit | Bandida
+Graveyard | Cementerio
+X-Bow | Ballesta
+Three Musketeers | Tres mosqueteras
+Ice Spirit | Espíritu de hielo | Espiritu de hielo
+Fire Spirit | Espíritu de fuego | Espiritu de fuego
+Bats | Murciélagos | Murcielagos
+Ice Golem | Gólem de hielo | Golem de hielo
+Mega Minion | Megaesbirro
+Electro Dragon | Dragón eléctrico | Dragon electrico
+Archer Queen | Reina arquera
+Golden Knight | Caballero dorado
+Skeleton King | Rey esqueleto
+Royal Hogs | Puercos reales
+Executioner | Verdugo
+Bowler | Lanzarrocas
+
+[60]
+Electro Spirit | Espíritu eléctrico | Espiritu electrico
+Heal Spirit | Espíritu sanador | Espiritu sanador
+Skeleton Dragons | Dragones esqueleto
+Royal Recruits | Reclutas reales
+Rascals
+Firecracker
+Skeleton Barrel | Barril de esqueletos
+Giant Snowball | Bola de nieve
+Royal Delivery | Entrega real
+Dart Goblin | Duende lanzadardos
+Battle Healer | Sanadora guerrera
+Elixir Golem | Gólem de elixir | Golem de elixir
+Zappies
+Flying Machine | Máquina voladora | Maquina voladora
+Battle Ram | Carnero de batalla
+Goblin Hut | Choza de duendes
+Furnace | Horno
+Bomb Tower | Torre bombardera
+Barbarian Hut | Cabaña de bárbaros | Cabana de barbaros
+Elixir Collector | Recolector de elixir
+Tombstone | Lápida | Lapida
+Goblin Cage
+Earthquake | Terremoto
+Cannon Cart
+Guards | Guardias
+Hunter | Cazador
+Goblin Giant | Duende gigante
+Wall Breakers | Rompemuros
+Electro Giant | Gigante eléctrico | Gigante electrico
+Clone | Clon
+Mirror | Espejo
+Barbarian Barrel | Barril de bárbaro | Barril de barbaro
+Goblin Drill
+Royal Ghost | Fantasma real
+Magic Archer | Arquero mágico | Arquero magico
+Ram Rider
+Fisherman | Pescador
+Mother Witch | Bruja madre
+Phoenix | Fénix | Fenix
+Mighty Miner | Minero poderoso
+Monk | Monje
+Little Prince | Principito
+Tower Princess | Princesa de torre
+
+[100]
+Berserker
+Goblin Demolisher
+Suspicious Bush | Arbusto sospechoso
+Void | Vacío | Vacio
+Goblin Curse | Maldición duende | Maldicion duende
+Rune Giant
+Vines
+Goblin Machine | Máquina duende | Maquina duende
+Spirit Empress
+Ronin
+Minion Giant
+Goblinstein
+Boss Bandit
+Barbarian King | Rey bárbaro | Rey barbaro
+Cannoneer
+Dagger Duchess
+Royal Chef

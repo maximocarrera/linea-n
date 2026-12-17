@@ -1,0 +1,46 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# OJO: cambia con cada mercado de pases. Plantel 2026-27 según Wikipedia (al 1/9/2026) y ESPN (consultado el 17/12/2026). En [100] van los juveniles que solo figuran en ESPN.
+
+categoria: Fútbol
+consigna: Nombrá un jugador que actualmente esté jugando en el PSG
+activa: si
+apellidos: si
+
+[10]
+Ousmane Dembélé | Dembélé | Dembele
+Achraf Hakimi | Hakimi
+Marquinhos
+Khvicha Kvaratskhelia | Kvaratskhelia | Kvara
+Vitinha
+Désiré Doué | Doué | Doue
+Nuno Mendes | Mendes
+
+[30]
+João Neves | Joao Neves | Neves
+Fabián Ruiz | Fabian Ruiz
+Ferran Torres | Ferran
+Warren Zaïre-Emery | Zaïre-Emery | Zaire-Emery | Zaire Emery
+Willian Pacho | Pacho
+Lucas Hernández | Lucas Hernandez
+Lucas Chevalier | Chevalier
+Lucas Digne | Digne
+Maghnes Akliouche | Akliouche
+
+[60]
+Illia Zabarnyi | Zabarnyi
+Lucas Beraldo | Beraldo
+Senny Mayulu | Mayulu
+Matvey Safonov | Matvei Safonov | Safonov
+Mika Godts | Godts
+Dro Fernández | Dro Fernandez | Dro
+
+[100]
+Alessandro Longoni | Longoni
+Quentin Ndjantou | Ndjantou
+David Boly | Boly
+Younes Idder | Idder
+Axel Koukaba | Koukaba
+Adam Mouak | Mouak
+Arthur Bar

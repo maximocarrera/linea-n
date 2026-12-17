@@ -3,7 +3,7 @@
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Clubes campeones de la Copa Sudamericana (histórico completo).
 
-categoria: Futbol
+categoria: Fútbol
 consigna: Nombrá un equipo que haya ganado la Copa Sudamericana
 activa: si
 apellidos: no

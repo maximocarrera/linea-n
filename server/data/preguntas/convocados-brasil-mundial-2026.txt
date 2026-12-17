@@ -1,0 +1,43 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Lista de 26 de Carlo Ancelotti. Éderson Silva entró el 7/6/2026 por el lesionado Wesley.
+
+categoria: Fútbol
+consigna: Nombrá un jugador de la lista de convocados de Brasil al Mundial 2026
+activa: si
+apellidos: si
+
+[10]
+Vinícius Júnior | Vinicius Junior | Vinícius | Vini Jr
+Neymar
+Raphinha
+Alisson
+Casemiro
+Marquinhos
+Endrick
+Lucas Paquetá | Paquetá | Paqueta
+
+[30]
+Bruno Guimarães | Bruno Guimaraes | Guimarães
+Gabriel Magalhães | Gabriel Magalhaes | Magalhães
+Gabriel Martinelli | Martinelli
+Matheus Cunha | Cunha
+Ederson Moraes | Ederson
+Bremer
+Fabinho
+Danilo Luiz | Danilo
+Alex Sandro
+
+[60]
+Rayan
+Luiz Henrique
+Igor Thiago
+Weverton
+Roger Ibañez | Ibañez | Ibanez
+Léo Pereira | Leo Pereira
+
+[100]
+Douglas Santos
+Danilo Santos
+Éderson Silva | Ederson Silva

@@ -1,0 +1,66 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Aplicaciones y servicios del paquete Office / Microsoft 365 (todos los planes, hogar y empresa), incluidos los que ya se discontinuaron.
+# Vale con o sin "Microsoft" adelante.
+
+categoria: General
+consigna: Nombrá una herramienta del paquete Office (Microsoft 365)
+activa: si
+apellidos: no
+
+[10]
+Word | Microsoft Word
+Excel | Microsoft Excel
+PowerPoint | Power Point | Microsoft PowerPoint
+Outlook | Microsoft Outlook
+Teams | Microsoft Teams
+OneDrive | One Drive
+
+[30]
+OneNote | One Note
+Access | Microsoft Access
+Publisher | Microsoft Publisher
+SharePoint | Share Point
+Forms | Microsoft Forms
+To Do | Microsoft To Do | To-Do
+Copilot | Microsoft Copilot
+Skype | Skype Empresarial | Skype for Business
+Clipchamp
+Planner | Microsoft Planner
+Visio | Microsoft Visio
+Project | Microsoft Project
+Power BI | PowerBI
+
+[60]
+Sway | Microsoft Sway
+Exchange | Exchange Online
+Stream | Microsoft Stream
+Bookings | Microsoft Bookings
+Lists | Microsoft Lists | Listas
+Whiteboard | Microsoft Whiteboard | Pizarra
+Loop | Microsoft Loop
+Designer | Microsoft Designer
+Power Automate | Flow | Microsoft Flow
+Power Apps | PowerApps
+Defender | Microsoft Defender
+Editor | Microsoft Editor
+Family Safety | Microsoft Family Safety | Protección infantil
+Yammer | Viva Engage
+Viva | Microsoft Viva | Viva Insights | Viva Learning | Viva Connections
+Calendario | Calendar
+Lync
+
+[100]
+Delve
+Kaizala
+InfoPath
+Intune | Microsoft Intune
+Entra | Microsoft Entra | Azure Active Directory | Azure AD
+Purview | Microsoft Purview
+Power Pages
+Copilot Studio
+Shifts | Microsoft Shifts | Turnos
+Personas | People
+FrontPage | Front Page
+Lens | Office Lens | Microsoft Lens

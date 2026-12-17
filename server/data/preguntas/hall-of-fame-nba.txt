@@ -1,0 +1,174 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Jugadores que jugaron en la NBA (o ABA/BAA) y entraron al Naismith Basketball Hall of Fame COMO JUGADORES, hasta la clase 2026 (Amar'e Stoudemire).
+# No valen los que entraron solo como entrenadores (Doc Rivers, Pat Riley, Phil Jackson), ni mujeres, ni jugadores que nunca jugaron en la NBA (como Oscar Schmidt).
+# Fuente: Wikipedia (List of players in the Naismith Memorial Basketball Hall of Fame) + clases 2023-2026. OJO: sumar cada año la clase nueva.
+
+categoria: Deportes
+consigna: Nombrá un jugador de la NBA que esté en el Salón de la Fama del básquet
+activa: si
+apellidos: si
+
+[10]
+Michael Jordan | Jordan
+Kobe Bryant | Kobe
+Magic Johnson | Magic | Earvin Johnson
+Larry Bird | Bird
+Shaquille O'Neal | Shaquille ONeal | Shaq | O'Neal | ONeal
+Kareem Abdul-Jabbar | Kareem Abdul Jabbar | Kareem | Abdul-Jabbar
+Tim Duncan | Duncan
+Manu Ginóbili | Manu Ginobili | Manu | Ginóbili | Ginobili
+Dirk Nowitzki | Dirk | Nowitzki
+Allen Iverson | Iverson
+Kevin Garnett | Garnett
+Wilt Chamberlain | Chamberlain
+Bill Russell
+Scottie Pippen | Pippen
+Dennis Rodman | Rodman
+Charles Barkley | Barkley
+Dwyane Wade | Wade
+Pau Gasol | Gasol
+Hakeem Olajuwon | Olajuwon | Hakeem
+Yao Ming | Yao
+Carmelo Anthony | Carmelo | Melo
+
+[30]
+Karl Malone
+John Stockton | Stockton
+Vince Carter
+Tony Parker
+Steve Nash | Nash
+Ray Allen
+Paul Pierce | Pierce
+Dwight Howard
+Jason Kidd | Kidd
+Patrick Ewing | Ewing
+David Robinson
+Reggie Miller
+Gary Payton | Payton
+Tracy McGrady | McGrady | T-Mac
+Isiah Thomas
+Julius Erving | Dr. J | Doctor J
+Jerry West
+Oscar Robertson
+Grant Hill
+Chris Bosh | Bosh
+Dikembe Mutombo | Mutombo
+Alonzo Mourning | Mourning
+Clyde Drexler | Drexler
+Chris Webber | Webber
+Ben Wallace
+Toni Kukoč | Toni Kukoc | Kukoč | Kukoc
+Chauncey Billups | Billups
+Amar'e Stoudemire | Amare Stoudemire | Stoudemire
+Arvydas Sabonis | Sabonis
+Dražen Petrović | Drazen Petrovic | Petrović | Petrovic
+Moses Malone
+Kevin McHale | McHale
+Pete Maravich | Pistol Pete | Maravich
+Bill Walton | Walton
+Dominique Wilkins
+Vlade Divac | Divac
+Tim Hardaway
+Elgin Baylor | Baylor
+
+[60]
+John Havlicek | Havlicek
+Bob Cousy | Cousy
+George Gervin | Gervin
+Walt Frazier | Clyde Frazier
+Willis Reed
+James Worthy | Worthy
+Robert Parish | Parish
+Dennis Johnson
+Joe Dumars | Dumars
+Rick Barry
+Earl Monroe | Earl the Pearl
+Chris Mullin | Mullin
+Mitch Richmond
+George Mikan | Mikan
+Bob Pettit | Pettit
+Dave Cowens | Cowens
+Elvin Hayes
+Wes Unseld | Unseld
+Bob McAdoo | McAdoo
+Ralph Sampson | Sampson
+Bernard King
+Spencer Haywood | Haywood
+Maurice Cheeks | Mo Cheeks
+Šarūnas Marčiulionis | Sarunas Marciulionis | Marčiulionis | Marciulionis
+Dino Rađa | Dino Radja | Radja
+Alex English
+Adrian Dantley | Dantley
+Michael Cooper
+Sidney Moncrief | Moncrief
+Nate Archibald | Tiny Archibald
+Billy Cunningham
+Dave DeBusschere | DeBusschere
+Bill Bradley
+Lenny Wilkens
+Jerry Lucas
+Bill Sharman | Sharman
+Sam Jones
+K.C. Jones | KC Jones
+Tom Heinsohn | Heinsohn
+Nate Thurmond | Thurmond
+Hal Greer
+Dave Bing
+Calvin Murphy
+Gail Goodrich | Goodrich
+David Thompson
+Artis Gilmore | Gilmore
+Connie Hawkins
+Bob Lanier | Lanier
+Jack Sikma | Sikma
+Paul Westphal | Westphal
+Walter Davis
+
+[100]
+Ed Macauley | Macauley
+Andy Phillip
+Bob Davies
+Dolph Schayes | Schayes
+Tom Gola | Gola
+Paul Arizin | Arizin
+Cliff Hagan | Hagan
+Jim Pollard
+Slater Martin
+Frank Ramsey
+Jack Twyman | Twyman
+Al Cervi | Cervi
+Bobby Wanzer | Wanzer
+Clyde Lovellette | Lovellette
+Neil Johnston
+Harry Gallatin | Gallatin
+Walt Bellamy | Bellamy
+Dan Issel | Issel
+Dick McGuire
+Vern Mikkelsen | Mikkelsen
+George Yardley | Yardley
+Bailey Howell
+Arnie Risen | Risen
+Maurice Stokes | Stokes
+Gus Johnson
+Mel Daniels
+Chet Walker
+Jamaal Wilkes
+Roger Brown
+Richie Guerin | Guerin
+Sweetwater Clifton | Nathaniel Clifton
+Guy Rodgers
+Louie Dampier | Dampier
+Jo Jo White
+Zelmo Beaty | Beaty
+George McGinnis | McGinnis
+Charlie Scott
+Carl Braun
+Chuck Cooper
+Bobby Jones
+Bob Dandridge | Dandridge
+Lou Hudson
+Joe Fulks | Fulks
+Buddy Jeannette | Jeannette
+Bob Houbregs | Houbregs

@@ -1,6 +1,7 @@
 # Línea N · una pregunta por archivo. Después de editar: npm run db:import
 # Un nombre por renglón. Variantes con |   ej: Benín | Benin | Dahomey
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Deportes y disciplinas de los Juegos Olímpicos de verano y de invierno, incluidos los confirmados para Los Ángeles 2028.
 
 categoria: Deportes
 consigna: Nombrá un deporte olímpico
@@ -21,26 +22,96 @@ Rugby
 Boxeo
 Ciclismo
 Judo
+Tenis de mesa | Ping pong | Ping-pong
+Vóley playa | Beach vóley | Beach volley | Vóley de playa
+Esquí
+Patinaje sobre hielo | Patinaje artístico | Patinaje
+Hockey sobre hielo
+Snowboard
+Béisbol
+Karate
+BMX
+Maratón
+Salto en largo | Salto de longitud | Salto largo
+Salto en alto | Salto de altura | Salto alto
+Lanzamiento de jabalina | Jabalina
+Salto con garrocha | Salto con pértiga | Garrocha
+Lanzamiento de bala | Lanzamiento de peso | Bala
+Lanzamiento de disco | Disco
+Carrera con vallas | Vallas | Salto con vallas
+Relevos | Posta | Postas
+100 metros llanos | 100 metros | 100 metros lisos
 
 [60]
 Esgrima
 Remo
 Handball | Balonmano
-Gimnasia
+Gimnasia | Gimnasia artística
 Golf
 Taekwondo
-Surf
-Skate
+Surf | Surfing
+Skate | Skateboarding | Skateboard
 Tiro con arco
+Gimnasia rítmica
+Trampolín | Cama elástica
+Saltos ornamentales | Clavados
+Natación artística | Nado sincronizado
+Equitación | Hípica
+Tiro | Tiro deportivo
+Lucha libre
+Lucha grecorromana
+Mountain bike | Ciclismo de montaña
+Marcha atlética
+Softbol
+Kayak
+Hockey sobre césped
+Rugby 7 | Rugby seven | Seven
+Básquet 3x3 | 3x3
+Curling
+Bobsleigh | Bobsled
+Biatlón
+Salto de esquí
+Patinaje de velocidad
+Windsurf
+Cricket
+Flag football
+Squash
+Lacrosse
+Salto triple | Triple salto
+Lanzamiento de martillo | Martillo
+Decatlón | Decatlon
+Heptatlón | Heptatlon
+Carrera con obstáculos | Steeplechase | 3000 metros con obstáculos
+200 metros llanos | 200 metros | 200 metros lisos
+400 metros llanos | 400 metros | 400 metros lisos
+800 metros llanos | 800 metros | 800 metros lisos
+1500 metros llanos | 1500 metros | 1500 metros lisos
+5000 metros llanos | 5000 metros | 5000 metros lisos
+10000 metros llanos | 10000 metros | 10.000 metros | 10000 metros lisos
+Carrera de velocidad | Velocidad
+Medio fondo
+Fondo | Carrera de fondo
 
 [100]
 Pentatlón moderno | Pentatlón
 Bádminton
 Piragüismo | Canotaje
-Lucha
+Lucha | Lucha olímpica
 Halterofilia | Levantamiento de pesas
 Waterpolo
-Breaking
-Escalada
-Vela
+Breaking | Breakdance | Break dance | Breakdancing
+Escalada | Escalada deportiva
+Vela | Navegación a vela
 Triatlón
+Luge
+Skeleton
+Combinada nórdica
+Esquí de fondo
+Esquí acrobático | Freestyle
+Short track | Patinaje de velocidad en pista corta
+Esquí de montaña
+Kitesurf | Fórmula Kite
+Natación en aguas abiertas
+Ciclismo de pista
+Salto ecuestre
+Doma clásica | Doma

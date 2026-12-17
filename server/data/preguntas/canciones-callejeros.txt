@@ -1,0 +1,119 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Canciones de Callejeros (según letras.com, sin covers).
+
+categoria: Música
+consigna: Nombrá una canción de Callejeros
+activa: si
+apellidos: no
+
+[10]
+Una nueva noche fría | Una nueva noche fria | Una nueva noche fría en el barrio | Una nueva noche fria en el barrio
+Rocanroles sin destino
+Prohibido
+Sed
+Distinto
+Creo
+Tan perfecto que asusta
+Ilusión | Ilusion | Ilución
+
+[30]
+Puñales | Punales
+Rebelde, agitador y revolucionario | Rebelde agitador y revolucionario
+Canciones y almas
+Presión | Presion
+Señales | Senales
+Daños | Danos
+Sueño | Sueno
+Límites | Limites
+Ancho de espadas
+Si me cansé | Si me canse
+Morir
+Otro viento mejor
+Ojalá se los lleve | Ojala se los lleve
+No somos nadie
+Imposible
+Fantasía y realidad | Fantasia y realidad
+Durmiendo en la seccional
+Vicioso, jugador y mujeriego | Vicioso jugador y mujeriego
+
+[60]
+Callejero de Boedo
+Ahogados en razón | Ahogados en razon | Ahogados de razón | Ahogados de razon
+Algo mejor, algo peor | Algo mejor algo peor | Algo peor, algo mejor | Algo peor algo mejor
+Brillan los fantasmas
+Cristal
+Desencuentro
+Día a día | Dia a dia
+El duende del árbol | El duende del arbol
+Un lugar perfecto | El lugar perfecto
+El nudo
+Frente al río | Frente al rio
+Jugando
+La cuadra
+La llave
+Lejos del cielo
+Los invisibles
+Milonga del rocanrol | Milonga rocanrol | Milonga del rock and roll
+No volvieron más | No volvieron mas
+Palo borracho
+Pichones
+Puede
+Rompiendo espejos
+Sé que no sé | Se que no se
+Sería una pena | Seria una pena
+Sonando
+Teatro
+Tiempo perdido
+Todo eso
+Tratando de olvidar
+Tres
+Un monarca
+Vivo en mi ilusión | Vivo en mi ilusion
+Zapatos muy grandes
+
+[100]
+9 de Julio | Nueve de Julio
+A tinto regalado
+Acordate
+Alma
+Armar de nuevo
+Basta ya! | Basta ya
+Botija
+Bufón | Bufon
+Canción de cuna para Julieta | Cancion de cuna para Julieta
+Con el cuerpo a la mitad
+De vuelta al juego
+Donde voy
+Dos secas
+El espejo
+El grito
+El ignorante
+Esa invisible línea | Esa invisible linea
+Guiños | Guinos
+Hoy
+Identidad verdadera | Indentidad verdadera
+La buena vida
+La canción | La cancion
+Lo que hay
+Mal trago
+Más allá | Mas alla
+Me da igual
+No voy a parar
+Parte menor
+Pensar en nada
+Pompeya
+Quedó | Quedo
+Rehén | Rehen
+Rito de Holoalocû | Rito de Holoalocu
+Si querés que sea yo | Si queres que sea yo
+Siempre un poco más | Siempre un poco mas
+Sin paciencia
+Suerte
+Tanto de todo
+Te devoran
+Tiempo de estar
+Un minuto
+Volando
+Volviendo al sol

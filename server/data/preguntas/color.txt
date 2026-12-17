@@ -16,7 +16,7 @@ Negro
 Blanco
 
 [30]
-Violeta
+Violeta | Purpura
 Naranja
 Rosa
 Gris

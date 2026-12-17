@@ -1,4 +1,4 @@
-categoria: Futbol
+categoria: Fútbol
 consigna: Nombrá equipos de la Premier League de Inglaterra
 activa: si
 apellidos: no

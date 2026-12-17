@@ -1,0 +1,51 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Jugadores en la tapa global (edición estándar o Ultimate) de FIFA y EA Sports FC, de FIFA International Soccer (1993) a EA Sports FC 27. Sin tapas regionales ni especiales.
+
+categoria: Videojuegos
+consigna: Nombrá un jugador que haya sido tapa del FIFA o del EA Sports FC
+activa: si
+apellidos: si
+
+[10]
+Lionel Messi | Leo Messi | Messi
+Cristiano Ronaldo | CR7
+Kylian Mbappé | Mbappé | Mbappe
+Ronaldinho
+Wayne Rooney | Rooney
+Erling Haaland | Haaland
+Jude Bellingham | Bellingham
+David Beckham | Beckham
+
+[30]
+Thierry Henry | Henry
+Kaká | Kaka
+Eden Hazard | Hazard
+Roberto Carlos
+Alessandro Del Piero | Del Piero
+Frank Lampard | Lampard
+Virgil van Dijk | Van Dijk
+Jamal Musiala | Musiala
+Andriy Shevchenko | Shevchenko
+Ryan Giggs | Giggs
+
+[60]
+Paul Scholes | Scholes
+Dennis Bergkamp | Bergkamp
+Edgar Davids | Davids
+Patrick Vieira | Vieira
+Marco Reus | Reus
+Fernando Morientes | Morientes
+Sam Kerr | Kerr
+Theo Walcott | Walcott
+Jack Wilshere | Wilshere
+
+[100]
+Sol Campbell
+David Ginola | Ginola
+David Platt | Platt
+Piotr Świerczewski | Piotr Swierczewski | Świerczewski | Swierczewski
+Erik Thorstvedt | Thorstvedt
+Andy Legg
+Ioan Sabău | Ioan Sabau | Sabău | Sabau

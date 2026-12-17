@@ -1,0 +1,43 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Lista de 26 de Luis de la Fuente (25/05/2026).
+
+categoria: Fútbol
+consigna: Nombrá un jugador de la lista de convocados de España al Mundial 2026
+activa: si
+apellidos: si
+
+[10]
+Lamine Yamal | Lamine | Yamal
+Pedri | Pedri González
+Rodri | Rodrigo Hernández | Rodrigo Hernandez
+Gavi
+Nico Williams | Williams
+Dani Olmo | Olmo
+Unai Simón | Unai Simon
+Ferran Torres | Ferran
+
+[30]
+Mikel Oyarzabal | Oyarzabal
+Fabián Ruiz | Fabian Ruiz
+Pau Cubarsí | Cubarsí | Cubarsi
+Marc Cucurella | Cucurella
+Martín Zubimendi | Zubimendi
+Mikel Merino | Merino
+David Raya | Raya
+Aymeric Laporte | Laporte
+Pedro Porro | Porro
+
+[60]
+Marcos Llorente | Llorente
+Álex Baena | Baena | Alex Baena
+Alejandro Grimaldo | Grimaldo
+Eric García | Eric Garcia
+Yeremy Pino | Yeremy
+
+[100]
+Marc Pubill | Pubill
+Joan García | Joan Garcia
+Víctor Muñoz | Victor Muñoz | Victor Munoz
+Borja Iglesias | Borja

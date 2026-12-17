@@ -54,6 +54,7 @@ Mistral
 Key Biscayne
 Macowens
 Narrow
+King of the Kongo
 
 [60]
 TwoHip | two hip 
@@ -75,6 +76,7 @@ Tucci
 Viamo
 Shato
 Tussy 
+Topper
 
 [67]
 NewRuls 
@@ -102,3 +104,4 @@ Ted Bodin
 Bensimon
 Hermanos Estebecorena
 Rotten Future
+Tranca 

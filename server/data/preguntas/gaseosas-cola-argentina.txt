@@ -26,6 +26,9 @@ Big Cola | Kola Real
 Pepsi Light
 Pepsi Twist
 Coca-Cola Life | Coca Life
+
+[100]
+Trompita
 Doble Cola
 Torasso | Torasso Cola
 Mocoretá | Mocoretá Cola
@@ -33,3 +36,4 @@ Saldán | Saldán Cola
 Cabalgata
 Néctar Cola
 Gaseosa Cola Dia | Dia Cola
+Inca Cola 

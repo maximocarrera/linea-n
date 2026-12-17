@@ -30,6 +30,7 @@ Tupungato | Volcán Tupungato | Volcan Tupungato
 Copahue | Volcán Copahue | Volcan Copahue
 Llullaillaco | Volcán Llullaillaco | Volcan Llullaillaco
 Cerro de la Ventana
+Cerro Colorado
 
 [60]
 Mercedario | Cerro Mercedario

@@ -1,0 +1,128 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Series originales de Amazon Prime Video (Amazon Original / Amazon MGM Studios). Se aceptan título en español o en inglés.
+
+categoria: Streaming
+consigna: Nombrá una serie original de Prime Video
+activa: si
+apellidos: no
+
+[10]
+The Boys
+Los Anillos de Poder | El Señor de los Anillos: Los Anillos de Poder | The Rings of Power | Rings of Power
+Reacher
+Fallout
+Invincible | Invencible
+Gen V
+The Marvelous Mrs. Maisel | La Maravillosa Sra. Maisel | La Maravillosa Señora Maisel | Mrs Maisel
+Jack Ryan | Tom Clancy's Jack Ryan | Tom Clancys Jack Ryan
+Citadel
+La Rueda del Tiempo | The Wheel of Time | Wheel of Time
+Good Omens | Buenos Presagios
+Mr. & Mrs. Smith | Mr and Mrs Smith | Señor y Señora Smith
+LOL: Si te Reís, Perdés | LOL Si te Reis Perdes | LOL Argentina | LOL
+
+[30]
+The Grand Tour
+Fleabag
+Upload
+The Man in the High Castle | El Hombre en el Castillo
+Hunters | Cazadores
+Carnival Row
+Daisy Jones & The Six | Daisy Jones and The Six
+The Terminal List | Lista Terminal
+Mozart in the Jungle
+Bosch
+Bosch: Legacy | Bosch Legacy
+The Expanse
+Transparent
+Sneaky Pete
+Modern Love
+Outer Range
+Paper Girls
+The Peripheral | El Periférico | El Periferico
+Hazbin Hotel
+The Legend of Vox Machina | La Leyenda de Vox Machina | Vox Machina
+Mammals
+Overcompensating
+The Summer I Turned Pretty | El Verano en que me Enamoré | El Verano en que me Enamore
+We Were Liars | Éramos Mentirosos | Eramos Mentirosos
+Maxton Hall
+Cruel Intentions
+Countdown
+Motorheads
+Dead Ringers | Inseparables
+Swarm | Enjambre
+The Rig | La Plataforma
+Hanna
+El Presidente
+Barrabrava
+El Fin del Amor
+Iosi, el Espía Arrepentido | Iosi el Espia Arrepentido | Iosi
+Maradona: Sueño Bendito | Maradona Sueño Bendito
+
+[60]
+Alpha House
+Betas
+Red Oaks
+Goliath
+Patriot
+The Tick
+Tales from the Loop | Historias del Bucle
+The Underground Railroad | El Ferrocarril Subterráneo | El Ferrocarril Subterraneo
+Them | Ellos
+Solos
+Night Sky
+The Power | El Poder
+A League of Their Own | Un Equipo Muy Especial
+The Devil's Hour | La Hora del Diablo
+Too Old to Die Young
+Homecoming
+Undone
+Truth Seekers
+Electric Dreams | Philip K. Dick's Electric Dreams
+Utopia
+The Wilds
+Panic | Pánico | Panico
+I Know What You Did Last Summer | Sé lo que Hicieron el Verano Pasado | Se lo que Hicieron el Verano Pasado
+Harlem
+Primo
+With Love | Con Amor
+Operación Triunfo | Operacion Triunfo
+El Cid
+La Templanza
+
+[100]
+Catastrophe
+One Mississippi
+Comrade Detective
+I Love Dick
+Crisis in Six Scenes | Crisis en Seis Escenas
+Z: The Beginning of Everything | Z: El Principio de Todo
+The Last Tycoon | El Último Magnate | El Ultimo Magnate
+Lore
+Jean-Claude Van Johnson
+Forever
+Modern Love Mumbai
+Made in Heaven
+Mirzapur
+The Family Man
+Paatal Lok
+Four More Shots Please
+Inside Edge
+Breathe
+Bandish Bandits
+Farzi
+Dahaad
+The Better Sister | La Mejor Hermana
+Étoile | Etoile
+The Girlfriend | La Novia
+Ballard
+Butterfly
+Clean Slate
+The Pradeeps of Pittsburgh
+Batman: Caped Crusader | Batman Cruzado Encapotado
+Secret Level
+Expats
+The Consultant | El Consultor

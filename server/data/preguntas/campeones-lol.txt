@@ -1,0 +1,190 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Los 173 campeones de League of Legends, hasta Locke (parche 26.13, junio de 2026). OJO: sumar los que salgan.
+
+categoria: Videojuegos
+consigna: Nombrá un campeón de League of Legends
+activa: si
+apellidos: no
+
+[10]
+Yasuo
+Ahri
+Jinx
+Teemo
+Lee Sin | Lee
+Lux
+Zed
+Ezreal
+Thresh
+Darius
+Garen
+Master Yi | Yi
+Vi
+Caitlyn | Cait
+Ekko
+Yone
+Vayne
+Katarina | Kata
+Riven
+Akali
+
+[30]
+Jayce
+Viktor
+Annie
+Ashe
+Blitzcrank | Blitz
+Draven
+Miss Fortune | MF
+Kai'Sa | Kaisa | Kai Sa
+Lucian
+Twisted Fate | TF
+Leona
+Morgana
+Amumu
+Malphite
+Nasus
+Pyke
+Sett
+Sylas
+Aatrox
+Fiora
+Irelia
+Jax
+Kayn
+Evelynn | Eve
+Graves
+Warwick
+Singed
+Heimerdinger | Heimer
+Mordekaiser | Morde
+Samira
+Senna
+Yuumi
+Soraka
+Janna
+Nami
+Sona
+Tryndamere | Trynda
+Veigar
+Zoe
+Fizz
+Kha'Zix | Khazix | Kha Zix
+Rengar
+Gragas
+Shaco
+Twitch
+Jhin
+Diana
+LeBlanc | Le Blanc
+Syndra
+Orianna
+Brand
+Karthus
+Mel
+Viego
+
+[60]
+Cho'Gath | Chogath | Cho Gath
+Dr. Mundo | Doctor Mundo | Mundo
+Nunu & Willump | Nunu y Willump | Nunu
+Sion
+Xayah
+Rakan
+Aphelios
+Gwen
+Ambessa
+Seraphine
+Galio
+Poppy
+Ryze
+Rammus
+Nautilus
+Shyvana
+Elise
+Nidalee
+Hecarim
+Volibear
+Sejuani
+Zac
+Zyra
+Swain
+Lissandra
+Malzahar
+Kassadin
+Kennen
+Gnar
+Camille
+Renekton
+Pantheon
+Wukong | Monkey King
+Xin Zhao | Xin
+Jarvan IV | Jarvan | J4
+Olaf
+Shen
+Maokai
+Alistar
+Braum
+Bard
+Karma
+Lulu
+Varus
+Sivir
+Tristana
+Kayle
+Talon
+Anivia
+Cassiopeia | Cassio
+Vladimir | Vlad
+Ziggs
+Fiddlesticks | Fiddle
+Nocturne
+Gangplank | GP
+Aurora
+Briar
+Smolder
+
+[100]
+Locke
+Zaahen
+Yunara
+Hwei
+Naafiri
+Milio
+Nilah
+K'Sante | Ksante | K Sante
+Bel'Veth | Belveth | Bel Veth
+Renata Glasc | Renata
+Zeri
+Vex
+Akshan
+Rell
+Lillia
+Ivern
+Kled
+Skarner
+Taric
+Quinn
+Corki
+Rek'Sai | Reksai | Rek Sai
+Kalista
+Azir
+Aurelion Sol | Asol
+Ornn
+Kindred
+Illaoi
+Udyr
+Trundle
+Tahm Kench | Tahm
+Taliyah
+Kog'Maw | Kogmaw | Kog Maw
+Vel'Koz | Velkoz | Vel Koz
+Zilean
+Xerath
+Neeko
+Qiyana
+Yorick
+Urgot
+Rumble

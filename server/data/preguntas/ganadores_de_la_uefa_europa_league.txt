@@ -3,7 +3,7 @@
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Clubes campeones de la UEFA Europa League y la antigua Copa de la UEFA.
 
-categoria: Futbol 
+categoria: Fútbol
 consigna: Nombrá un equipo que haya ganado la UEFA Europa League
 activa: si
 apellidos: no

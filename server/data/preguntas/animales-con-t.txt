@@ -69,6 +69,7 @@ Tigre blanco
 Tiburón blanco
 Tiburón ballena
 Tiburón martillo
+Tiburón espada
 Tortuga marina
 Tortuga laúd
 Tortuga carey

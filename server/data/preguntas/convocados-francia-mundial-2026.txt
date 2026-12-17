@@ -1,0 +1,43 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Lista de 26 de Didier Deschamps (14/05/2026). Mateta entró por el lesionado Ekitike.
+
+categoria: Fútbol
+consigna: Nombrá un jugador de la lista de convocados de Francia al Mundial 2026
+activa: si
+apellidos: si
+
+[10]
+Kylian Mbappé | Mbappé | Mbappe
+Ousmane Dembélé | Dembélé | Dembele
+N'Golo Kanté | Kanté | Kante
+Théo Hernández | Theo Hernandez
+William Saliba | Saliba
+Mike Maignan | Maignan
+Aurélien Tchouaméni | Tchouaméni | Tchouameni
+Marcus Thuram | Thuram
+
+[30]
+Michael Olise | Olise
+Jules Koundé | Koundé | Kounde
+Dayot Upamecano | Upamecano
+Lucas Hernández | Lucas Hernandez
+Adrien Rabiot | Rabiot
+Ibrahima Konaté | Konaté | Konate
+Désiré Doué | Doué | Doue
+Rayan Cherki | Cherki
+Bradley Barcola | Barcola
+
+[60]
+Warren Zaïre-Emery | Zaïre-Emery | Zaire-Emery | Zaire Emery
+Manu Koné | Koné | Kone
+Malo Gusto | Gusto
+Lucas Digne | Digne
+Jean-Philippe Mateta | Mateta
+Brice Samba | Samba
+
+[100]
+Maxence Lacroix | Lacroix
+Maghnes Akliouche | Akliouche
+Robin Risser | Risser

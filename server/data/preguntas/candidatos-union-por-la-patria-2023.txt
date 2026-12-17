@@ -1,0 +1,85 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Elecciones nacionales 2023, Unión por la Patria (el partido de Massa). Valen: las dos fórmulas presidenciales de las PASO, Kicillof y Magario (Provincia de Buenos Aires),
+# Santoro (Ciudad de Buenos Aires) y TODOS los diputados y senadores nacionales que entraron por Unión por la Patria (en Entre Ríos se llamó "Más para Entre Ríos").
+# Fuente: Diario Río Negro, 24/10/2023 (escrutinio provisorio). Los candidatos que no entraron al Congreso no están, salvo los de arriba.
+
+categoria: Argentina
+consigna: Nombrá a alguien que fue candidato de Unión por la Patria (el partido de Massa) en las elecciones 2023
+activa: si
+apellidos: si
+
+[10]
+Sergio Massa | Massa
+Axel Kicillof | Kicillof
+Juan Grabois | Grabois
+Agustín Rossi | Agustin Rossi | Rossi
+Máximo Kirchner | Maximo Kirchner | Máximo
+Wado de Pedro | Eduardo de Pedro | De Pedro
+Leandro Santoro | Santoro
+
+[30]
+Victoria Tolosa Paz | Tolosa Paz
+Santiago Cafiero | Cafiero
+Alicia Kirchner
+Sergio Uñac | Sergio Unac | Uñac
+José Mayans | Jose Mayans | Mayans
+Juliana Di Tullio | Di Tullio
+Cecilia Moreau | Moreau
+Natalia Zaracho | Zaracho
+Verónica Magario | Veronica Magario | Magario
+Itai Hagman | Hagman
+Eduardo Valdés | Eduardo Valdes | Valdés
+Florencia Carignano | Carignano
+Germán Martínez | German Martinez
+Martín Soria | Martin Soria
+Paula Abal Medina | Abal Medina
+
+[60]
+Luana Volnovich | Volnovich
+Rodolfo Tailhade | Tailhade
+Julia Strada | Strada
+Juan Marino
+Paula Penacca | Penacca
+Lorena Pokoik | Pokoik
+Gustavo Bordet | Bordet
+Luis Basterra | Basterra
+Carolina Moisés | Carolina Moises
+Pablo Yedlin | Yedlin
+Gabriela Estévez | Gabriela Estevez
+Diego Giuliano | Giuliano
+Carlos Castagneto | Castagneto
+Mario Manrique | Manrique
+Guillermo Snopek | Snopek
+Sergio Casas
+
+[100]
+Roxana Monzón | Roxana Monzon
+Matías Molle | Matias Molle
+Luciana Potenza | Potenza
+Ramiro Gutiérrez | Ramiro Gutierrez
+Sabrina Selva
+Pablo Todero | Todero
+Martín Aveiro | Martin Aveiro | Aveiro
+Gladys Medina
+Carlos Cisneros
+Pablo Outes | Outes
+Yolanda Vega
+Blanca Osuna | Osuna
+Nancy Sand
+Christian Zulli | Zulli
+Aldo Leiva
+José Glinski | Jose Glinski | Glinski
+Graciela Parola | María Graciela Parola | Parola
+Hilda Aguirre
+Jorge Chica Muñoz | Chica Muñoz | Chica Munoz
+Andrea Freites | Freites
+Jorge Araujo Hernández | Jorge Araujo Hernandez
+Ana María Ianni | Ana Maria Ianni | Ianni
+David Noblega | Noblega
+María Fernanda Ávila | Maria Fernanda Avila | Fernanda Ávila
+Ariel Rauschenberger | Rauschenberger
+María Teresa González | Maria Teresa Gonzalez
+Florencia López | María Florencia López | Florencia Lopez
+Jesús Rejal | Jesus Rejal | Rejal

@@ -25,8 +25,8 @@ Fuego Contra Fuego | Heat
 El Padrino
 El Abogado del Diablo
 El Guasón | Joker
-Los Foke: Una Familia de Locos | Meet the Parents
-Los Foke: Los Fockers de Familia | Meet the Fockers
+Los Fockers: Una Familia de Locos | Meet the Parents
+Los Fockers: Los Fockers de Familia | Meet the Fockers
 
 [60]
 Érase una vez en América | Once Upon a Time in America
@@ -39,6 +39,7 @@ Sin Límites | Limitless
 Pasantes de Moda | The Intern
 Los Hermanos Sisters | The Sisters Brothers
 A Bronx Tale | Una Historia del Bronx
+La Nueva Focker | Focker In-Law
 
 [100]
 El Rey de la Comedia | The King of Comedy

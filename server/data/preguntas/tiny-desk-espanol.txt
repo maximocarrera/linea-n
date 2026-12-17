@@ -7,7 +7,7 @@
 categoria: Música
 consigna: Nombrá un artista en español que haya hecho un Tiny Desk
 activa: si
-apellidos: no
+apellidos: si
 
 [10]
 Bad Bunny
@@ -38,7 +38,11 @@ Julieta Venegas
 Ivy Queen
 Nathy Peluso
 
-[60]
+[80]
+Milo J
+C Tangana
+
+[100]
 Draco Rosa
 Yendry
 Alex Ferreira

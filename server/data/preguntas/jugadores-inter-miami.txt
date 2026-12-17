@@ -31,6 +31,7 @@ Rocco Ríos Novo
 Ian Fray
 Yannick Bright
 Riquelme
+Matias Galarza Fonda
 
 [100]
 Luis Barraza

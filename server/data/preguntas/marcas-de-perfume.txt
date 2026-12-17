@@ -38,6 +38,7 @@ Prada
 Valentino
 Burberry
 Givenchy
+Mugler 
 
 [100]
 Creed
@@ -52,3 +53,4 @@ Kenzo Paris
 Kenzo
 Issey Miyake
 Narciso Rodriguez
+Tucci

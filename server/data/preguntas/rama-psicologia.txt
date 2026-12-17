@@ -3,7 +3,7 @@
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Ramas, áreas de aplicación y corrientes principales de la Psicología (incluye denominaciones habituales en universidades argentinas como la UBA).
 
-categoria: General 
+categoria: General
 consigna: Nombrá una rama o corriente de la psicología
 activa: si
 apellidos: no

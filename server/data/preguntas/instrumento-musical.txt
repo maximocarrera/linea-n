@@ -14,12 +14,27 @@ Batería
 Violín
 
 [30]
-Bajo
+Bajo | Bajo eléctrico
 Flauta
 Saxofón | Saxo
 Trompeta
 Bandoneón
 Charango
+Triángulo
+Cajón peruano | Cajón
+Pandereta
+Maracas | Maraca
+Tambor
+Armónica
+Teclado
+Guitarra eléctrica
+Guitarra criolla | Guitarra acústica | Guitarra española
+Órgano
+Xilófono | Xilofón
+Platillos | Platillo
+Castañuelas
+Flauta dulce
+Quena
 
 [60]
 Violonchelo | Chelo | Cello
@@ -30,7 +45,32 @@ Ukelele
 Acordeón
 Trombón
 Contrabajo
-Bombo
+Bombo | Bombo legüero
+Viola
+Tuba
+Corno francés | Corno | Trompa
+Timbal | Timbales
+Redoblante | Caja
+Sintetizador
+Melódica
+Bongó | Bongós | Bongo
+Congas | Conga | Tumbadora
+Güiro
+Djembé | Yembé
+Banjo
+Mandolina
+Laúd
+Lira
+Gong
+Campana | Campanas
+Cencerro
+Ocarina
+Flautín | Piccolo
+Corneta
+Vibráfono
+Balalaika
+Kazoo
+Cuatro | Cuatro venezolano
 
 [100]
 Fagot
@@ -40,7 +80,37 @@ Didgeridoo
 Marimba
 Celesta
 Clavecín
-Zampoña
+Zampoña | Siku
 Kalimba
 Gaita
 Erhu
+Claves
+Tabla
+Koto
+Shamisen
+Bandurria
+Erke | Erque
+Fliscorno
+Bombardino | Eufonio
+Sousafón
+Glockenspiel | Metalófono | Carillón
+Steel drum | Steelpan | Tambor metálico
+Cavaquinho
+Guitarrón
+Vihuela
+Requinto
+Birimbao | Arpa de boca
+Berimbau
+Cuíca
+Pandeiro
+Agogó
+Caja chayera
+Matraca
+Handpan | Hang
+Clavicordio
+Armonio
+Zanfona
+Cítara
+Bouzouki
+Oud
+Shakuhachi

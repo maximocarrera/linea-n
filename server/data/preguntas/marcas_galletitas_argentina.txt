@@ -38,6 +38,8 @@ Pazz | Pazz
 Frac | Frac
 Surtido Fini | Fini
 Divertidas | Divertidas
+Amor
+Mellizas
 
 [70]
 Bocaditos | Bocaditos Bagley
@@ -50,6 +52,7 @@ Día | Dia
 Arcor | Galletitas Arcor
 Cerealitas | Cerealitas
 Avena | Avena Granix
+Celosas
 
 [100]
 Vainillas | Vainillas
@@ -62,3 +65,5 @@ Pitusas Chocolate | Pitusas Chocolate
 Toddy Mini | Toddy Mini
 Frutigran con Avena | Frutigran Avena
 Granix Integral | Granix Integral
+Tentacion 
+Coquitos

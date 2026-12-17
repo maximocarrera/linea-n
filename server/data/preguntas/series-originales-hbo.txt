@@ -1,0 +1,168 @@
+# Línea N · una pregunta por archivo. Después de editar: npm run db:import
+# Un nombre por renglón. Variantes con |
+# Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
+# Series originales de HBO (incluye las originales de HBO Max / Max). Se aceptan título en español o en inglés.
+
+categoria: Streaming
+consigna: Nombrá una serie original de HBO
+activa: si
+apellidos: no
+
+[10]
+Game of Thrones | Juego de Tronos
+House of the Dragon | La Casa del Dragón | La Casa del Dragon
+The Last of Us
+Los Soprano | The Sopranos | Los Sopranos
+The Wire | Bajo Escucha
+Euphoria
+Succession
+Chernobyl
+True Detective
+Westworld
+Sex and the City | Sexo en la Ciudad
+The White Lotus
+Band of Brothers | Hermanos de Sangre
+Six Feet Under | A Dos Metros Bajo Tierra
+The Penguin | El Pingüino | El Pinguino
+
+[30]
+Big Little Lies | Pequeñas Mentiras | Pequeñas Grandes Mentiras
+Boardwalk Empire
+Veep
+Silicon Valley
+Barry
+Watchmen
+Mare of Easttown
+The Pacific
+Rome | Roma
+Deadwood
+Curb Your Enthusiasm | Larry David
+Entourage | El Séquito | El Sequito
+Girls
+Insecure
+Sharp Objects | Heridas Abiertas
+The Leftovers
+Oz
+Treme
+Hacks
+Industry
+The Gilded Age | La Edad Dorada
+Lovecraft Country | Territorio Lovecraft
+His Dark Materials | La Materia Oscura
+The Night Of
+Mildred Pierce
+Generation Kill
+Ballers
+Perry Mason
+The Idol
+Station Eleven | Estación Once | Estacion Once
+Peacemaker | Pacificador
+Our Flag Means Death
+The Pitt
+Dune: Prophecy | Duna: La Profecía | Duna La Profecia
+A Knight of the Seven Kingdoms | El Caballero de los Siete Reinos | Un Caballero de los Siete Reinos
+It: Welcome to Derry | Bienvenidos a Derry | Welcome to Derry
+The Sex Lives of College Girls
+And Just Like That | Y Así Nomás | Y Asi Nomas
+Velma
+Harley Quinn
+Lanterns | Linternas
+Task
+The Comeback
+
+[60]
+Eastbound & Down | Eastbound and Down
+The Newsroom
+Bored to Death
+How to Make It in America
+Hung
+Enlightened
+Getting On
+Looking
+The Young Pope | El Joven Papa
+The New Pope | El Nuevo Papa
+Divorce
+Camping
+High Maintenance
+Room 104
+Mrs. Fletcher | Mrs Fletcher
+The Outsider | El Visitante
+I Know This Much Is True | Lo que Sé de Ti
+I May Destroy You
+The Undoing
+The Flight Attendant | La Azafata
+Raised by Wolves
+Tokyo Vice
+The Staircase | La Escalera
+Winning Time | Tiempo de Victoria
+The Rehearsal | El Ensayo
+Somebody Somewhere
+Love & Death | Amor y Muerte
+Full Circle
+The Regime | El Régimen | El Regimen
+The Sympathizer | El Simpatizante
+The Franchise
+Doom Patrol
+Titans | Titanes
+Gossip Girl
+Pretty Little Liars: Original Sin
+Julia
+Rain Dogs
+Carnivàle | Carnivale
+John Adams
+Olive Kitteridge
+Show Me a Hero
+Years and Years
+Scenes from a Marriage | Escenas de un Matrimonio
+The Plot Against America | La Conjura contra América
+We Own This City | La Ciudad Es Nuestra
+Irma Vep
+Epitafios
+Sr. Ávila | Señor Avila | Sr Avila
+El Jardín de Bronce | El Jardin de Bronce
+Magnífica 70 | Magnifica 70
+Psi
+Capadocia
+Patria
+30 Monedas | 30 Coins
+
+[100]
+Tracey Takes On
+Arliss
+Dream On
+The Larry Sanders Show
+Mr. Show
+Tenacious D
+Flight of the Conchords
+Da Ali G Show
+Extras
+Lucky Louie
+John from Cincinnati
+Tell Me You Love Me
+In Treatment | En Terapia
+Big Love
+Luck
+Vinyl
+The Deuce
+Here and Now
+Run
+The Third Day
+Avenue 5
+Los Espookys
+Gentleman Jack
+Landscapers
+The Baby
+The Nevers
+Minx
+Starstruck
+Rap Sh!t
+Sort Of
+Fired on Mars
+Gordita Chronicles
+Warrior
+Hard Knocks
+Last Week Tonight | Last Week Tonight with John Oliver
+Real Time with Bill Maher
+How To with John Wilson
+El Hipnotizador
+Prófugos | Profugos

@@ -3,7 +3,7 @@
 # Niveles: [10] común · [30] poco común · [60] rara · [100] de nicho
 # Electrodomésticos de uso hogareño (incluye nombres habituales y coloquiales usados en Argentina).
 
-categoria: General 
+categoria: General
 consigna: Nombrá un electrodoméstico
 activa: si
 apellidos: no
