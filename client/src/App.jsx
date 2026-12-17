@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { GameAdRail } from './components/AdSlot';
+import AnnouncementBar from './components/AnnouncementBar';
 import { track } from './lib/analytics';
-import { sendVisit } from './lib/api';
+import { sendVisit, setPresence } from './lib/api';
 import Station from './components/Station';
 import { local, session } from './lib/storage';
 import { useRoom } from './lib/useRoom';
@@ -26,6 +27,10 @@ export default function App() {
   };
 
   useEffect(sendVisit, []); // estadísticas propias (panel /admin/estadisticas)
+
+  // Para el "Ahora mismo" del panel: en qué pantalla está cada pestaña abierta.
+  const presenceScreen = soloRun > 0 ? 'solo' : mp.room ? (mp.room.state === 'lobby' ? 'sala' : 'partida') : 'inicio';
+  useEffect(() => setPresence(presenceScreen), [presenceScreen]);
 
   // Una vez dentro de la sala, sacamos ?sala= de la URL
   useEffect(() => {
@@ -105,7 +110,10 @@ export default function App() {
 
   return (
     <>
-      <Station wide={wide}>{screen}</Station>
+      <Station wide={wide}>
+        <AnnouncementBar showNews={wide} />
+        {screen}
+      </Station>
       {/* Lateral de publicidad en pantallas de juego (solo escritorio ancho). Queda montado
           mientras se juega, así no se recarga en cada estación. */}
       {!wide && <GameAdRail />}

@@ -7,9 +7,8 @@ import NicheTicker from '../components/landing/NicheTicker';
 import RarityFare from '../components/landing/RarityFare';
 import SocialPanel from '../components/landing/SocialPanel';
 import TicketCard from '../components/landing/TicketCard';
-import { TreePalm } from 'lucide-react';
-import { track } from '../lib/analytics';
-import { useTerminal, useTheme } from '../lib/theme';
+import ModeSelector from '../components/ModeSelector';
+import { useTerminal } from '../lib/theme';
 import { useStats } from '../lib/useStats';
 
 /**
@@ -76,41 +75,19 @@ function TopBar({ status }) {
   }[status];
 
   return (
-    <nav aria-label="Línea N" className="flex animate-fade-in flex-wrap items-center justify-between gap-x-4 gap-y-3">
+    <nav aria-label="Línea N" className="relative z-30 flex animate-fade-in flex-wrap items-center justify-between gap-x-4 gap-y-3">
       <span className="flex items-center gap-3">
         <LineBadge line="N" />
         <span className="text-xl font-bold tracking-tight uppercase">Línea N</span>
       </span>
       <span className="flex items-center gap-2">
-        <ViceToggle />
-        <span role="status" className="flex items-center gap-2 border-2 border-rail px-3 py-1.5 text-sm font-semibold">
+        <ModeSelector />
+        <span role="status" className="flex min-h-12 items-center gap-2 border-2 border-rail px-3 text-sm font-semibold">
           <span className={`size-2.5 rounded-full ${pill.dot}`} aria-hidden />
           {pill.text}
         </span>
       </span>
     </nav>
-  );
-}
-
-/** Prende/apaga el Modo Vice City (filtro estético; queda guardado en este dispositivo). */
-function ViceToggle() {
-  const [theme, setTheme] = useTheme();
-  const on = theme === 'vice';
-  return (
-    <button
-      type="button"
-      aria-pressed={on}
-      aria-label="Modo Vice City"
-      title={on ? 'Volver al subte' : 'Modo Vice City'}
-      onClick={() => {
-        setTheme(on ? 'subte' : 'vice');
-        track('modo_vice', { estado: on ? 'apagado' : 'prendido' });
-      }}
-      className={`icon-btn gap-2 px-3 text-sm font-bold uppercase sm:grid-flow-col ${on ? 'border-signal text-signal' : 'text-mute hover:text-chalk'}`}
-    >
-      <TreePalm className="size-5" aria-hidden />
-      <span className="hidden sm:inline">Vice City</span>
-    </button>
   );
 }
 

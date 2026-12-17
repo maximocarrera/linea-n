@@ -43,13 +43,18 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
     <title>Línea N · Línea Nicho, la trivia de respuestas raras</title>
-    <!-- Tema guardado (Modo Vice City): se aplica antes de pintar para que no parpadee -->
+    <!-- Modo visual guardado: se aplica antes de pintar para que no parpadee.
+         Mismas reglas que client/src/lib/theme.js (Navidad solo en diciembre y por defecto ese mes). -->
     <script>
       try {
-        if (JSON.parse(localStorage.getItem('linean:theme')) === 'vice') {
-          document.documentElement.dataset.theme = 'vice';
-          document.querySelector('meta[name="theme-color"]').setAttribute('content', '#140a24');
-        }
+        var dic = new Date().getMonth() === 11;
+        var get = function (k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } };
+        var modo = new URLSearchParams(location.search).get('modo') || get('linean:modo') || (get('linean:theme') === 'vice' ? 'vice' : null);
+        var ok = { subte: 1, vice: 1, doomsday: 1, navidad: dic };
+        if (!ok[modo]) modo = dic ? 'navidad' : 'subte';
+        if (modo !== 'subte') document.documentElement.dataset.theme = modo;
+        var colores = { vice: '#140a24', doomsday: '#07090a' };
+        if (colores[modo]) document.querySelector('meta[name="theme-color"]').setAttribute('content', colores[modo]);
       } catch (e) {}
     </script>
     <!-- Google Analytics (visitas y eventos de partidas: ver client/src/lib/analytics.js) -->

@@ -8,14 +8,14 @@ import { fileURLToPath } from 'node:url';
 import { Server } from 'socket.io';
 import compression from 'compression';
 import { QUESTIONS_PER_GAME, SOLO_TARGET, buildQuestion, matchAnswer } from '@linean/shared';
-import { SoloTickets, parsePlays, parseSuggestion, rateLimiter } from './community.js';
+import { Presence, SoloTickets, parsePlays, parseSuggestion, rateLimiter } from './community.js';
 import { DB_PATH, QuestionStore, openDb, toWire } from './db.js';
 import { IMAGES_WEB_DIR } from '../db/images.js';
 import { parseIds } from './ids.js';
 import { Catalog, acercaPage, categoriaPage, comoJugarPage, preguntasPage, privacidadPage, robotsTxt, sitemapXml } from './pages.js';
 import { RoomManager } from './rooms.js';
 import { Metrics } from './metrics.js';
-import { adminAuth, statsPage } from './admin.js';
+import { adminAuth, liveSection, statsPage } from './admin.js';
 import { registerSocketHandlers } from './handlers.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -58,9 +58,11 @@ const limits = {
   suggestion: rateLimiter({ max: 6, windowMs: 10 * 60_000 }),
   suggestionGlobal: rateLimiter({ max: 300, windowMs: 60 * 60_000 }), // tope total por hora
   visit: rateLimiter({ max: 1000, windowMs: 10 * 60_000 }),
+  ping: rateLimiter({ max: 5000, windowMs: 10 * 60_000 }),
 };
 const tooMany = (res) => res.status(429).json({ error: 'Muchos pedidos seguidos. Probá de nuevo en unos minutos.' });
 const tickets = new SoloTickets();
+const presence = new Presence();
 // JSON chico y solo en las rutas que lo necesitan.
 const json = express.json({ limit: '4kb', strict: true });
 
@@ -135,6 +137,12 @@ app.post('/api/visit', json, (req, res) => {
   res.status(204).end();
 });
 
+// "Sigo acá" cada 30 s mientras la pestaña está visible: cuánta gente hay en la página ahora.
+app.post('/api/ping', json, (req, res) => {
+  if (limits.ping(req.ip)) presence.touch(req.body?.pid, req.body?.screen);
+  res.status(204).end();
+});
+
 // Portada: categorías y totales de la base (sin preguntas ni respuestas completas).
 app.get('/api/stats', (_req, res) => {
   try {
@@ -175,10 +183,19 @@ app.get('/preguntas/:slug', (req, res, next) => {
 app.get('/acerca', (_req, res) => html(res, acercaPage(catalog.get())));
 app.get('/privacidad', (_req, res) => html(res, privacidadPage()));
 // Panel privado de estadísticas (contraseña en la variable ADMIN_PASSWORD).
-// ?tab=resumen | qr | sugerencias
+// ?tab=resumen | qr | sugerencias · ?parte=ahora devuelve solo el bloque "Ahora mismo" (se refresca solo)
+const liveData = () => ({
+  ...rooms.live(),
+  list: rooms.liveRooms(),
+  solo: tickets.startedWithin(10 * 60_000),
+  soloHour: tickets.recent(60 * 60_000),
+  people: presence.now(),
+  uptimeMin: Math.floor(process.uptime() / 60),
+});
 app.get('/admin/estadisticas', adminAuth(process.env.ADMIN_PASSWORD), (req, res) => {
+  if (req.query.parte === 'ahora') return res.set('Cache-Control', 'no-store').type('html').send(liveSection(liveData()));
   const tab = ['qr', 'sugerencias'].includes(req.query.tab) ? req.query.tab : 'resumen';
-  const data = { tab, report: metrics.report(30), live: { ...rooms.live(), solo: tickets.startedWithin(10 * 60_000) } };
+  const data = { tab, report: metrics.report(30), live: liveData() };
   if (tab === 'qr') data.refs = metrics.refReport(30);
   if (tab === 'sugerencias') data.suggestions = metrics.suggestions(300);
   res

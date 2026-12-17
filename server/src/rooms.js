@@ -419,6 +419,23 @@ export class RoomManager {
     return { rooms: this.rooms.size, playing, players };
   }
 
+  /** Detalle de cada sala con alguien conectado (para el panel), las en partida primero. */
+  liveRooms() {
+    const order = { question: 0, reveal: 0, lobby: 1, finished: 2 };
+    return [...this.rooms.values()]
+      .map((room) => ({
+        code: room.code,
+        state: room.state,
+        players: room.connectedPlayers().length,
+        total: room.players.size,
+        round: room.roundIndex + 1,
+        rounds: room.questions.length,
+        category: room.state === 'question' || room.state === 'reveal' ? room.question?.category ?? null : null,
+      }))
+      .filter((r) => r.players > 0)
+      .sort((a, b) => (order[a.state] ?? 3) - (order[b.state] ?? 3) || b.players - a.players);
+  }
+
   create() {
     let code;
     do {

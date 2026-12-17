@@ -163,21 +163,69 @@ function sugerencias(list) {
 }
 
 /** "Ahora mismo": para elegir cuándo actualizar (cada deploy corta las salas con amigos en curso). */
-function live(l) {
-  if (!l) return '';
-  const busy = l.playing + l.solo;
-  const tip = busy === 0
+const STATE_NAMES = { lobby: 'Sala de espera', question: 'Jugando', reveal: 'Jugando', finished: 'Viendo resultados' };
+
+/** Contenido del bloque "Ahora mismo" (también lo pide la página cada 10 s con ?parte=ahora). */
+export function liveSection(l) {
+  const p = l.people;
+  const tip = l.playing + l.solo === 0
     ? 'Nadie jugando: buen momento para subir cambios.'
     : l.playing === 0
       ? 'Solo hay partidas individuales: siguen andando durante un deploy (solo puede fallar el porcentaje del final).'
       : `Si subís cambios ahora, ${l.playing === 1 ? 'la sala en partida se corta' : `las ${l.playing} salas en partida se cortan`}. Mejor esperar a que bajen.`;
-  return `<h2>Ahora mismo</h2>
-<div class="cards">
-  <div class="card"><p class="k">Salas en partida</p><p class="v">${l.playing}</p><p class="s">${l.rooms} abiertas en total</p></div>
-  <div class="card"><p class="k">Jugando con amigos</p><p class="v">${l.players}</p><p class="s">conectados en salas</p></div>
-  <div class="card"><p class="k">Solo (últimos 10 min)</p><p class="v">${l.solo}</p><p class="s">partidas empezadas sin terminar</p></div>
-</div>
-<p class="${l.playing ? 'warn' : 's'}">${tip} Recargá la página para actualizar.</p>`;
+
+  const rows = l.list
+    .map(
+      (r) => `<tr>
+        <th scope="row"><code>${esc(r.code)}</code></th>
+        <td class="l"><span class="dot${r.state === 'question' || r.state === 'reveal' ? ' on' : ''}"></span>${STATE_NAMES[r.state] ?? esc(r.state)}</td>
+        <td>${n(r.players)}${r.total > r.players ? ` <span class="m">de ${n(r.total)}</span>` : ''}</td>
+        <td>${r.rounds && r.state !== 'lobby' ? `${Math.min(r.round, r.rounds)}/${r.rounds}` : '<span class="m">–</span>'}</td>
+        <td class="l">${r.category ? esc(r.category) : '<span class="m">–</span>'}</td>
+      </tr>`,
+    )
+    .join('');
+
+  return `
+  <div class="cards">
+    ${card('En la página', n(p.total), `${n(p.inicio)} en el inicio · ${n(p.solo)} jugando solo · ${n(p.sala + p.partida)} en salas`)}
+    ${card('Partidas en vivo', n(l.playing + l.solo), `${n(l.playing)} con amigos · ${n(l.solo)} solo`)}
+    ${card('Jugando con amigos', n(l.players), `${n(l.rooms)} ${l.rooms === 1 ? 'sala abierta' : 'salas abiertas'}`)}
+    ${card('Solo, última hora', n(l.soloHour.started), `${n(l.soloHour.finished)} terminadas (${pct(l.soloHour.finished, l.soloHour.started)})`)}
+  </div>
+  <p class="${l.playing ? 'warn' : 's'}">${tip}</p>
+  ${
+    rows
+      ? table(['Sala', 'Estado', 'Conectados', 'Ronda', 'Categoría'], rows, 560)
+      : '<p class="m">No hay salas con amigos abiertas.</p>'
+  }
+  <p class="m small">«En la página»: pestañas abiertas y visibles en el último minuto. «Partidas en vivo» cuenta las salas en juego y las partidas solo empezadas en los últimos 10 min sin terminar.
+  Todo esto vive en memoria: arranca de cero en cada deploy (server encendido hace ${l.uptimeMin < 60 ? `${n(l.uptimeMin)} min` : `${n(l.uptimeMin / 60)} h`}).</p>`;
+}
+
+function live(l) {
+  if (!l) return '';
+  return `<h2 class="livehead"><span class="pulse" aria-hidden="true"></span>Ahora mismo <span class="m" id="ahora-estado">· se actualiza cada 10 s</span></h2>
+<section id="ahora" aria-live="polite">${liveSection(l)}</section>
+<script>
+(() => {
+  const box = document.getElementById('ahora');
+  const status = document.getElementById('ahora-estado');
+  async function refresh() {
+    if (document.hidden) return;
+    try {
+      const res = await fetch(location.pathname + '?parte=ahora', { cache: 'no-store', credentials: 'same-origin' });
+      if (!res.ok) throw new Error(res.status);
+      box.innerHTML = await res.text();
+      status.textContent = '· actualizado ' + new Date().toLocaleTimeString('es-AR');
+    } catch {
+      status.textContent = '· sin conexión con el server (¿deploy en curso?)';
+    }
+  }
+  setInterval(refresh, 10000);
+  document.addEventListener('visibilitychange', refresh);
+})();
+</script>`;
 }
 
 export function statsPage(data, { persistent }) {
@@ -224,6 +272,16 @@ export function statsPage(data, { persistent }) {
   .sug .txt { margin: 4px 0 0; white-space: pre-wrap; overflow-wrap: anywhere; }
   code { background: var(--platform); padding: 1px 5px; }
   a { color: var(--signal); }
+  td.l { text-align: left; }
+  .small { font-size: .85rem; }
+  .livehead { display:flex; align-items:center; gap:8px; }
+  .livehead .m { text-transform:none; letter-spacing:0; font-weight:400; }
+  .pulse { width:10px; height:10px; border-radius:50%; background:#3ee08f; animation: pulse 1.6s ease-in-out infinite; }
+  @keyframes pulse { 50% { opacity:.3; transform:scale(.8); } }
+  .dot { display:inline-block; width:8px; height:8px; margin-right:8px; border-radius:50%; background: var(--rail); }
+  .dot.on { background:#3ee08f; }
+  #ahora .wrap { margin-top: 12px; }
+  @media (prefers-reduced-motion: reduce) { .pulse { animation:none; } }
 </style></head>
 <body><main>
   <h1>Estadísticas</h1>

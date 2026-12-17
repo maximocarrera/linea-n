@@ -1,11 +1,25 @@
 import { buildQuestion } from '@linean/shared';
 import { getPlayerId } from './storage';
+import { isUnavailable, reportServerDown } from './serverStatus';
 
 const BASE = import.meta.env.VITE_SERVER_URL || '';
 
+/** fetch que avisa al cartel de arriba si el servidor no responde (p. ej. durante un deploy). */
+async function call(url, options) {
+  let res;
+  try {
+    res = await fetch(url, options);
+  } catch (err) {
+    if (err?.name !== 'AbortError') reportServerDown();
+    throw err;
+  }
+  if (isUnavailable(res)) reportServerDown();
+  return res;
+}
+
 /** Resumen de la base para la portada: { questions, answers, categories[], samples[] }. */
 export async function fetchStats({ signal } = {}) {
-  const res = await fetch(`${BASE}/api/stats`, { signal });
+  const res = await call(`${BASE}/api/stats`, { signal });
   if (!res.ok) throw new Error('Sin datos del servidor');
   return res.json();
 }
@@ -15,14 +29,14 @@ export async function fetchSoloGame(recent = [], { signal } = {}) {
   const params = new URLSearchParams();
   if (recent.length) params.set('exclude', recent.join(','));
   params.set('pid', getPlayerId()); // id al azar del navegador, para contar personas en las estadísticas
-  const res = await fetch(`${BASE}/api/solo-game?${params}`, { cache: 'no-store', signal });
+  const res = await call(`${BASE}/api/solo-game?${params}`, { cache: 'no-store', signal });
   const data = await res.json().catch(() => ({}));
   if (!res.ok) throw new Error(data.error || 'No se pudo conectar con el servidor.');
   return { gameId: data.gameId, questions: data.questions.map(buildQuestion).filter((q) => q.answers.length > 0) };
 }
 
 async function postJson(path, body) {
-  const res = await fetch(`${BASE}${path}`, {
+  const res = await call(`${BASE}${path}`, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
     body: JSON.stringify(body),
@@ -67,6 +81,31 @@ export function sendVisit() {
     body: JSON.stringify({ pid: getPlayerId(), ref }),
     keepalive: true,
   }).catch(() => {});
+}
+
+/**
+ * "Sigo acá" para el panel (cuánta gente hay en la página ahora): al cambiar de pantalla y cada
+ * 30 s mientras la pestaña está visible. Solo el id al azar del navegador y la pantalla.
+ */
+let pingScreen = 'inicio';
+let pingTimer = null;
+function ping() {
+  if (document.visibilityState !== 'visible') return;
+  fetch(`${BASE}/api/ping`, {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ pid: getPlayerId(), screen: pingScreen }),
+    keepalive: true,
+  }).catch(() => {});
+}
+export function setPresence(screen) {
+  if (screen === pingScreen && pingTimer) return;
+  pingScreen = screen;
+  if (!pingTimer) {
+    pingTimer = setInterval(ping, 30_000);
+    document.addEventListener('visibilitychange', ping);
+  }
+  ping();
 }
 
 /** Buzón: { text, questionId?, website (campo trampa) }. */

@@ -218,6 +218,14 @@
   .marquee {
     mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
   }
+  /* Cartel de novedades: duración según el largo del texto; se frena con el dedo o el teclado. */
+  .news-marquee .marquee-track {
+    animation-duration: var(--marquee-dur, 40s);
+  }
+  .news-marquee:active .marquee-track,
+  .news-marquee:focus-within .marquee-track {
+    animation-play-state: paused;
+  }
   .live-dot {
     animation: blink-dot 1.6s ease-in-out infinite;
   }
@@ -363,6 +371,159 @@
   box-shadow: 0 0 0 1px rgb(255 79 168 / 0.12), 0 0 30px rgb(177 77 255 / 0.12);
 }
 
+/* ───────────── Modo Navidad (solo diciembre; por defecto ese mes) ─────────────
+ * Mismo subte con brillo rojo y verde, guirnalda de luces arriba, nieve y franjas de bastón
+ * de caramelo. Tokens casi iguales al clásico: el contraste no cambia. */
+:root[data-theme='navidad'] .tile-wall {
+  background-image:
+    radial-gradient(90% 45% at 15% -5%, rgb(229 38 47 / 0.16), transparent 65%),
+    radial-gradient(90% 45% at 85% -5%, rgb(0 160 90 / 0.16), transparent 65%),
+    linear-gradient(rgb(255 255 255 / 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 0.035) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 44px 22px, 44px 22px;
+}
+:root[data-theme='navidad'] .safety-strip {
+  background: repeating-linear-gradient(-45deg, #e5262f 0 12px, #f4f2ea 12px 24px);
+}
+:root[data-theme='navidad'] .press {
+  box-shadow: 5px 5px 0 0 #b3121b;
+}
+:root[data-theme='navidad'] .press:hover {
+  box-shadow: 6px 6px 0 0 #b3121b;
+}
+:root[data-theme='navidad'] .press:active {
+  box-shadow: 0 0 0 0 #b3121b;
+}
+.xmas-garland {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 30px;
+  /* cable en guirnaldas: arcos repetidos */
+  background: radial-gradient(60px 18px at 50% 0, transparent 15px, #1d3b26 15px 17px, transparent 18px) 0 -4px / 72px 24px repeat-x;
+}
+.xmas-bulbs {
+  position: absolute;
+  inset: 0;
+  background-repeat: repeat-x;
+  background-size: 144px 30px;
+}
+.xmas-bulbs-a {
+  background-image: radial-gradient(circle 5px at 36px 18px, #ff4d4f 98%, transparent), radial-gradient(circle 5px at 108px 18px, #ffd400 98%, transparent);
+  animation: xmas-blink 1.8s ease-in-out infinite;
+}
+.xmas-bulbs-b {
+  background-image: radial-gradient(circle 5px at 0px 12px, #00c46a 98%, transparent), radial-gradient(circle 5px at 72px 12px, #18b4e9 98%, transparent);
+  animation: xmas-blink 1.8s ease-in-out -0.9s infinite;
+}
+@keyframes xmas-blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.35; }
+}
+.xmas-flake {
+  position: absolute;
+  top: -10px;
+  border-radius: 50%;
+  background: #f4f2ea;
+  opacity: 0.55;
+  animation: xmas-fall linear infinite;
+  will-change: transform;
+}
+@keyframes xmas-fall {
+  from { transform: translate3d(0, -2vh, 0); }
+  50% { transform: translate3d(18px, 50vh, 0); }
+  to { transform: translate3d(-6px, 104vh, 0); }
+}
+
+/* ───────────── Modo Doomsday ─────────────
+ * Fin del mundo: acero oscuro remachado, verde esmeralda de señal, sello de runas que gira
+ * lento y brasas que suben. Decorado propio (formas y degradés), sin máscaras, logos ni personajes.
+ * Contrastes: chalk/mute sobre tunnel > 9:1, tunnel sobre signal ≈ 11:1. */
+:root[data-theme='doomsday'] {
+  --color-tunnel: #07090a;
+  --color-platform: #0f1513;
+  --color-platform-2: #17211d;
+  --color-sign: #0a0f0d;
+  --color-chalk: #e8f0ec;
+  --color-mute: #a7b7b0;
+  --color-rail: #2b3a34;
+  --color-signal: #3ee08f;
+  --color-alert: #ff5a3c;
+
+  --color-line-d: #3ee08f;
+  --color-line-h: #c9d4cf;
+}
+/* Placas de acero: paneles grandes con remaches en las esquinas + resplandor verde arriba */
+:root[data-theme='doomsday'] .tile-wall {
+  background-image:
+    radial-gradient(110% 55% at 50% -10%, rgb(62 224 143 / 0.16), transparent 65%),
+    radial-gradient(circle 2px at 8px 8px, rgb(201 212 207 / 0.16) 98%, transparent),
+    linear-gradient(rgb(201 212 207 / 0.05) 2px, transparent 2px),
+    linear-gradient(90deg, rgb(201 212 207 / 0.05) 2px, transparent 2px),
+    linear-gradient(180deg, #0c100f, #07090a);
+  background-size: 100% 100%, 160px 120px, 160px 120px, 160px 120px, 100% 100%;
+}
+:root[data-theme='doomsday'] .safety-strip {
+  background: repeating-linear-gradient(-45deg, #3ee08f 0 14px, #050706 14px 28px);
+}
+:root[data-theme='doomsday'] .text-signal {
+  text-shadow: 0 0 16px rgb(62 224 143 / 0.5);
+}
+:root[data-theme='doomsday'] h1 {
+  text-shadow: 0 2px 0 #000, 0 0 28px rgb(62 224 143 / 0.25);
+}
+:root[data-theme='doomsday'] .press {
+  box-shadow: 5px 5px 0 0 #0d4a2c, 0 0 22px rgb(62 224 143 / 0.28);
+}
+:root[data-theme='doomsday'] .press:hover {
+  box-shadow: 6px 6px 0 0 #0d4a2c, 0 0 30px rgb(62 224 143 / 0.4);
+}
+:root[data-theme='doomsday'] .press:active {
+  box-shadow: 0 0 0 0 #0d4a2c, 0 0 14px rgb(62 224 143 / 0.25);
+}
+:root[data-theme='doomsday'] .slab {
+  box-shadow: 0 0 0 1px rgb(62 224 143 / 0.14), 0 0 34px rgb(62 224 143 / 0.08);
+}
+.doom-glow {
+  position: absolute;
+  inset: auto 0 0;
+  height: 40vh;
+  background: linear-gradient(180deg, transparent, rgb(255 90 60 / 0.07) 70%, rgb(255 90 60 / 0.12));
+}
+.doom-sigil {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: min(120vmin, 980px);
+  height: auto;
+  margin: calc(min(120vmin, 980px) / -2) 0 0 calc(min(120vmin, 980px) / -2);
+  color: #3ee08f;
+  opacity: 0.1;
+  animation: doom-spin 140s linear infinite;
+  will-change: transform;
+}
+@keyframes doom-spin {
+  to { transform: rotate(360deg); }
+}
+.doom-ember {
+  position: absolute;
+  bottom: -10px;
+  border-radius: 50%;
+  background: #ff8a4c;
+  box-shadow: 0 0 6px 1px rgb(255 138 76 / 0.7);
+  opacity: 0;
+  animation: doom-rise linear infinite;
+  will-change: transform, opacity;
+}
+.doom-ember-green {
+  background: #6dffb4;
+  box-shadow: 0 0 6px 1px rgb(62 224 143 / 0.7);
+}
+@keyframes doom-rise {
+  0% { transform: translate3d(0, 0, 0); opacity: 0; }
+  10% { opacity: 0.8; }
+  60% { transform: translate3d(-14px, -60vh, 0); opacity: 0.5; }
+  100% { transform: translate3d(10px, -105vh, 0); opacity: 0; }
+}
 /*
  * "Reducir movimiento" (lo activa el sistema: en Windows, con las animaciones del sistema apagadas;
  * en iOS/Android, desde Accesibilidad). Menos movimiento, no cero: lo que se desplaza mucho
@@ -381,10 +542,19 @@
   .marquee-track {
     animation-duration: 90s;
   }
+  .news-marquee .marquee-track {
+    animation-duration: calc(var(--marquee-dur, 40s) * 3);
+  }
   .train,
   .confetti-piece,
-  .animate-ping-ring {
+  .animate-ping-ring,
+  .xmas-snow,
+  .doom-embers {
     display: none;
+  }
+  .xmas-bulbs,
+  .doom-sigil {
+    animation: none;
   }
   .press,
   .icon-btn {

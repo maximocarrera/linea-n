@@ -94,6 +94,19 @@ export class SoloTickets {
     return n;
   }
 
+  /** Partidas solo que arrancaron en los últimos `ms`: { started, finished }. */
+  recent(ms) {
+    const since = Date.now() + this.ttlMs - ms;
+    let started = 0;
+    let finished = 0;
+    for (const t of this.tickets.values()) {
+      if (t.expires <= since) continue;
+      started++;
+      if (t.summary) finished++;
+    }
+    return { started, finished };
+  }
+
   get(id) {
     const t = typeof id === 'string' ? this.tickets.get(id) : undefined;
     return t && t.expires > Date.now() ? t : undefined;
@@ -102,6 +115,52 @@ export class SoloTickets {
   sweep() {
     const now = Date.now();
     for (const [id, t] of this.tickets) if (t.expires <= now) this.tickets.delete(id);
+  }
+}
+
+/**
+ * Gente con la página abierta ahora (para el panel). Cada navegador manda un "sigo acá" cada
+ * 30 s mientras la pestaña está visible, con su id al azar y en qué pantalla está.
+ * Solo vive en memoria: se reinicia con cada deploy y no guarda nada más.
+ */
+export const PRESENCE_SCREENS = ['inicio', 'solo', 'sala', 'partida'];
+
+export class Presence {
+  constructor({ windowMs = 75_000, max = 50_000 } = {}) {
+    this.windowMs = windowMs;
+    this.max = max;
+    this.seen = new Map(); // pid -> { at, screen }
+    setInterval(() => this.sweep(), 60_000).unref();
+  }
+
+  touch(pid, screen) {
+    if (typeof pid !== 'string' || !/^[\w-]{6,64}$/.test(pid)) return;
+    if (!PRESENCE_SCREENS.includes(screen)) screen = 'inicio';
+    if (!this.seen.has(pid) && this.seen.size >= this.max) this.sweep();
+    if (!this.seen.has(pid) && this.seen.size >= this.max) return;
+    this.seen.delete(pid); // reinsertar: el Map queda ordenado de más viejo a más nuevo
+    this.seen.set(pid, { at: Date.now(), screen });
+  }
+
+  /** { total, inicio, solo, sala, partida } de los que avisaron en la ventana. */
+  now() {
+    const since = Date.now() - this.windowMs;
+    const out = Object.fromEntries(PRESENCE_SCREENS.map((s) => [s, 0]));
+    let total = 0;
+    for (const p of this.seen.values()) {
+      if (p.at < since) continue;
+      total++;
+      out[p.screen]++;
+    }
+    return { total, ...out };
+  }
+
+  sweep() {
+    const since = Date.now() - this.windowMs;
+    for (const [pid, p] of this.seen) {
+      if (p.at >= since) break; // ordenado por último aviso
+      this.seen.delete(pid);
+    }
   }
 }
 
