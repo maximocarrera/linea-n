@@ -407,6 +407,18 @@ export class RoomManager {
     return this.rooms.size;
   }
 
+  /** Foto del momento para el panel: salas abiertas, cuántas están en partida y gente conectada. */
+  live() {
+    let playing = 0;
+    let players = 0;
+    for (const room of this.rooms.values()) {
+      const n = room.connectedPlayers().length;
+      players += n;
+      if (n && room.state !== 'lobby' && room.state !== 'finished') playing++;
+    }
+    return { rooms: this.rooms.size, playing, players };
+  }
+
   create() {
     let code;
     do {

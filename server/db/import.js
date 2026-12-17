@@ -40,6 +40,9 @@ if (!files.length) {
 }
 
 const db = openDb();
+// Corre con el server andando (npm start importa después de abrir): si el server está escribiendo
+// (métricas, sugerencias), esperar en vez de fallar.
+db.exec('PRAGMA busy_timeout = 20000;');
 const bySource = db.prepare('SELECT id FROM questions WHERE source = ?');
 const byPrompt = db.prepare('SELECT id, source FROM questions WHERE prompt = ?');
 const insertQ = db.prepare(
@@ -119,7 +122,7 @@ for (const [file, parsed] of parsedFiles) {
   let status = checkOnly ? 'ok' : '';
   if (!checkOnly) {
     try {
-      db.exec('BEGIN');
+      db.exec('BEGIN IMMEDIATE');
       let id = bySource.get(file)?.id;
       if (!id) {
         // Misma consigna en la base: si su archivo ya no existe es un archivo renombrado y se

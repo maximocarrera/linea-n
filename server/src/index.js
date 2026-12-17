@@ -1,5 +1,6 @@
 import express from 'express';
 import { createServer } from 'node:http';
+import { spawn } from 'node:child_process';
 import { existsSync } from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
@@ -177,7 +178,7 @@ app.get('/privacidad', (_req, res) => html(res, privacidadPage()));
 // ?tab=resumen | qr | sugerencias
 app.get('/admin/estadisticas', adminAuth(process.env.ADMIN_PASSWORD), (req, res) => {
   const tab = ['qr', 'sugerencias'].includes(req.query.tab) ? req.query.tab : 'resumen';
-  const data = { tab, report: metrics.report(30) };
+  const data = { tab, report: metrics.report(30), live: { ...rooms.live(), solo: tickets.startedWithin(10 * 60_000) } };
   if (tab === 'qr') data.refs = metrics.refReport(30);
   if (tab === 'sugerencias') data.suggestions = metrics.suggestions(300);
   res
@@ -201,4 +202,11 @@ if (existsSync(dist)) {
 
 httpServer.listen(PORT, () => {
   console.log(`🚇 Línea N — servidor escuchando en el puerto ${PORT}${IS_PROD ? ' (producción)' : ` → http://localhost:${PORT}`}`);
+  // Con --import (npm start), las preguntas se cargan DESPUÉS de abrir la puerta: así un deploy
+  // no deja la página caída mientras se importan cientos de archivos. Cada archivo se guarda en
+  // su propia transacción (SQLite en WAL), así que las partidas siguen leyendo la base mientras tanto.
+  if (process.argv.includes('--import')) {
+    const importer = spawn(process.execPath, ['--disable-warning=ExperimentalWarning', path.resolve(__dirname, '../db/import.js')], { stdio: 'inherit' });
+    importer.on('exit', (code) => console.log(code ? `⚠ La importación de preguntas terminó con errores (código ${code}).` : '📚 Preguntas importadas.'));
+  }
 });

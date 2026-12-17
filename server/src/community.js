@@ -86,6 +86,14 @@ export class SoloTickets {
     return id;
   }
 
+  /** Partidas solo que arrancaron en los últimos `ms` y todavía no mandaron resultados. */
+  startedWithin(ms) {
+    const since = Date.now() + this.ttlMs - ms;
+    let n = 0;
+    for (const t of this.tickets.values()) if (t.expires > since && !t.summary) n++;
+    return n;
+  }
+
   get(id) {
     const t = typeof id === 'string' ? this.tickets.get(id) : undefined;
     return t && t.expires > Date.now() ? t : undefined;

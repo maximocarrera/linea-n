@@ -162,9 +162,27 @@ function sugerencias(list) {
   return `<h2>Últimas ${list.length} sugerencias</h2><ul class="sugs">${items}</ul>`;
 }
 
+/** "Ahora mismo": para elegir cuándo actualizar (cada deploy corta las salas con amigos en curso). */
+function live(l) {
+  if (!l) return '';
+  const busy = l.playing + l.solo;
+  const tip = busy === 0
+    ? 'Nadie jugando: buen momento para subir cambios.'
+    : l.playing === 0
+      ? 'Solo hay partidas individuales: siguen andando durante un deploy (solo puede fallar el porcentaje del final).'
+      : `Si subís cambios ahora, ${l.playing === 1 ? 'la sala en partida se corta' : `las ${l.playing} salas en partida se cortan`}. Mejor esperar a que bajen.`;
+  return `<h2>Ahora mismo</h2>
+<div class="cards">
+  <div class="card"><p class="k">Salas en partida</p><p class="v">${l.playing}</p><p class="s">${l.rooms} abiertas en total</p></div>
+  <div class="card"><p class="k">Jugando con amigos</p><p class="v">${l.players}</p><p class="s">conectados en salas</p></div>
+  <div class="card"><p class="k">Solo (últimos 10 min)</p><p class="v">${l.solo}</p><p class="s">partidas empezadas sin terminar</p></div>
+</div>
+<p class="${l.playing ? 'warn' : 's'}">${tip} Recargá la página para actualizar.</p>`;
+}
+
 export function statsPage(data, { persistent }) {
   const { tab } = data;
-  const body = tab === 'qr' ? qr(data.refs) : tab === 'sugerencias' ? sugerencias(data.suggestions) : resumen(data.report);
+  const body = live(data.live) + (tab === 'qr' ? qr(data.refs) : tab === 'sugerencias' ? sugerencias(data.suggestions) : resumen(data.report));
   const tabLink = (id, text) => `<a href="?tab=${id}" class="tab${tab === id ? ' on' : ''}"${tab === id ? ' aria-current="page"' : ''}>${text}</a>`;
 
   return `<!doctype html>

@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "node --disable-warning=ExperimentalWarning --watch src/index.js",
-    "start": "node --disable-warning=ExperimentalWarning db/import.js && node --disable-warning=ExperimentalWarning src/index.js",
+    "start": "node --disable-warning=ExperimentalWarning src/index.js --import",
     "db:seed": "node --disable-warning=ExperimentalWarning db/seed.js",
     "db:import": "node --disable-warning=ExperimentalWarning db/import.js",
     "db:borradores": "node --disable-warning=ExperimentalWarning db/import.js --borradores",

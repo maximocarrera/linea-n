@@ -191,7 +191,7 @@ export class Metrics {
   // Las estadísticas nunca rompen el juego.
   #safe(fn) {
     try {
-      this.db.exec('BEGIN');
+      this.db.exec('BEGIN IMMEDIATE');
       fn();
       this.db.exec('COMMIT');
     } catch (err) {

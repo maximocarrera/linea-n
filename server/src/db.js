@@ -203,7 +203,7 @@ export class QuestionStore {
   }
 
   #tx(fn) {
-    this.db.exec('BEGIN');
+    this.db.exec('BEGIN IMMEDIATE');
     try {
       fn();
       this.db.exec('COMMIT');
